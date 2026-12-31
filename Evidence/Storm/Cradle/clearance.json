@@ -1,0 +1,380 @@
+{
+  "ordinary": {
+    "normal": {
+      "A": {
+        "integrated": 2048,
+        "overlap": 68,
+        "activeAtStart": 68,
+        "activeLaterOnly": 34,
+        "maxPenetrationAtStart": 0.29646080659352947,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1816
+      },
+      "C": {
+        "integrated": 2048,
+        "overlap": 157,
+        "activeAtStart": 157,
+        "activeLaterOnly": 30,
+        "maxPenetrationAtStart": 0.741660770970995,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1764
+      },
+      "F": {
+        "integrated": 2048,
+        "overlap": 133,
+        "activeAtStart": 133,
+        "activeLaterOnly": 31,
+        "maxPenetrationAtStart": 0.741660770970995,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1779
+      },
+      "Watch": {
+        "integrated": 2048,
+        "overlap": 132,
+        "activeAtStart": 132,
+        "activeLaterOnly": 31,
+        "maxPenetrationAtStart": 0.7371983792300436,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1778
+      },
+      "RigLocal": {
+        "integrated": 2048,
+        "overlap": 0,
+        "activeAtStart": 0,
+        "activeLaterOnly": 0,
+        "maxPenetrationAtStart": 0.0,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 2032
+      },
+      "RigForecast": {
+        "integrated": 2048,
+        "overlap": 0,
+        "activeAtStart": 0,
+        "activeLaterOnly": 0,
+        "maxPenetrationAtStart": 0.0,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 2035
+      },
+      "RigCheck": {
+        "integrated": 2048,
+        "overlap": 0,
+        "activeAtStart": 0,
+        "activeLaterOnly": 0,
+        "maxPenetrationAtStart": 0.0,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 2033
+      }
+    },
+    "reversed": {
+      "A": {
+        "integrated": 2048,
+        "overlap": 68,
+        "activeAtStart": 68,
+        "activeLaterOnly": 34,
+        "maxPenetrationAtStart": 0.29646080659352947,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1816
+      },
+      "C": {
+        "integrated": 2048,
+        "overlap": 112,
+        "activeAtStart": 112,
+        "activeLaterOnly": 54,
+        "maxPenetrationAtStart": 0.7796732609299455,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1671
+      },
+      "F": {
+        "integrated": 2048,
+        "overlap": 110,
+        "activeAtStart": 110,
+        "activeLaterOnly": 46,
+        "maxPenetrationAtStart": 0.7796732609299455,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1697
+      },
+      "Watch": {
+        "integrated": 2048,
+        "overlap": 68,
+        "activeAtStart": 68,
+        "activeLaterOnly": 34,
+        "maxPenetrationAtStart": 0.29646080659352947,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1816
+      },
+      "RigLocal": {
+        "integrated": 2048,
+        "overlap": 0,
+        "activeAtStart": 0,
+        "activeLaterOnly": 0,
+        "maxPenetrationAtStart": 0.0,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 2032
+      },
+      "RigForecast": {
+        "integrated": 2048,
+        "overlap": 0,
+        "activeAtStart": 0,
+        "activeLaterOnly": 0,
+        "maxPenetrationAtStart": 0.0,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 2025
+      },
+      "RigCheck": {
+        "integrated": 2048,
+        "overlap": 0,
+        "activeAtStart": 0,
+        "activeLaterOnly": 0,
+        "maxPenetrationAtStart": 0.0,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 2032
+      }
+    }
+  },
+  "hard": {
+    "normal": {
+      "A": {
+        "integrated": 2047,
+        "overlap": 655,
+        "activeAtStart": 652,
+        "activeLaterOnly": 111,
+        "maxPenetrationAtStart": 1.3507927539320956,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 609
+      },
+      "C": {
+        "integrated": 2047,
+        "overlap": 850,
+        "activeAtStart": 849,
+        "activeLaterOnly": 83,
+        "maxPenetrationAtStart": 3.546390675314528,
+        "heldWithOverlap": 1,
+        "strictNoOverlapHolds": 550
+      },
+      "F": {
+        "integrated": 2047,
+        "overlap": 781,
+        "activeAtStart": 779,
+        "activeLaterOnly": 102,
+        "maxPenetrationAtStart": 3.546390675314528,
+        "heldWithOverlap": 1,
+        "strictNoOverlapHolds": 565
+      },
+      "Watch": {
+        "integrated": 2047,
+        "overlap": 777,
+        "activeAtStart": 774,
+        "activeLaterOnly": 106,
+        "maxPenetrationAtStart": 3.2269556361969807,
+        "heldWithOverlap": 1,
+        "strictNoOverlapHolds": 565
+      },
+      "RigLocal": {
+        "integrated": 2047,
+        "overlap": 178,
+        "activeAtStart": 178,
+        "activeLaterOnly": 4,
+        "maxPenetrationAtStart": 0.1794629386940807,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1089
+      },
+      "RigForecast": {
+        "integrated": 2047,
+        "overlap": 163,
+        "activeAtStart": 163,
+        "activeLaterOnly": 4,
+        "maxPenetrationAtStart": 0.18096618023155564,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1100
+      },
+      "RigCheck": {
+        "integrated": 2047,
+        "overlap": 175,
+        "activeAtStart": 175,
+        "activeLaterOnly": 6,
+        "maxPenetrationAtStart": 0.1794629386940807,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1094
+      }
+    },
+    "reversed": {
+      "A": {
+        "integrated": 2047,
+        "overlap": 655,
+        "activeAtStart": 652,
+        "activeLaterOnly": 111,
+        "maxPenetrationAtStart": 1.3507927539320956,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 609
+      },
+      "C": {
+        "integrated": 2046,
+        "overlap": 800,
+        "activeAtStart": 796,
+        "activeLaterOnly": 178,
+        "maxPenetrationAtStart": 3.0695902123084418,
+        "heldWithOverlap": 1,
+        "strictNoOverlapHolds": 472
+      },
+      "F": {
+        "integrated": 2046,
+        "overlap": 762,
+        "activeAtStart": 759,
+        "activeLaterOnly": 166,
+        "maxPenetrationAtStart": 3.0695902123084418,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 500
+      },
+      "Watch": {
+        "integrated": 2047,
+        "overlap": 655,
+        "activeAtStart": 652,
+        "activeLaterOnly": 111,
+        "maxPenetrationAtStart": 1.3507927539320956,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 609
+      },
+      "RigLocal": {
+        "integrated": 2047,
+        "overlap": 178,
+        "activeAtStart": 178,
+        "activeLaterOnly": 4,
+        "maxPenetrationAtStart": 0.1794629386940807,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1089
+      },
+      "RigForecast": {
+        "integrated": 2047,
+        "overlap": 194,
+        "activeAtStart": 194,
+        "activeLaterOnly": 3,
+        "maxPenetrationAtStart": 0.28769605524957065,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1078
+      },
+      "RigCheck": {
+        "integrated": 2047,
+        "overlap": 178,
+        "activeAtStart": 178,
+        "activeLaterOnly": 4,
+        "maxPenetrationAtStart": 0.1794629386940807,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 1089
+      }
+    }
+  },
+  "Control/hard": {
+    "normal": {
+      "A": {
+        "integrated": 8177,
+        "overlap": 2538,
+        "activeAtStart": 2532,
+        "activeLaterOnly": 430,
+        "maxPenetrationAtStart": 1.2997274714022788,
+        "heldWithOverlap": 2,
+        "strictNoOverlapHolds": 2377
+      },
+      "Earlier": {
+        "integrated": 8177,
+        "overlap": 3721,
+        "activeAtStart": 3721,
+        "activeLaterOnly": 135,
+        "maxPenetrationAtStart": 1.5482188261865542,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 3832
+      },
+      "Late": {
+        "integrated": 8177,
+        "overlap": 339,
+        "activeAtStart": 329,
+        "activeLaterOnly": 244,
+        "maxPenetrationAtStart": 1.1232388410986172,
+        "heldWithOverlap": 3,
+        "strictNoOverlapHolds": 3078
+      },
+      "RigLocal": {
+        "integrated": 8177,
+        "overlap": 598,
+        "activeAtStart": 598,
+        "activeLaterOnly": 10,
+        "maxPenetrationAtStart": 0.2335699894515031,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 4335
+      },
+      "Bypass": {
+        "integrated": 8177,
+        "overlap": 593,
+        "activeAtStart": 593,
+        "activeLaterOnly": 9,
+        "maxPenetrationAtStart": 0.23315401541759684,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 4339
+      },
+      "RigCheck": {
+        "integrated": 8177,
+        "overlap": 593,
+        "activeAtStart": 593,
+        "activeLaterOnly": 9,
+        "maxPenetrationAtStart": 0.23315401541759684,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 4340
+      }
+    },
+    "reversed": {
+      "A": {
+        "integrated": 8177,
+        "overlap": 2538,
+        "activeAtStart": 2532,
+        "activeLaterOnly": 430,
+        "maxPenetrationAtStart": 1.2997274714022788,
+        "heldWithOverlap": 2,
+        "strictNoOverlapHolds": 2377
+      },
+      "Earlier": {
+        "integrated": 8177,
+        "overlap": 3721,
+        "activeAtStart": 3721,
+        "activeLaterOnly": 135,
+        "maxPenetrationAtStart": 1.5482188261865542,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 3832
+      },
+      "Late": {
+        "integrated": 8177,
+        "overlap": 339,
+        "activeAtStart": 329,
+        "activeLaterOnly": 244,
+        "maxPenetrationAtStart": 1.1232388410986172,
+        "heldWithOverlap": 3,
+        "strictNoOverlapHolds": 3078
+      },
+      "RigLocal": {
+        "integrated": 8177,
+        "overlap": 598,
+        "activeAtStart": 598,
+        "activeLaterOnly": 10,
+        "maxPenetrationAtStart": 0.2335699894515031,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 4335
+      },
+      "Bypass": {
+        "integrated": 8177,
+        "overlap": 609,
+        "activeAtStart": 609,
+        "activeLaterOnly": 11,
+        "maxPenetrationAtStart": 0.23235187001707036,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 4316
+      },
+      "RigCheck": {
+        "integrated": 8177,
+        "overlap": 598,
+        "activeAtStart": 598,
+        "activeLaterOnly": 10,
+        "maxPenetrationAtStart": 0.2335699894515031,
+        "heldWithOverlap": 0,
+        "strictNoOverlapHolds": 4335
+      }
+    }
+  }
+}

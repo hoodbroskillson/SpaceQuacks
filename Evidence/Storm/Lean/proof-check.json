@@ -1,0 +1,120 @@
+{
+  "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "modules": {
+    "Trust": {
+      "proofs": 12,
+      "sourceHash": "3c067abc2cc25a75f79fcfdd34105deb8e044493d435f158ac8c18a2d83bcea3",
+      "check": "replaying Proofs.Trust"
+    },
+    "Tails": {
+      "proofs": 12,
+      "sourceHash": "39886758fb1dcd1c2b642333868157f90c7b125092d0fa1c39cb6a311c5f83df",
+      "check": "replaying Proofs.Tails"
+    },
+    "Archive": {
+      "proofs": 21,
+      "sourceHash": "577ae335f845a99f8ea53685c7162a11cd6fb17408e3fe432ae455cb010e837e",
+      "check": "replaying Proofs.Archive"
+    },
+    "Contract": {
+      "proofs": 9,
+      "sourceHash": "5ee9bd70f96063fc631edad85a5674a52d88732a2e893772399bc4609c903229",
+      "check": "replaying Proofs.Contract"
+    },
+    "Monitor": {
+      "proofs": 10,
+      "sourceHash": "f38b6f9de39ddb4a46d8dadced580678f272217c39f1f93ab866f7e4bbb8c866",
+      "check": "replaying Proofs.Monitor"
+    },
+    "Rails": {
+      "proofs": 15,
+      "sourceHash": "0ae2950650630508b7a4414075a168dfa878305787e411b7cf6d304b65b9e77f",
+      "check": "replaying Proofs.Rails"
+    },
+    "Trim": {
+      "proofs": 8,
+      "sourceHash": "d77c3822bf84fab98ec552fc40e3a1affc8addaf0cf649ca2ac73bd1d10650ee",
+      "check": "replaying Proofs.Trim"
+    },
+    "Reflex": {
+      "proofs": 10,
+      "sourceHash": "58f9a326415ea46847d12afb9ebfb041ccddabed4c3a5b751583b4ca6dc388e4",
+      "check": "replaying Proofs.Reflex"
+    },
+    "Blend": {
+      "proofs": 8,
+      "sourceHash": "ef56141304d1c9e9744a1d293b7981fa49ef645147f1d581e0836b6002ded4a6",
+      "check": "replaying Proofs.Blend"
+    },
+    "Replay": {
+      "proofs": 0,
+      "sourceHash": "a922d9e182cf11ac869df75d29e2547b400bfb8c6b1440def387b6afeea4546e",
+      "check": "replaying Proofs.Replay"
+    }
+  },
+  "theorems": 105,
+  "negativeTests": [
+    "Wrong number",
+    "Repeated history",
+    "reordered",
+    "Privileged or mismatched",
+    "Privileged or mismatched",
+    "Privileged or mismatched",
+    "Gate and delivery mismatch",
+    "Off-gate divergence",
+    "Gate and delivery mismatch",
+    "Ordinary tally changed",
+    "Certificate counts mismatch",
+    "Monitor ordering mismatch",
+    "Monitor used too many ticks",
+    "Monitor acceptance mismatch",
+    "Monitor acceptance mismatch",
+    "Monitor acceptance mismatch",
+    "Monitor acceptance mismatch",
+    "Reversed fallback diverged",
+    "Monitor metadata mismatch",
+    "Nonbinary monitor flag",
+    "Run order changed",
+    "Entry mismatch",
+    "Sample order changed",
+    "First load mismatch",
+    "Final dwell mismatch",
+    "Pairing mismatch",
+    "Support mismatch",
+    "Support mismatch",
+    "Film verdict changed",
+    "Early trim film verdict forged",
+    "Trim pair ordering",
+    "Trim path flag",
+    "Trim entry mismatch",
+    "Trim timing mismatch",
+    "Trim support mismatch",
+    "Trim support mismatch",
+    "Trim support mismatch",
+    "Trim rail mismatch",
+    "Trim outcome mismatch",
+    "Reflex film verdict forged at row 1",
+    "Reflex film verdict forged at row 12971",
+    "Reflex film verdict forged at row 25220",
+    "Reflex ordering",
+    "Reflex input range",
+    "Reflex eligibility",
+    "Reflex eligibility",
+    "Reflex fallback",
+    "Reflex totals",
+    "Mixture parameters",
+    "Mixture order",
+    "Mixture net",
+    "Mixture risk",
+    "Mixture decision",
+    "Mixture threshold"
+  ],
+  "programReplay": "Lean replay OK. 24576 complete unique pairs, 475 rescues, 12 spoils.\nLean certificate OK. Ranks, denominators, exact binomial tail limits and decisions.",
+  "monitor": "Lean monitor OK. 8192 dual-polarity pairs. 3991 normal and 1 reversed admission.",
+  "railReplay": "Lean support replay OK. 25920 ticks, 20 runs, 15 holds, 5 misses.",
+  "trimReplay": "Lean trim replay OK. 8192 pairs, 5840 late, 7927 early, 2139 gained, 52 lost, 1 added interference, 0 added missing.",
+  "trimFilm": "Lean trim film OK. 12960 ticks, 10 runs, 5 holds, 5 misses.",
+  "mixture": "Lean mixture OK. 101 choices. First whole percent 6 (101 means none).",
+  "reflexFilm": "Lean Reflex film OK. 25920 ticks, 20 runs, 14 holds, 6 misses.",
+  "reflexReplay": "Lean reflex OK. 23552 measured decisions. 7056 used the extra action. 16496 used the baseline."
+}

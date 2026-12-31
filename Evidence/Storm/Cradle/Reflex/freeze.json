@@ -1,0 +1,18 @@
+{
+  "parent": "37941c7406531a32a9b546b9508b34625cb8dbe246c05628c6def319709e2d15",
+  "files": {
+    "research/reflex.hpp": "7a62166ae7fe245765dea9675a978e34d8c2656ee4a529ec94a4310b5b1290e7",
+    "research/reflex_batch.cpp": "1aa0926138b43d0ab05354f14a50264f74851e5a2d41dc2b8a5ae62210b2c2e7",
+    "research/reflex_build.py": "63e063540a921f7ea17ecd8ce2a1c22aacd104ef115bdc63462f1382d1a20a5e",
+    "research/reflex_engine.py": "2d976ebf626ca0bcda2eb06c6543b0df9d9c0ddbe21ed388a1d5b1d55e5661ab",
+    "research/reflex_train.py": "b2d2616ab73bbd4053446704d39b3eb7cfc92dd5c0a7480cdba165913351f736",
+    "research/reflex_select.py": "b544f65d3c62b32238830c24c99f8b060d88573433d1698897295727913b1083",
+    "research/reflex_study.py": "f8987925e18ca616d3b5e95741fc8ce5f0eb58c6d1037e243556f8f5e4fa7eb2",
+    "research/reflex-plan.json": "6ff29687de9306956289540f6683c83864f5044fc872885dbd0539877cb88787",
+    "Evidence/Storm/Cradle/Reflex/Pulse.json": "1a86798e746bd471423ea54d44c93fc6f682ab35196f2a828a12db57a70d1f14",
+    "Evidence/Storm/Cradle/Reflex/Careful.json": "caa2fb25057c050f8ba3b112d98f60245e366fa57f17a995d531aff54608e990",
+    "Evidence/Storm/Cradle/Reflex/choice.json": "e8e129d9bf92f8bfb5a8d3616299669a1f5c598e0e8fd5b2a826323b5f6b7ec6",
+    "Evidence/Storm/Cradle/Reflex/grid.json": "70565e196b97453bd8be43a490a0a41f0a6eb517bf43bbad20b163656cf64bb7",
+    "Evidence/Storm/Cradle/Reflex/development.npz": "0130e55d2958e72499c41a332999adb0c9504c461a2f6701d9d89758bd45bb46"
+  }
+}

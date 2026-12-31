@@ -1,0 +1,16 @@
+{
+  "parent": "5b8eefae146dcfd591db30e82fd3e7dcf8cab85b5cc939991e72526caf9a4171",
+  "research/cradle.xml": "c53f94bfcf976ebf59bfc9e334faf1e9c264eae144631a5cef8b640d00222754",
+  "research/cradle_build.py": "0cf7e5db71ca23873394760289ead0ab7ffe99a8ccb79e640e82b6e59876b866",
+  "research/cradle.hpp": "878f92c9700c5169f1073b6dbd9ea622617406902bdbd62bf7c53f6c47ed9e2c",
+  "research/cradle_engine.py": "d8c63ac389f239aaaf9958659c3b4296e0a8260e280f428db256db5aa797ea98",
+  "research/cradle_train.py": "dee5f10ef69fd795290735e49f6e6376f31098c9ce1c14e3b779d8dff79fc451",
+  "research/cradle_panel.py": "d5483979e01407510a149fff2a5906627f47a0eeaa58f298f72b1c3b9ad00bc9",
+  "research/cradle-plan.json": "7fddf59632e65e074852781f4f34cc934f7c6d16e3103fba3db1eb4cbfdd9796",
+  "research/monitor.hpp": "0932ab8f0d8d98bb0be9a1a36647659ecd9c1de212b9638bdc076876de74521a",
+  "research/watch_build.py": "24bfe2b802aaa502989869653a1a2d7b92a2586b5bfe69c19777143f26d1fb08",
+  "research/watch.py": "034cf344b57b8787c025cbc02f00c73e6aa47c44f8b58bf7c99344479699f49a",
+  "Evidence/Storm/Cradle/Local.json": "6c50cb66f7d617234e1e35f580a3fde6d2317f4dc9416ed8b2b8cf5e7006941c",
+  "Evidence/Storm/Cradle/Crosscheck.json": "cda28db7ff1febdf6224af6ce87527a760891dd8931e0f17cb87703eff676123",
+  "Evidence/Storm/Cradle/Forecast.json": "9d464b0254d30ec16da53bdb3117fc3bf402c995f35b63d32984984efd26ab50"
+}

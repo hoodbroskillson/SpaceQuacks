@@ -1,0 +1,222 @@
+[
+  {
+    "group": "Yaw 2016",
+    "ids": [
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141
+    ],
+    "comparisons": 78,
+    "raw": {
+      "B_nNm": 311438795,
+      "outward_nNm": 311438799,
+      "from_id": 141,
+      "to_id": 137,
+      "flips": 23
+    },
+    "corrected": {
+      "B_nNm": 216943862,
+      "outward_nNm": 216943866,
+      "from_id": 138,
+      "to_id": 137,
+      "flips": 24
+    }
+  },
+  {
+    "group": "Yaw 100%",
+    "ids": [
+      646,
+      647,
+      648,
+      649,
+      650,
+      651,
+      652
+    ],
+    "comparisons": 21,
+    "raw": {
+      "B_nNm": 163440304,
+      "outward_nNm": 163440308,
+      "from_id": 646,
+      "to_id": 648,
+      "flips": 4
+    },
+    "corrected": {
+      "B_nNm": 118863010,
+      "outward_nNm": 118863014,
+      "from_id": 649,
+      "to_id": 652,
+      "flips": 9
+    }
+  },
+  {
+    "group": "Yaw 70%",
+    "ids": [
+      667,
+      668,
+      669,
+      670,
+      671,
+      672,
+      673
+    ],
+    "comparisons": 21,
+    "raw": {
+      "B_nNm": 296589158,
+      "outward_nNm": 296589162,
+      "from_id": 667,
+      "to_id": 670,
+      "flips": 2
+    },
+    "corrected": {
+      "B_nNm": 96517050,
+      "outward_nNm": 96517054,
+      "from_id": 668,
+      "to_id": 670,
+      "flips": 5
+    }
+  },
+  {
+    "group": "Yaw 50%",
+    "ids": [
+      681,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687
+    ],
+    "comparisons": 21,
+    "raw": {
+      "B_nNm": 237227760,
+      "outward_nNm": 237227764,
+      "from_id": 681,
+      "to_id": 684,
+      "flips": 2
+    },
+    "corrected": {
+      "B_nNm": 68143151,
+      "outward_nNm": 68143155,
+      "from_id": 682,
+      "to_id": 687,
+      "flips": 6
+    }
+  },
+  {
+    "group": "Pulse",
+    "ids": [
+      922,
+      923,
+      924,
+      925,
+      926,
+      927,
+      928,
+      929
+    ],
+    "comparisons": 28,
+    "raw": {
+      "B_nNm": 266492140,
+      "outward_nNm": 266492144,
+      "from_id": 924,
+      "to_id": 926,
+      "flips": 4
+    },
+    "corrected": {
+      "B_nNm": 141003027,
+      "outward_nNm": 141003031,
+      "from_id": 924,
+      "to_id": 928,
+      "flips": 2
+    }
+  },
+  {
+    "group": "Helix 0",
+    "ids": [
+      988,
+      989,
+      990,
+      991
+    ],
+    "comparisons": 6,
+    "raw": {
+      "B_nNm": 126757097,
+      "outward_nNm": 126757101,
+      "from_id": 990,
+      "to_id": 989,
+      "flips": 0
+    },
+    "corrected": {
+      "B_nNm": 87116270,
+      "outward_nNm": 87116274,
+      "from_id": 990,
+      "to_id": 989,
+      "flips": 0
+    }
+  },
+  {
+    "group": "Helix -20",
+    "ids": [
+      1034,
+      1035,
+      1036,
+      1037
+    ],
+    "comparisons": 6,
+    "raw": {
+      "B_nNm": 211044600,
+      "outward_nNm": 211044604,
+      "from_id": 1037,
+      "to_id": 1034,
+      "flips": 0
+    },
+    "corrected": {
+      "B_nNm": 147543606,
+      "outward_nNm": 147543610,
+      "from_id": 1037,
+      "to_id": 1034,
+      "flips": 0
+    }
+  },
+  {
+    "group": "Dynamic yaw",
+    "ids": [
+      1069,
+      1081,
+      1094,
+      1106,
+      1120,
+      1126,
+      1131,
+      1134,
+      1139,
+      1141
+    ],
+    "comparisons": 45,
+    "raw": {
+      "B_nNm": 749771629,
+      "outward_nNm": 749771633,
+      "from_id": 1141,
+      "to_id": 1081,
+      "flips": 0
+    },
+    "corrected": {
+      "B_nNm": 537877533,
+      "outward_nNm": 537877537,
+      "from_id": 1141,
+      "to_id": 1069,
+      "flips": 0
+    }
+  }
+]

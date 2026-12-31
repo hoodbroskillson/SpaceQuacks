@@ -1,0 +1,13 @@
+{
+  "question": "How large is the tradeoff between normal hard weather and a reversal at the 5 m trigger? Repeat once with the identical pilot. Evaluate all starts in both weather settings.",
+  "timing": "Planned after the 8192-case normal wind result was seen. That test keeps its own verdict. No pooling, no further sample size change, no selection of a new pilot, and no threshold changes.",
+  "seed": 1100000, "blocks": 1024, "batch": 64, "starts": 65536,
+  "weather": ["normal","reversal"],
+  "pilots": ["Level","Pulse","Reflex"],
+  "comparisons": [["Reflex","Level"],["Reflex","Pulse"]],
+  "primary": "Compare Reflex with Early trim. Require a lower gain bound above 0.005 after reversal, a lower bound above -0.005 in normal hard wind, and separate additional-contact and additional-missing upper bounds at most 0.005 under each. Always report both comparisons.",
+  "inference": "Use the same one-sided error probability 1/4320 as in the initial study, including for effects of the admission rule relative to unrestricted Pulse. A union bound for this replication covers 24 tails. Include all pairs, even if no handoff or estimate.",
+  "alphaDenominator": 4320, "margin": 0.005,
+  "mixture": "Consider only mixtures of these two hard distributions for the primary comparison. Weight BOTH endpoint bounds by the stated share of sudden reversals. Report the first whole percent where the lower advantage bound exceeds 0.005 and both additional-risk limits are met. The share is hypothetical. No estimate of event frequency is available.",
+  "integrity": "Three pilots per start per weather, independently integrated from reset, with a shared trigger timestamp. Compare the full set of game, clearance, support and handoff metrics for the chosen branch. Retain every outcome, signal, choice, initial identifier, and SHA-256 for every block of raw results. No pilot may use a forecast."
+}

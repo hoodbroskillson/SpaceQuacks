@@ -1,0 +1,11 @@
+{
+  "run": "flightline",
+  "seed": 17047,
+  "founders": 10000,
+  "pop": 224,
+  "generations": 161,
+  "tests": 4,
+  "jobs": 12,
+  "warm": null,
+  "sigma": 0.16
+}

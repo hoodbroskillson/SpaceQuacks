@@ -1,0 +1,58 @@
+import {chromium} from 'playwright-core';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+import {mkdirSync,readFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+mkdirSync('.staging',{recursive:true});
+const browser=await chromium.launch({channel:'chrome',headless:true,args:['--enable-gpu','--no-first-run','--enable-unsafe-swiftshader','--disable-background-timer-throttling']});
+const errors=[];
+try{
+ const url=process.argv[2];
+ const page=await browser.newPage({viewport:{width:1370,height:880},offline:!url,acceptDownloads:true});
+ page.on('console',m=>{if(m.type()==='error'){console.error(m.text().slice(0,600));errors.push(m.text().slice(0,300))}});
+ page.on('pageerror',m=>{errors.push(String(m));console.error(m)});
+ const L=s=>page.locator('#'+s);
+ const image=async name=>page.screenshot({path:'.staging/check-'+name+'.jpg',quality:94});
+ const click=s=>L(s).click({timeout:6400});
+ const tab=async k=>page.locator('nav button[data-tab='+k+']').click();
+ const jump=async(id,n)=>{await L(id).evaluate((el,n)=>{el.value=n;el.dispatchEvent(new Event('input'))},n);await page.waitForTimeout(400)};
+ await page.goto(url||pathToFileURL(path.resolve('SpaceQuacks.html')).toString());
+ await L('boot').waitFor({state:'hidden',timeout:27000});
+ await tab('report');await page.click('#bench summary');
+ async function test(label,seed,num,level='1',size='32'){
+    await L('trySeed').fill(String(seed));await L('tryCount').selectOption(size);
+    await L('trySwitch').selectOption(String(num));await L('tryLevel').selectOption(level);
+    await click('runTest');await L('trialResults').scrollIntoViewIfNeeded();
+    await L('stopTest').waitFor({state:'hidden',timeout:120000});
+    if(await L('tryError').isVisible())throw Error(await L('tryError').textContent());
+    console.log(label,await L('tryTitle').textContent(),await L('tryStatus').textContent(),await L('tryOn').textContent(),await L('tryOff').textContent());
+    assert.match(await L('tryStatus').textContent(),/COMPLETE/);
+    assert.equal(await L('tryWhich').locator('option').count(),Number(size));
+    await L('bench').scrollIntoViewIfNeeded();await image(label);
+    let downloading=page.waitForEvent('download');await click('tryExport');
+    const file=await downloading,dest=path.resolve('.staging/check-'+label+'.csv');await file.saveAs(dest);
+    const rows=readFileSync(dest,'utf8').trim().split('\n');
+    assert.equal(rows.length,1+2*size);
+    await L('tryWhich').selectOption('7');await click('tryFly');
+    await page.waitForFunction(()=>document.getElementById('course').textContent.includes('Pair 8'),null,{timeout:10000});
+    await jump('seek',1050);await L('arrived').waitFor({state:'visible',timeout:10000});
+    const row=rows[15].split(',');
+    assert.equal(await L('readTime').textContent(),'T+ '+Number(row[10]).toFixed(2).padStart(5,'0'));
+    assert.equal(await L('verdict').textContent()==='Booster caught',row[8]==='1');
+    await tab('report');
+ }
+ await test('forty',8237191,40,'1','128');
+ await tab('lab');await click('openCoach');
+ await L('pilotFile').setInputFiles(path.resolve('Pilots/Reverse-654321.json'));
+ await L('flyPilot').waitFor({state:'visible'});await image('imported');
+ await tab('report');await L('tryPilot').selectOption('mine');
+ await page.setViewportSize({width:390,height:844});
+ await test('reverse',8237191,40);
+ await page.setViewportSize({width:1150,height:810});
+ await L('tryPilot').selectOption('leader');
+ await test('wind',329715,8,'2.35');
+ await click('runTest');await click('stopTest');await page.waitForTimeout(990);
+ assert.match(await L('tryStatus').textContent(),/STOPPED/);
+ assert.equal(await L('runTest').isEnabled(),true);
+ assert.deepEqual(errors,[]);
+}finally{await browser.close()}

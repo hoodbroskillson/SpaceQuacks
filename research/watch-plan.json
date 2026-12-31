@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "aim": "Fresh prospective response to previously observed sign inversion, preserving original trials.",
+  "settings": "First 20 ticks local. At least 14 pairs with RMS at least 0.02, magnitudes within a factor of four and cosine similarity at least 0.5. Only authorize already certified dual-mast profile. A separate exploratory wide variant includes medium profiles. No retraining or reclassification in this study.",
+  "scope": "Hard weather only. Normal and inverted instrument worlds paired on the same 8192 new approaches. Actual steering adaptation and local estimates remain active. A, F, Watch, Wide and always-preview C. No recovery of the original gate certificate is assumed.",
+  "seed": 710000,
+  "n": 128,
+  "blocks": 64,
+  "training": 0,
+  "margin": 0.005,
+  "contrasts": [
+    [
+      "Watch",
+      "A"
+    ],
+    [
+      "Watch",
+      "F"
+    ],
+    [
+      "Wide",
+      "A"
+    ],
+    [
+      "Wide",
+      "F"
+    ],
+    [
+      "Wide",
+      "C"
+    ],
+    [
+      "F",
+      "A"
+    ],
+    [
+      "C",
+      "A"
+    ]
+  ],
+  "confidence": "Separate 95% family for two wiring polarities and all listed contrasts, same paired limits as main. Benefits under normal operation and non-inferiority under reversed polarity examined separately. Wide is exploratory."
+}

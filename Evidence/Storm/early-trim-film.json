@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Early-Trim-X.mp4",
+    "bytes": 22319149,
+    "sha256": "09373ec2f0c07148294feadbfa88a1e9f27fa27f48b9dd0e929c5d6a01406664",
+    "width": 1080,
+    "height": 1350,
+    "frames": 720,
+    "frameRate": 30,
+    "audioHz": 48000,
+    "seconds": 24,
+    "integratedLUFS": -13.9,
+    "truePeak": -1.2,
+    "fastStart": true,
+    "decode": true
+  },
+  {
+    "file": "Early-Trim-Master.mp4",
+    "bytes": 72394550,
+    "sha256": "b4f3284580ca87cf046ae7c19cf45eb61a0bca4b54fc2b431e823bf79868fe82",
+    "width": 1728,
+    "height": 2160,
+    "frames": 1440,
+    "frameRate": 60,
+    "audioHz": 48000,
+    "seconds": 24,
+    "integratedLUFS": -13.9,
+    "truePeak": -1.4,
+    "fastStart": true,
+    "decode": true
+  }
+]

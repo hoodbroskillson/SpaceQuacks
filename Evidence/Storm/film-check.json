@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Storm-Duck-X.mp4",
+    "bytes": 21383395,
+    "sha256": "9066576fe9550019b9d8f1d55b78cce9c3fe8e46248b64b2578dc79893b751ea",
+    "width": 1080,
+    "height": 1350,
+    "frames": 720,
+    "frameRate": 30,
+    "audioHz": 48000,
+    "seconds": 24,
+    "integratedLUFS": -13.9,
+    "truePeak": -1.2,
+    "fastStart": true,
+    "decode": true
+  },
+  {
+    "file": "Storm-Duck-Master.mp4",
+    "bytes": 71987212,
+    "sha256": "76b545e78b866d6632bfbefe0f68b02377ba5a6b1853311b9e2a0b15c0a6d88c",
+    "width": 1728,
+    "height": 2160,
+    "frames": 1440,
+    "frameRate": 60,
+    "audioHz": 48000,
+    "seconds": 24,
+    "integratedLUFS": -13.9,
+    "truePeak": -1.4,
+    "fastStart": true,
+    "decode": true
+  }
+]

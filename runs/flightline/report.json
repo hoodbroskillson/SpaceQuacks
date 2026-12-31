@@ -1,0 +1,73 @@
+{
+  "seed": 941523,
+  "validation_used_for_selection": true,
+  "results": {
+    "normal": {
+      "n": 2048,
+      "caught": 2048,
+      "rate": 1.0,
+      "median_miss_m": 0.014557348411483362,
+      "median_vertical_m_s": 0.06186835310446551,
+      "p95_miss_m": 0.032975844485535984,
+      "corrections": 0,
+      "max_joint_error_mm": 0.3428945255559319,
+      "median_identify_s": null
+    },
+    "rewired": {
+      "n": 2048,
+      "caught": 2048,
+      "rate": 1.0,
+      "median_miss_m": 0.01476291287955557,
+      "median_vertical_m_s": 0.0622412682628978,
+      "p95_miss_m": 0.033345965000995535,
+      "corrections": 2048,
+      "max_joint_error_mm": 0.3428945255559319,
+      "median_identify_s": 0.13999999999999968
+    },
+    "frozen": {
+      "n": 2048,
+      "caught": 0,
+      "rate": 0.0,
+      "median_miss_m": 1.2001058104553564,
+      "median_vertical_m_s": 0.22018272317709023,
+      "p95_miss_m": 38.024933180026785,
+      "corrections": 0,
+      "max_joint_error_mm": 0.3428945255559319,
+      "median_identify_s": null
+    },
+    "disconnected": {
+      "n": 2048,
+      "caught": 0,
+      "rate": 0.0,
+      "median_miss_m": 24.39088164313773,
+      "median_vertical_m_s": 82.9815185119451,
+      "p95_miss_m": 38.0095399493353,
+      "corrections": 0,
+      "max_joint_error_mm": 0.0,
+      "median_identify_s": null
+    },
+    "stress": {
+      "n": 1024,
+      "caught": 1023,
+      "rate": 0.9990234375,
+      "median_miss_m": 0.02588873105413593,
+      "median_vertical_m_s": 0.06631014864563614,
+      "p95_miss_m": 0.06088641815760385,
+      "corrections": 1024,
+      "max_joint_error_mm": 0.3743054165239387,
+      "median_identify_s": 0.0600000000000005
+    }
+  },
+  "leader": 58,
+  "training_flights": 212032,
+  "candidates": 45840,
+  "initial_attempts": 40000,
+  "initial_catches": 0,
+  "first_catch": 4,
+  "sha256": {
+    "pilot.json": "2c001b58fe942646b2077ae4d0ad40f2a5422668021d6b3fbf69b10522c5331e",
+    "core.cpp": "e5dacaad2b8c1e81d09b7bcfeb2b105aeab8680b17846b9ecab25c8365869bad",
+    "cockpit.xml": "3f8d2f1f7dd8835a81b3be0b7298b9ea6edf1b7e279bdd4c3e6322ee0b425e76",
+    "evolve.py": "d04fdc0ddae1dc553745e1208e883ecec891b3175d1c14b87a94e2e336dfd31f"
+  }
+}

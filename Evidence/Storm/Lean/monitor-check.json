@@ -1,0 +1,12 @@
+{
+  "courses": 8192,
+  "pairedDecisions": 16384,
+  "fullFlights": 24576,
+  "accepted": 3992,
+  "rejected": 12392,
+  "prefixFrames": 9594536,
+  "closedFrames": 9167361,
+  "scale": 1000000000000,
+  "sourceHash": "17bfcdc4789f997b1d47db11cd767c7d9b76dcac6c912dcc800c6cfcd41518d5",
+  "projectionHash": "174427e4fce75a1c4268cbf1d3a0cfb97763be362f5732e4b96cc0f975d6dc12"
+}

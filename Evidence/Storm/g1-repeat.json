@@ -1,0 +1,33 @@
+{
+  "sha256": {
+    "audit.json": "810bda2a1ab6a5888667880caa80cc6b606545f2ca6dea03fcf04a8757547e70",
+    "bounds.json": "9b071550d8c12565bb481e9752de105adf7d1b1a4142e594696872066fd5b475",
+    "contrasts.csv": "8ec240c4fa6c6dde6cf4f9267b9b5b4b743e34c901df0df9820eed7dbd65627b",
+    "prediction-details.csv": "cbe98cb33e4365e5e35f78751725629d3dace3c9a3d238fd70bc47c359323c61",
+    "prediction.csv": "17f5320acd3fa5d3c25778509cfec9c0b8a97d647e6d2e5efc817d95fda4703a",
+    "split.json": "ae7f3462a0d99d7b6071c90352adaa9ecc4cd88f26e922c34ba1ea5b3d7ed6af",
+    "verification.csv": "3c68997742c1888b84f45d3ba9b04fe79b552910f0137e7cdd5a97fb38618622"
+  },
+  "singleWorker": {
+    "prediction.csv": {
+      "rows": 15,
+      "differingCells": 66,
+      "largestAbsoluteDifference": {
+        "first_RMSE": 8.881784197001252e-16,
+        "second_RMSE": 4.440892098500626e-16,
+        "mean_record_RMSE": 3.3306690738754696e-16,
+        "median_record_RMSE": 9.992007221626409e-16,
+        "maxAbsBand": 4.440892098500626e-14
+      }
+    },
+    "prediction-details.csv": {
+      "rows": 480,
+      "differingCells": 1307,
+      "largestAbsoluteDifference": {
+        "second_RMSE": 2.1094237467877974e-15,
+        "max_abs": 5.684341886080802e-14,
+        "first_RMSE": 9.325873406851315e-15
+      }
+    }
+  }
+}

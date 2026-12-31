@@ -1,0 +1,7 @@
+{
+  "parent": "63a96ca6d192df96eba0a0af167d02464616069345d0c2abe9f71fdee812dbee",
+  "research/decision.json": "1e34c0819dad86dd440ee5bac08ddbc9aab8c8b9f3c27e987ff646a691463025",
+  "research/decision.py": "cecad7c16c856b8e4abf211dd46533cb145dc7c1cb7413e339afa1909a4bc9aa",
+  "research/trace_build.py": "bc42222104f3b67baa4dbb54963c315c29776c945b22ff6e3a2cfe24a9b164c2",
+  "research/trace_rail.py": "112214ef3f697e0af2b54f2e1741bfafa91b57771e8310dbd43e80f2f82b4ef3"
+}

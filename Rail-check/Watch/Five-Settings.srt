@@ -1,0 +1,58 @@
+1
+00:00:00,000 --> 00:00:02,030
+[Music. A Microduck chirps.
+Its beak grips a joystick.]
+
+2
+00:00:02,040 --> 00:00:04,110
+[The virtual duck flies a booster
+into two tower arms.]
+
+3
+00:00:04,120 --> 00:00:06,390
+[Clank. Normal wind.
+Both rails take the load.]
+
+4
+00:00:06,400 --> 00:00:08,330
+[Same approach. At 5 metres,
+the steady push reverses.]
+
+5
+00:00:08,340 --> 00:00:09,990
+[Both rail springs are now
+twice as stiff.]
+
+6
+00:00:10,000 --> 00:00:11,990
+[The second rail misses
+its 0.75 second deadline.]
+
+7
+00:00:12,000 --> 00:00:14,190
+[Reflex uses six motion readings.
+The beak steers after 120 ms.]
+
+8
+00:00:14,200 --> 00:00:16,340
+[Early Trim on the left.
+Reflex closes the gap on the right.]
+
+9
+00:00:16,350 --> 00:00:19,060
+[Clang. Second load at 1.6575 s
+versus 0.445 s. Only Reflex holds.]
+
+10
+00:00:19,070 --> 00:00:21,200
+[One selected pair. Five settings.
+Ten contact replays in sync.]
+
+11
+00:00:21,210 --> 00:00:22,900
+[Early Trim holds zero of five.
+Reflex holds all five.]
+
+12
+00:00:22,910 --> 00:00:24,000
+[Quack. The real duck is in the mail.]

@@ -1,0 +1,8 @@
+{
+  "alteredSamples": 11,
+  "contactPatterns": 625,
+  "patterns": 1024,
+  "source": "332335089ae1157596cb35012e4b0a9630453d1e6fff561e45379ed61950fc3f",
+  "test": "0d3eab8313f569c007e29327b1f01addd1965028482a2509c7445f00489a83c3",
+  "thresholdTests": 25
+}

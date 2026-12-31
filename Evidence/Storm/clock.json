@@ -1,0 +1,110 @@
+{
+  "scope": "First 512 recorded hard approaches. Node worker, 20 ms release slot. Inputs already averaged across probes. Excludes acquisition, physics, rendering and startup. Host timings vary. Stress discards eligible ticks 0,5,10,... in addition to actual misses.",
+  "version": "v22.23.2",
+  "n": 512,
+  "local": 450,
+  "C": {
+    "attempts": 138240,
+    "valid": 123682,
+    "misses": [],
+    "stressDiscards": 24778,
+    "computeMicroseconds": {
+      "p50": 0.5,
+      "p95": 1,
+      "p99": 1.5,
+      "p999": 9.7,
+      "max": 134
+    },
+    "roundTripMicroseconds": {
+      "p50": 18.7,
+      "p95": 37.7,
+      "p99": 63.3,
+      "p999": 152.1,
+      "max": 954.6
+    },
+    "summary": {
+      "C": {
+        "idealClock": {
+          "arrivals": 487,
+          "rescues": 38,
+          "spoils": 1,
+          "changed": 0
+        },
+        "charged": {
+          "arrivals": 487,
+          "rescues": 38,
+          "spoils": 1,
+          "changed": 0
+        },
+        "stress": {
+          "arrivals": 485,
+          "rescues": 35,
+          "spoils": 0,
+          "changed": 6
+        }
+      },
+      "F": {
+        "idealClock": {
+          "arrivals": 475,
+          "rescues": 25,
+          "spoils": 0,
+          "changed": 0
+        },
+        "charged": {
+          "arrivals": 475,
+          "rescues": 25,
+          "spoils": 0,
+          "changed": 0
+        },
+        "stress": {
+          "arrivals": 450,
+          "rescues": 0,
+          "spoils": 0,
+          "changed": 25
+        }
+      }
+    }
+  },
+  "D": {
+    "attempts": 138240,
+    "valid": 123682,
+    "misses": [],
+    "stressDiscards": 24778,
+    "computeMicroseconds": {
+      "p50": 0.1,
+      "p95": 0.2,
+      "p99": 0.5,
+      "p999": 1.6,
+      "max": 36.8
+    },
+    "roundTripMicroseconds": {
+      "p50": 17.8,
+      "p95": 29.3,
+      "p99": 50.8,
+      "p999": 130.4,
+      "max": 944.8
+    },
+    "summary": {
+      "D": {
+        "idealClock": {
+          "arrivals": 487,
+          "rescues": 41,
+          "spoils": 4,
+          "changed": 0
+        },
+        "charged": {
+          "arrivals": 487,
+          "rescues": 41,
+          "spoils": 4,
+          "changed": 0
+        },
+        "stress": {
+          "arrivals": 484,
+          "rescues": 39,
+          "spoils": 5,
+          "changed": 3
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "closedApproaches": 38,
+  "closedFrames": 27997,
+  "sharedPrefixFrames": 45592,
+  "legacyMaxDelta": 2.180894353998042e-13,
+  "negativeInputTests": 5,
+  "stampRejects": 8,
+  "causalPacketChecks": 64,
+  "firstLocal": 1,
+  "local32": 32
+}

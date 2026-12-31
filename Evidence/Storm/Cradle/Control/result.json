@@ -1,0 +1,309 @@
+{
+  "freeze": "4d08c7e8749bd88d316f43c55395600ec499be11a6710236efb014e273bffe09",
+  "panels": {
+    "normal": {
+      "pilots": {
+        "A": {
+          "n": 8192,
+          "held": 2379,
+          "entered": 2479,
+          "collision": 2962,
+          "failedApproach": 15,
+          "enabled": 0
+        },
+        "Earlier": {
+          "n": 8192,
+          "held": 3832,
+          "entered": 4865,
+          "collision": 3856,
+          "failedApproach": 15,
+          "enabled": 0
+        },
+        "Late": {
+          "n": 8192,
+          "held": 3081,
+          "entered": 3198,
+          "collision": 573,
+          "failedApproach": 15,
+          "enabled": 0
+        },
+        "RigLocal": {
+          "n": 8192,
+          "held": 4335,
+          "entered": 4384,
+          "collision": 608,
+          "failedApproach": 15,
+          "enabled": 0
+        },
+        "Bypass": {
+          "n": 8192,
+          "held": 4339,
+          "entered": 4389,
+          "collision": 602,
+          "failedApproach": 15,
+          "enabled": 4298
+        },
+        "RigCheck": {
+          "n": 8192,
+          "held": 4340,
+          "entered": 4389,
+          "collision": 602,
+          "failedApproach": 15,
+          "enabled": 3957
+        }
+      },
+      "pairs": {
+        "Earlier-A": {
+          "n": 8192,
+          "gain": 1618,
+          "loss": 165,
+          "net": 0.1773681640625,
+          "low": 0.15778992799847694,
+          "high": 0.19661788865776444,
+          "addedContacts": 1652,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.21635452645813946,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": false,
+          "passes": false
+        },
+        "Late-A": {
+          "n": 8192,
+          "gain": 753,
+          "loss": 51,
+          "net": 0.085693359375,
+          "low": 0.0723048930401241,
+          "high": 0.09890945014525893,
+          "addedContacts": 36,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.00730420482695756,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": false,
+          "passes": false
+        },
+        "RigLocal-Earlier": {
+          "n": 8192,
+          "gain": 673,
+          "loss": 170,
+          "net": 0.0614013671875,
+          "low": 0.046274105413913705,
+          "high": 0.0764111912765757,
+          "addedContacts": 0,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.0009061503636387694,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": true,
+          "passes": true
+        },
+        "RigLocal-Late": {
+          "n": 8192,
+          "gain": 1289,
+          "loss": 35,
+          "net": 0.153076171875,
+          "low": 0.13740979770768347,
+          "high": 0.16844292926355864,
+          "addedContacts": 567,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.07875457433814072,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": false,
+          "passes": false
+        },
+        "RigCheck-Bypass": {
+          "n": 8192,
+          "gain": 1,
+          "loss": 0,
+          "net": 0.0001220703125,
+          "low": -0.0009060776811072599,
+          "high": 0.0011964657462275043,
+          "addedContacts": 0,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.0009061503636387694,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": true,
+          "passes": false
+        },
+        "RigCheck-RigLocal": {
+          "n": 8192,
+          "gain": 23,
+          "loss": 18,
+          "net": 0.0006103515625,
+          "low": -0.003144923212794139,
+          "high": 0.004360791742106029,
+          "addedContacts": 6,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.002293965951027893,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": true,
+          "passes": false
+        },
+        "Bypass-RigLocal": {
+          "n": 8192,
+          "gain": 23,
+          "loss": 19,
+          "net": 0.00048828125,
+          "low": -0.0033114101785863357,
+          "high": 0.0042842011663890706,
+          "addedContacts": 6,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.002293965951027893,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": true,
+          "passes": false
+        }
+      }
+    },
+    "reversed": {
+      "pilots": {
+        "A": {
+          "n": 8192,
+          "held": 2379,
+          "entered": 2479,
+          "collision": 2962,
+          "failedApproach": 15,
+          "enabled": 0
+        },
+        "Earlier": {
+          "n": 8192,
+          "held": 3832,
+          "entered": 4865,
+          "collision": 3856,
+          "failedApproach": 15,
+          "enabled": 0
+        },
+        "Late": {
+          "n": 8192,
+          "held": 3081,
+          "entered": 3198,
+          "collision": 573,
+          "failedApproach": 15,
+          "enabled": 0
+        },
+        "RigLocal": {
+          "n": 8192,
+          "held": 4335,
+          "entered": 4384,
+          "collision": 608,
+          "failedApproach": 15,
+          "enabled": 0
+        },
+        "Bypass": {
+          "n": 8192,
+          "held": 4316,
+          "entered": 4366,
+          "collision": 620,
+          "failedApproach": 15,
+          "enabled": 4298
+        },
+        "RigCheck": {
+          "n": 8192,
+          "held": 4335,
+          "entered": 4384,
+          "collision": 608,
+          "failedApproach": 15,
+          "enabled": 1
+        }
+      },
+      "pairs": {
+        "Earlier-A": {
+          "n": 8192,
+          "gain": 1618,
+          "loss": 165,
+          "net": 0.1773681640625,
+          "low": 0.15778992799847694,
+          "high": 0.19661788865776444,
+          "addedContacts": 1652,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.21635452645813946,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": false,
+          "passes": false
+        },
+        "Late-A": {
+          "n": 8192,
+          "gain": 753,
+          "loss": 51,
+          "net": 0.085693359375,
+          "low": 0.0723048930401241,
+          "high": 0.09890945014525893,
+          "addedContacts": 36,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.00730420482695756,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": false,
+          "passes": false
+        },
+        "RigLocal-Earlier": {
+          "n": 8192,
+          "gain": 673,
+          "loss": 170,
+          "net": 0.0614013671875,
+          "low": 0.046274105413913705,
+          "high": 0.0764111912765757,
+          "addedContacts": 0,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.0009061503636387694,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": true,
+          "passes": true
+        },
+        "RigLocal-Late": {
+          "n": 8192,
+          "gain": 1289,
+          "loss": 35,
+          "net": 0.153076171875,
+          "low": 0.13740979770768347,
+          "high": 0.16844292926355864,
+          "addedContacts": 567,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.07875457433814072,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": false,
+          "passes": false
+        },
+        "RigCheck-Bypass": {
+          "n": 8192,
+          "gain": 27,
+          "loss": 8,
+          "net": 0.0023193359375,
+          "low": -0.0010592206379535197,
+          "high": 0.005674205190312686,
+          "addedContacts": 4,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.0018884536317799946,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": true,
+          "passes": false
+        },
+        "RigCheck-RigLocal": {
+          "n": 8192,
+          "gain": 0,
+          "loss": 0,
+          "net": 0.0,
+          "low": -0.0009061503636387694,
+          "high": 0.0009061503636387694,
+          "addedContacts": 0,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.0009061503636387694,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": true,
+          "passes": false
+        },
+        "Bypass-RigLocal": {
+          "n": 8192,
+          "gain": 8,
+          "loss": 27,
+          "net": -0.0023193359375,
+          "low": -0.005674205190312686,
+          "high": 0.0010592206379535197,
+          "addedContacts": 16,
+          "addedNonArrivals": 0,
+          "contactUpper": 0.00409518395177353,
+          "missingUpper": 0.0009061503636387694,
+          "passesExtraLimits": true,
+          "passes": false
+        }
+      }
+    }
+  }
+}

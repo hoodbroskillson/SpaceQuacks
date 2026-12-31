@@ -1,0 +1,56 @@
+1
+00:00:00,000 --> 00:00:02,030
+[Music. A robot duck chirps,
+its beak on a joystick.]
+
+2
+00:00:02,040 --> 00:00:04,110
+[Engines rumble as a simulated
+rocket drops toward the tower.]
+
+3
+00:00:04,120 --> 00:00:06,390
+[Both pilots held with good data.
+The wind signal is reversed.]
+
+4
+00:00:06,400 --> 00:00:08,240
+[The first duck trusts the sensor.]
+
+5
+00:00:08,250 --> 00:00:09,990
+[Clang. Second rail loads at 1.42 s.
+The limit is 0.75 s.]
+
+6
+00:00:10,000 --> 00:00:11,990
+[Music fades. A second pilot
+checks the rocket's motion.]
+
+7
+00:00:12,000 --> 00:00:14,190
+[The readings disagree. After 400 ms,
+the duck rejects the forecast.]
+
+8
+00:00:14,200 --> 00:00:16,470
+[Music swells. Same flight,
+same reversed sensor.]
+
+9
+00:00:16,480 --> 00:00:18,530
+[At the deadline, only the duck
+on the right has both rails loaded.]
+
+10
+00:00:18,540 --> 00:00:19,990
+[Left, too late. Right, held.]
+
+11
+00:00:20,000 --> 00:00:22,870
+[Metal clanks. The second duck holds
+in all five simulation settings.]
+
+12
+00:00:22,880 --> 00:00:24,000
+[One last quack.]

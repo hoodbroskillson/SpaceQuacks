@@ -1,0 +1,66 @@
+{
+  "flip": {
+    "evaluated": 40940,
+    "integrated": 40940,
+    "missing": 4,
+    "pairs": 4096,
+    "reportedEarlier": 256,
+    "sha256": "2153b99a53311f758742b9fa505bfb04adecf393fe25fe91bdfadbe0d0337328"
+  },
+  "forecast": {
+    "evaluated": 20470,
+    "integrated": 20470,
+    "missing": 2,
+    "pairs": 2048,
+    "reportedEarlier": 2048,
+    "sha256": "dbf49ded2cda291c68252ebf1d4975d24656ff833dbff1cdac4a0e3d85fc22c2"
+  },
+  "gust": {
+    "evaluated": 40940,
+    "integrated": 40940,
+    "missing": 4,
+    "pairs": 4096,
+    "reportedEarlier": 256,
+    "sha256": "cd38db76dc1a87e3b72e457200d7b40e58d97eaa4c5f05b5469b03bc200ab407"
+  },
+  "honest": {
+    "evaluated": 20470,
+    "integrated": 20470,
+    "missing": 2,
+    "pairs": 2048,
+    "reportedEarlier": 2048,
+    "sha256": "eaaa12e7932a280f97cd0f44e5e698d55ea491b2abddbc97ba19f4475ff010c3"
+  },
+  "normal": {
+    "evaluated": 81850,
+    "integrated": 81850,
+    "missing": 14,
+    "pairs": 8192,
+    "reportedEarlier": 256,
+    "sha256": "69ed072313fe14ff7f02ee74d3a2de358acb542d3d5db4ec47f18c037df03299"
+  },
+  "reversal": {
+    "evaluated": 81850,
+    "integrated": 81850,
+    "missing": 14,
+    "pairs": 8192,
+    "reportedEarlier": 256,
+    "sha256": "3224273315af4fd1496e3e92175cdcf471021835282431f5bc14aa4c3682161f"
+  },
+  "sensor": {
+    "evaluated": 20470,
+    "integrated": 20470,
+    "missing": 2,
+    "pairs": 2048,
+    "reportedEarlier": 2048,
+    "sha256": "b20f7014c7a331074887a83226d3ed358f6e48bf288432f8cb3f654c38e58bb8"
+  },
+  "trim": {
+    "evaluated": 81830,
+    "integrated": 81830,
+    "missing": 18,
+    "pairs": 8192,
+    "reportedEarlier": 512,
+    "sha256": "021c9eb2157de544c6c213a227719f8ff0f663ba3746cc07fdbf22cd269faab9"
+  }
+}

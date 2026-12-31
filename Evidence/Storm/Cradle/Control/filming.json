@@ -1,0 +1,11 @@
+{
+  "freeze": "4d08c7e8749bd88d316f43c55395600ec499be11a6710236efb014e273bffe09",
+  "source": 903000,
+  "blocks": 512,
+  "n": 64,
+  "eligible": 17332,
+  "nominal": 18,
+  "method": "Illustration only. Rank by the worst gap between loaded rails across all five settings. Same weights and time, require clean starts, both hold and accept honestly. Require one policy to lose sustained support under inversion.",
+  "good": [],
+  "selected": null
+}

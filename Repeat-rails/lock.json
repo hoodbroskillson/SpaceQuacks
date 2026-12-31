@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "cradle.hpp": "878f92c9700c5169f1073b6dbd9ea622617406902bdbd62bf7c53f6c47ed9e2c",
+    "cradle.xml": "c53f94bfcf976ebf59bfc9e334faf1e9c264eae144631a5cef8b640d00222754",
+    "cradle_engine.py": "d8c63ac389f239aaaf9958659c3b4296e0a8260e280f428db256db5aa797ea98",
+    "level_study.py": "53543690c0a19ab63a580974b9794bd3444b28a6186f1f05e896a12cde68b731"
+  },
+  "lock": "dc280b4d043ef8aff1366bad6e40ab9274e9eb4dd945ee7a56d7c6750405fd22",
+  "parent": {
+    "outcomes.npz": "1affa46d024d14def77cec69a79ff586d8249a6929d67e8a8b93741f48a2b9de",
+    "result.json": "10730979cde2fcfb441b539f7e26c8450a744ee7ccbfb4bd620a1101d43757ab",
+    "verification.json": "431d28b5b7c1d71405fbe97a2da21615a0278f200d64d779f4227fd1569cb2d6"
+  },
+  "plan": "e1f416389daf85bb41c6d18740ae57630e21cdc8c25ab102943369c2391e63aa",
+  "script": "9ffe4c245658bb5549fbaf0e1e73ab1e4486098cfe0884fe505632d6da5b945f"
+}

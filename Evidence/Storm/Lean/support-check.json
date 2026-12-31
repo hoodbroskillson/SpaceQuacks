@@ -1,0 +1,9 @@
+{
+  "course": 1962,
+  "runs": 20,
+  "integrationSteps": 25920,
+  "peakAndMinimumLoadMaxError": 1.9145796059660825e-13,
+  "projections": "1761b131b14d049860a4eec7c6ee78877cafe089f44009725705f9b9b3a92738",
+  "input": "86a18e8898c9b0e8e3b66b5d90d87807ab0d38c9a22d3fdca7cc8dad71ff84a7",
+  "model": "c53f94bfcf976ebf59bfc9e334faf1e9c264eae144631a5cef8b640d00222754"
+}

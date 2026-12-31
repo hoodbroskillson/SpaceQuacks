@@ -1,0 +1,103 @@
+{
+  "purpose": "Retrospective sensitivity check of fixed simulated flight pairs when the contact calculation changes. These are existing courses. No new test population, pilot, weather, threshold or forecast choices. Keep each original finding.",
+  "base": "Evidence/Storm/Cradle",
+  "pairOrder": "first baseline, then candidate",
+  "settings": [
+    "nominal",
+    "half",
+    "quarter",
+    "lowFriction",
+    "stiff"
+  ],
+  "definition": [
+    "400 Hz",
+    "800 Hz",
+    "1600 Hz",
+    "sliding friction 0.23",
+    "both rail springs 2x"
+  ],
+  "uncertainty": "Finite list only. All five settings include the same saved handoff, program and closing-arm veto. No interpolation between the settings and no physical transfer bound. Missing cases remain in the denominator.",
+  "scores": "For each pair and setting, gain is candidate hold minus baseline hold. The floor under one common setting is the smallest total over settings. The floor when each start can have its own setting is the sum of the minima over settings within each pair. The most conservative floor lets the settings differ across pilots too. For that last floor, subtract from the nominal total the number of nominal candidate holds that could fail and nominal baseline failures that could hold. Report counts and retain all losses. Give the highest number of additional contacts and missed handoffs when each pair shares one setting and that setting can vary by start.",
+  "rows": [
+    [
+      "trim",
+      "Level/hard",
+      null,
+      "LateTrim",
+      "Level",
+      8192,
+      512,
+      142
+    ],
+    [
+      "gust",
+      "Gust/normal",
+      null,
+      "Level",
+      "Mixed",
+      4096,
+      256,
+      0
+    ],
+    [
+      "flip",
+      "Gust/reversal",
+      null,
+      "Level",
+      "Mixed",
+      4096,
+      256,
+      0
+    ],
+    [
+      "normal",
+      "Reflex/normal",
+      null,
+      "Level",
+      "Reflex",
+      8192,
+      256,
+      2017
+    ],
+    [
+      "reversal",
+      "Reflex/reversal",
+      null,
+      "Level",
+      "Reflex",
+      8192,
+      256,
+      2017
+    ],
+    [
+      "honest",
+      "hard",
+      0,
+      "RigForecast",
+      "RigCheck",
+      2048,
+      2048,
+      1962
+    ],
+    [
+      "sensor",
+      "hard",
+      1,
+      "RigForecast",
+      "RigCheck",
+      2048,
+      2048,
+      1962
+    ],
+    [
+      "forecast",
+      "hard",
+      0,
+      "A",
+      "F",
+      2048,
+      2048,
+      0
+    ]
+  ]
+}

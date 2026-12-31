@@ -1,0 +1,22 @@
+{
+ "name": "space-quacks",
+ "license": "MIT",
+ "private": true,
+ "version": "1.0.0",
+ "type": "module",
+ "dependencies": {
+  "@fontsource/barlow": "5.2.6",
+  "@fontsource/barlow-condensed": "5.2.6",
+  "@fontsource/ibm-plex-mono": "5.2.7",
+  "@mujoco/mujoco": "3.10.0",
+  "three": "0.180.0"
+ },
+ "devDependencies": {
+  "esbuild": "0.25.12",
+  "playwright-core": "1.56.1"
+ },
+ "scripts": {
+  "build:storm": "esbuild web/storm.js --bundle --external:node:* --external:module --define:import.meta.url=location.href --minify --outfile=web/storm-bundle.js && esbuild web/storm-coach.js --bundle --external:node:* --external:module --define:import.meta.url=location.href --minify --outfile=web/storm-worker.js",
+  "build": "esbuild web/main.js --bundle --external:node:* --external:module --define:import.meta.url=location.href --minify --outfile=web/flight.js && esbuild web/coach.js --bundle --external:node:* --external:module --define:import.meta.url=location.href --minify --outfile=web/worker.js"
+ }
+}

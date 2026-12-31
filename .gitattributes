@@ -1,0 +1,18 @@
+# Frozen research inputs use byte-for-byte hashes, including original newlines.
+* -text
+*.npz binary
+*.npy binary
+*.woff2 binary
+*.gz binary
+*.jpg binary
+Evidence/**/*.json linguist-generated
+Evidence/**/*.csv linguist-generated
+runs/** linguist-generated
+Flight-school/*.json linguist-generated
+Flight-school/index.html linguist-generated
+Rail-check/*.json linguist-generated
+Repeat-rails/*.json linguist-generated
+tools/data-v1.json linguist-generated
+Notices/* linguist-vendored
+sim/robot/* linguist-vendored
+web/fonts/* linguist-vendored

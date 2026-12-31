@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1015">
+<title>SpaceQuacks · Flight deck</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3 21 12 5 21Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4h5v16H5zM14 4h5v16h-5z"/></symbol>
+<symbol id="restart" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2.6 7M4 5v6h6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13-1q4 4 0 8m2.5-11q7 7 0 14"/></symbol>
+<symbol id="silent" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13 1 5 5m0-5-5 5"/></symbol>
+<symbol id="swap" viewBox="0 0 24 24"><path d="M2 6h3q3 0 6 6t6 6h5m-4-4 4 4-4 4M2 18h3q1.8 0 3.8-2.7m5.4-6.6Q16 6 18 6h4m-4-4 4 4-4 4"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M16 5 9 12l7 7"/></symbol>
+<symbol id="go" viewBox="0 0 24 24"><path d="M8 5 15 12l-7 7"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-4v12l-6-4"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M3 6h5m4 0h9M3 12h12m4 0h2M3 18h3m4 0h11"/><circle cx="10" cy="6" r="2"/><circle cx="17" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="plane" viewBox="0 0 24 24"><path d="m4 19 6-5m0 6 4-3 2-5C22 6 21 3 21 3s-4 0-9 5L7 9l-3 4 5 .5L11 15l-.5 5M2 22l3-3"/></symbol>
+<symbol id="toggle" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+</svg>
+<header>
+ <div class="brand"><img src="mark.svg" alt=""><span>SPACE<span>QUACKS</span></span></div>
+ <nav aria-label="Main"><button data-tab="flight" class="active">Flight deck</button><button data-tab="lab">Training</button><button data-tab="report">Results</button></nav>
+ <div class="remote"><span class="micro" id="engine"><i class="dot"></i>Local sim</span>
+ <button class="icon" id="audio" aria-label="Enable flight sound" title="Sound (M)"><svg><use href="#silent"/></svg></button>
+ <button class="icon" id="full" aria-label="Toggle fullscreen" title="Fullscreen (F)"><svg><use href="#expand"/></svg></button></div>
+</header>
+<main id="flight">
+ <div class="stage">
+ <canvas id="view" aria-label="3D views of the booster and its Microduck pilot"></canvas>
+ <section id="exterior" class="viewport">
+  <div class="viewtop"><button id="angle" class="chip"><svg><use href="#camera"/></svg><span id="angleName">Tracking</span><svg class="little"><use href="#toggle"/></svg></button><div class="chip" id="readTime">T+ 00.00</div></div>
+  <div id="lensmenu" hidden></div>
+  <div id="event" hidden></div>
+  <div class="result" id="arrived" hidden><div class="micro" id="resultTag"></div><strong id="verdict"></strong><div id="outcome"></div></div>
+  <div id="hud">
+   <div class="micro"><span id="stageStatus">Approach</span><b></b><span id="course">Flight 0015</span></div>
+   <div id="metrics">
+    <div><small>To catch</small><strong id="height">0</strong><em>m</em></div>
+    <div><small id="vertical">Descent</small><strong id="speed">0</strong><em>m/s</em></div>
+    <div><small>Offset</small><strong id="miss">0</strong><em>m</em></div>
+    <div><small>Tilt</small><strong id="tilt">0</strong><em>°</em></div>
+   </div>
+  </div>
+  <div class="guide" id="handGuide" hidden><span><b>W A S D</b> Steer</span><span><b>↑ ↓</b> Throttle</span></div>
+  <div id="touch" hidden><div id="joystick"><div></div></div><input aria-label="Manual throttle" id="throttler" type="range" min="0" max="100" value="0"></div>
+ </section>
+ <aside>
+   <section id="cabin" class="viewport">
+    <div class="viewtop"><button id="duckCam" title="Change pilot view" class="chip"><svg><use href="#camera"/></svg><span id="duckName">Pilot cam</span><svg class="little"><use href="#go"/></svg></button><button class="icon chip" id="invert" title="Swap camera feeds" aria-label="Swap camera feeds"><svg><use href="#expand"/></svg></button></div>
+    <div class="strap"><h2 id="idName">Microduck 01</h2><div id="tagGen">GEN 125</div></div>
+   </section>
+   <section id="sensors">
+     <div class="linehead"><h3>Control inputs</h3><span id="hz"><i class="dot"></i>50 Hz</span></div>
+     <div class="sensorpair">
+       <div class="stick"><canvas id="scope" aria-label="Measured joystick movement"></canvas><small>Beak / Stick</small></div>
+       <div class="thrust"><small>Foot / Throttle</small><strong id="power">0<span>%</span></strong><canvas id="bars" aria-label="Measured pedal displacement"></canvas>
+       <div class="barfoot"><span>0</span><span>100</span></div></div>
+     </div>
+     <div id="signal"><span class="micro">Steering</span><b id="direction">Normal</b></div>
+   </section>
+ </aside>
+ </div>
+ <footer>
+   <div class="timeline">
+    <button id="playBtn" class="icon" title="Play or pause (Space)" aria-label="Play or pause"><svg><use href="#pause"/></svg></button>
+    <button id="again" class="icon" title="Restart (R)" aria-label="Restart"><svg><use href="#restart"/></svg></button>
+    <div id="seekbox"><input aria-label="Flight position" id="seek" type="range" min="0" max="1000" step="1" value="0"><span id="marks" aria-hidden="true"></span></div>
+    <button class="pill" id="pace" aria-label="Playback speed" title="Change speed">1×</button>
+   </div>
+   <div class="actions"><button class="secondary" id="flip" title="Invert the stick mid-flight (X)"><svg><use href="#swap"/></svg><span>Rewire</span></button>
+   <button class="primary" id="settings"><svg><use href="#sliders"/></svg><span>New flight</span></button></div>
+ </footer>
+</main>
+<main id="lab" class="secondarypage" hidden>
+ <div class="labwrap">
+ <div class="sectiontitle"><div><span class="micro accent">01 / Population</span><h1>The flight school</h1></div>
+ <div class="comparebtns"><select id="runlist" aria-label="Select training run"></select><button id="openCoach" class="primary" aria-controls="courseLab" aria-expanded="false">Train pilots <svg><use href="#plane"/></svg></button></div></div>
+ <section class="labpanel courseLab" id="courseLab" hidden>
+  <div class="linehead"><h3>Train a new class</h3><span id="coachStatus" class="micro accent" role="status">Local CPU</span></div>
+  <p>Start from random weights. Each duck flies in its own MuJoCo cockpit. The best performers pass their weights to the next generation. This runs in the current tab.</p>
+  <form id="coachForm">
+   <div class="field"><label for="profile">Population</label><select id="profile">
+    <option value="quick">Quick · 384 founders, 24 generations</option>
+    <option value="extended">Extended · 2,000 founders, 62 generations</option>
+    <option value="full">Full · 10,000 founders, 161 generations</option>
+   </select></div>
+   <div class="field"><label for="seedCoach">Training seed</label><input type="number" id="seedCoach" min="1" max="2147483647" required value="2026"></div>
+   <button class="primary" id="startCoach" type="submit">Start training</button>
+   <button class="secondary" id="stopCoach" type="button" hidden>Stop training</button>
+  </form>
+  <p id="coachTip"></p>
+  <div id="coachActive" hidden>
+   <div id="progressLine"><div id="filled"></div></div>
+   <div class="linehead" id="coachProgress"><span id="coachCaption"></span><span id="coachPercent"></span></div>
+   <div id="classStats"></div>
+   <canvas id="trainingChart" height="125" aria-label="Training and validation catch rates by generation"></canvas>
+   <div class="statsLegend"><span>Training catch rate</span><span>Validation catch rate</span></div>
+  </div>
+  <div id="shelf">
+   <button id="loadPilot" class="secondary" type="button">Load pilot</button>
+   <input type="file" id="pilotFile" accept=".json,application/json" hidden>
+   <button id="savePilot" class="secondary" type="button" hidden>Save pilot</button>
+   <button id="flyPilot" class="primary" type="button" hidden>Fly my pilot <svg><use href="#go"/></svg></button>
+  </div>
+  <p id="coachWarning" role="alert" hidden></p>
+ </section>
+ <div class="archiveName" hidden id="archiveName">Saved experiment</div>
+ <div class="numbers" id="popnums"></div>
+ <div class="labgrid">
+ <section class="labpanel">
+ <div class="linehead"><h3>Catch rate</h3><span id="jobState"></span></div>
+ <div class="statsLegend"><span>Training flights</span><span>Best pilot on 64 validation flights</span></div>
+ <canvas id="learning"></canvas>
+ <div class="genSlider"><strong id="genN"></strong><input type="range" min="0" max="160" value="0" id="gen" aria-label="Generation"><span id="genmax">160</span></div>
+ <p id="genDetails"></p>
+ <button class="primary" id="flyGen">Fly this generation <svg><use href="#plane"/></svg></button>
+ </section>
+ <section class="labpanel swarm">
+ <div class="linehead"><h3>First flights</h3><div class="flockHead"><button id="openCloud" aria-haspopup="dialog" class="accent" disabled>Explore 3D <svg><use href="#expand"/></svg></button><button class="icon" id="swarmPlay" title="Replay first flights" aria-label="Replay swarm"><svg><use href="#restart"/></svg></button></div></div>
+ <canvas id="flock"></canvas>
+ <div id="swarmcap"></div><p>Each trace follows one founding pilot in the same conditions. The traces turn red at the end of a failed attempt.</p>
+ </section>
+ </div>
+ <section class="labpanel roster">
+   <div class="linehead"><h3>Pick a founding pilot</h3><span class="micro"><span id="rosterinfo">10,000</span> · GEN 000</span></div>
+   <p>Each portrait shows a different duck 0.22 seconds into its first flight. Pick one to replay the original attempt.</p>
+   <div class="portraits" id="portraits"></div>
+   <form id="classform" class="lookup">
+    <div class="seedline"><label for="student">Pilot</label><input type="number" min="1" max="10000" value="6523" required id="student"><button class="secondary" id="randomStudent" type="button">Randomize</button></div>
+    <button class="primary" type="submit">Replay first flight <svg><use href="#go"/></svg></button>
+   </form>
+ </section>
+ <p class="note">Pilots inherit the best flight weights with random variations. Scores reward a centered, slow, upright catch. Validation chooses a leader. The final test uses fresh flights.</p>
+ </div>
+</main>
+<main id="report" class="secondarypage" hidden><div class="labwrap">
+ <div class="sectiontitle"><div><span class="micro accent">02 / Verification</span><h1>Did the duck fly it?</h1></div><div class="comparebtns"><button id="failure" class="secondary">Watch the miss</button><button id="compare" class="primary">Fly a matched pair <svg><use href="#go"/></svg></button></div></div>
+ <div id="tests"></div>
+ <section class="labpanel challenge">
+  <div class="linehead"><h3>What if the controls keep changing?</h3><span class="micro accent">Bonus test</span></div>
+  <div id="switchstats"></div>
+  <p>Training used at most one steering change per flight. These follow-up trials reuse the same 1,024 fresh starts at each frequency. Each switch changes the map without telling the duck. Trial 46 is the flight in the 40-switch short.</p>
+  <form id="chooseTrial">
+   <div class="field"><label for="suite">Test</label><select id="suite">
+    <option value="forty">40 changes</option><option value="eight">8 changes</option><option value="three">3 changes</option>
+    <option value="rewired">1 change</option><option value="normal">Original controls</option><option value="stress">High winds + wider starts</option>
+   </select></div>
+   <div class="field"><label for="trial" id="trialHint">Trial (1–1,024)</label><input type="number" id="trial" min="1" max="1024" value="46" required></div>
+   <button id="soloTrial" class="secondary" type="submit">Watch pilot</button>
+   <button id="duoTrial" class="primary" type="submit">Compare <svg><use href="#go"/></svg></button>
+  </form>
+ </section>
+ <details id="bench" class="labpanel challenge">
+   <summary>Run a fresh test</summary>
+   <p>Pick a seed to generate new starts, gusts and steering changes. Each pair flies the same course with the same pilot. The second flight locks the steering memory at zero. Load or train another pilot under Training to test it here.</p>
+   <form id="newTest">
+     <div class="field"><label for="tryPilot">Pilot</label><select id="tryPilot"><option value="leader">Champion · 58</option><option value="mine" id="mineTest" disabled>My pilot</option></select></div>
+     <div class="field"><label for="tryCount">Pairs</label><select id="tryCount"><option>32</option><option>128</option><option>512</option></select></div>
+     <div class="field"><label for="trySwitch">Changes</label><select id="trySwitch"><option>1</option><option>3</option><option>8</option><option selected>40</option></select></div>
+     <div class="field"><label for="tryLevel">Conditions</label><select id="tryLevel"><option value="1">Standard</option><option value="1.7">High winds</option><option value="2.35">Extreme</option></select></div>
+     <div class="field"><label for="trySeed">Test seed</label><div class="seedline"><input type="number" min="1" max="2147483647" id="trySeed" required><button class="icon" id="tryMix" type="button" aria-label="Pick a new seed" title="Pick a new seed"><svg><use href="#swap"/></svg></button></div></div>
+     <button id="runTest" class="primary" type="submit">Run test</button>
+     <button id="stopTest" class="secondary" type="button" hidden>Stop</button>
+   </form>
+   <p role="alert" id="tryError" hidden></p>
+   <section id="trialResults" hidden>
+     <div class="linehead"><h3 id="tryTitle">Preparing flights</h3><span id="tryStatus" role="status"></span></div>
+     <div id="trialChart">
+      <div><span>Correction on<b id="tryOn">0 / 0</b></span><div id="tryOnBar"></div></div>
+      <div><span>Correction off<b id="tryOff">0 / 0</b></span><div id="tryOffBar"></div></div>
+     </div>
+     <div class="tryFoot">
+      <div class="field"><label for="tryWhich">Replay pair</label><select id="tryWhich"></select></div>
+      <button id="tryExport" class="secondary">Save CSV</button>
+      <button id="tryFly" class="primary">Compare <svg><use href="#go"/></svg></button>
+     </div>
+   </section>
+ </details>
+ <div id="explain"></div>
+</div></main>
+<dialog id="cloud" aria-labelledby="cloudName">
+ <div class="linehead cloudTitle">
+    <h1 id="cloudName">10,000 first flights</h1>
+    <div class="flockHead">
+     <button id="cloudRef" aria-pressed="true" title="Show or hide the champion on the same flight"><i class="dot"></i>Champion</button>
+     <button id="cloudClose" class="icon" aria-label="Close"><svg><use href="#close"/></svg></button>
+    </div>
+ </div>
+ <div id="cloudStage">
+   <canvas id="cloudView" aria-label="Ten thousand first flight paths in three dimensions"></canvas>
+   <canvas id="cloudInk" aria-label="Drag to orbit, scroll to zoom, tap a dot to select a duck. Use left and right arrows to select by number." tabindex="0"></canvas>
+   <div id="cloudLeft"><small>Finished</small><div id="cloudDone">0</div></div>
+   <div id="cloudRight"><small>Rookie catches</small><div id="cloudCaught">0</div></div>
+   <div id="cloudZoom"><button id="cloudPlus" class="icon" title="Zoom in" aria-label="Zoom in">+</button><button id="cloudMinus" class="icon" title="Zoom out" aria-label="Zoom out">−</button><button id="cloudReset" class="icon" title="Reset camera" aria-label="Reset camera"><svg><use href="#restart"/></svg></button></div>
+   <div id="cloudHelp">Drag to orbit · Tap a dot to pick a pilot</div>
+ </div>
+ <div class="cloudBar">
+   <button id="cloudPlay" class="icon" aria-label="Play or pause swarm"><svg><use href="#pause"/></svg></button>
+   <span id="cloudTime">T+ 00.00</span>
+   <input type="range" id="cloudSeek" min="0" step="1" max="1050" value="0" aria-label="First flight time">
+   <button id="cloudSpeed" class="icon" title="Change playback speed">2×</button>
+ </div>
+ <div class="cloudFoot">
+   <div class="cloudCard">
+     <button id="cloudPrev" class="icon" aria-label="Previous pilot"><svg><use href="#back"/></svg></button>
+     <div><b id="cloudWho" class="accent">Pilot #06523</b><span id="cloudWhat">First course</span></div>
+     <button id="cloudNext" class="icon" aria-label="Next pilot"><svg><use href="#go"/></svg></button>
+   </div>
+   <div class="cloudFlights">
+    <button class="secondary" id="cloudLeader">Fly champion</button>
+    <button class="primary" id="cloudFly">Fly pilot <svg><use href="#plane"/></svg></button>
+   </div>
+ </div>
+</dialog>
+<dialog id="options">
+ <form id="flightForm">
+ <div class="linehead"><h1>New flight</h1><button type="button" id="dismiss" class="icon" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+ <label for="pilotChoice">Pilot</label>
+ <select id="pilotChoice">
+   <option value="winner">Flight school champion</option><option value="mine" id="myOption" disabled hidden>My pilot</option><option value="frozen">Champion · correction disabled</option>
+   <option value="cadet">Untrained duck</option><option value="off">Cockpit disconnected</option><option value="me">Fly it myself</option>
+ </select>
+ <div id="pilotNote"></div>
+ <div id="cadetNumber" hidden><label for="cadet">Founding pilot (1–10,000)</label>
+  <div class="seedline"><input type="number" id="cadet" min="1" max="10000" required value="6523"><button id="shuffleCadet" type="button" class="secondary">Randomize</button></div></div>
+ <label for="seed">Flight number (0–999)</label>
+ <div class="seedline"><input type="number" id="seed" min="0" max="999" required value="906"><button id="shuffle" type="button" class="secondary">Randomize</button></div>
+ <div class="optionsline"><div><label for="eventChoice">Steering</label>
+ <select id="eventChoice"><option value="0">Normal</option><option value="2">Reverse 180°</option><option value="1">Rotate 90°</option><option value="3">Rotate 270°</option></select></div>
+ <div><label for="difficulty">Conditions</label><select id="difficulty"><option value="1">Standard</option><option value="1.7">High winds</option><option value="2.35">Extreme</option></select></div></div>
+ <label id="delayLabel" for="delay">Rewire after <span id="delayval">4 seconds</span></label><input id="delay" type="range" min="0" max="12" value="4" step=".02">
+ <button type="submit" class="primary">Start flight <svg><use href="#plane"/></svg></button>
+ </form>
+</dialog>
+<div id="boot"><img src="mark.svg" alt=""><div>SPACE<span>QUACKS</span></div><small id="bootlabel">Preflight checks</small></div>
+<div id="toast" role="status" hidden></div>
+<script src="flight.js" defer></script>
+</body></html>

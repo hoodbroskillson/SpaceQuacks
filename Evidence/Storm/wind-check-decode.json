@@ -1,0 +1,17 @@
+{
+  "Wind-Check-X.mp4": {
+    "frames": 720,
+    "minimumLumaDeviation": 34.62115478515625,
+    "maxFrameChange": 75.92874908447266,
+    "medianFrameChange": 2.200500011444092
+  },
+  "Wind-Check-Master.mp4": {
+    "frames": 1440,
+    "minimumLumaDeviation": 34.27204132080078,
+    "maxFrameChange": 76.56887817382812,
+    "medianFrameChange": 1.2165000438690186
+  },
+  "alignedFrames": 720,
+  "maxMeanAbsoluteLumaDifference": 0.8536249995231628,
+  "meanAbsoluteLumaDifference": 0.7642685174942017
+}

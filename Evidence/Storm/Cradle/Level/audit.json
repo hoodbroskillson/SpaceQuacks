@@ -1,0 +1,11 @@
+{
+  "freeze": "1dbaeba57483bd839e6f8e8b85b4854b1e437f38d8538d2fc4da684bef9d3f40",
+  "approach": 155648,
+  "nominal": 93184,
+  "additionalSettings": 14336,
+  "absolute": 24576,
+  "comparisons": 35,
+  "tails": 210,
+  "totalDecisions": 287744,
+  "logPairs": 8192
+}

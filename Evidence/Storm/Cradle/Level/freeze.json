@@ -1,0 +1,18 @@
+{
+  "parent": "4d08c7e8749bd88d316f43c55395600ec499be11a6710236efb014e273bffe09",
+  "files": {
+    "research/level.hpp": "f30d85f8e0b945e480e5e4bd82069663d290e303490e12453c4a1868e6d77512",
+    "research/level.cpp": "36408bfea21e64dd5afdd6dffc8d04ad3eafcc672f0dbe3e7fcedf1e53c4077d",
+    "research/level_engine.py": "0757abdd856b5f3db8af581a6778f4a81f6f1e1d364904abdb52d905d8ef4b56",
+    "research/level_build.py": "eaa33ae6160c4015bc2fb280a93b9cbafecf3f0bb5b488cf720c2a72b69711fb",
+    "research/level_train.py": "68504261722f6e8cfb1e5036d93b2ddb8f6532814911839fb4d2600d4e783b37",
+    "research/level_study.py": "53543690c0a19ab63a580974b9794bd3444b28a6186f1f05e896a12cde68b731",
+    "research/level-plan.json": "fb2f2cdeb5054ef60687abfc37e15ec70462ae9b60ba979aa585ce25252b0b46",
+    "research/sweep.hpp": "c275840ef42e241b0a6ab31fd4814addd59670ed3970d643e4fb8a53ed81594b",
+    "research/fluid.py": "cb4bd83d00ec73fda3b0cb22399983b6cb1e3835a5abac09e14d0bcdf7772164",
+    "research/anchor_build.py": "2670dc92c92425f71e00ab32812b62089936d8a47b71c87d13ccfeab9388d59a",
+    "tests/level_anchor.py": "2c250556882c5e768b97649a0d5719f54dfba63c3668cf33500c824408014094",
+    "Evidence/Storm/Cradle/Level/trim.json": "de928d0af530e92f8e29018aac7a5782a4cb73e4f862cc6d9f33a7fa858ea8d6",
+    "Evidence/Storm/Cradle/Level/late.json": "39491e4d88c77d571716dfc88b5fa726e7bd9a8f50693dbb10e29f135d817722"
+  }
+}

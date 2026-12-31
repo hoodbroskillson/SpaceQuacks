@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "aim": "An independent game-only two-rail stress test with explicit free-body contact. Conditions and rules frozen before scoring new seeds. No original endpoint or forecast acceptance decision is revised.",
+  "controls": "All pilots fly independently in paired weather. A, C, F, Watch retain their old clock. RigLocal, RigForecast, RigCheck use a 1.70 s nominal steering schedule and weights trained for contact. The comparison against Watch changes timing, objective and training budget. Only RigCheck vs RigLocal shares the same first 12 contact coefficients and clock.",
+  "population": {
+    "ordinary": 740000,
+    "hard": 750000,
+    "blocks": 32,
+    "n": 64,
+    "polarity": [
+      "normal",
+      "reversed"
+    ],
+    "sensors": "Identical metadata. Only upstream signal changes sign."
+  },
+  "pilots": [
+    "A",
+    "C",
+    "F",
+    "Watch",
+    "RigLocal",
+    "RigForecast",
+    "RigCheck"
+  ],
+  "comparisons": [
+    [
+      "RigCheck",
+      "RigLocal"
+    ],
+    [
+      "RigCheck",
+      "Watch"
+    ],
+    [
+      "RigForecast",
+      "RigLocal"
+    ],
+    [
+      "RigCheck",
+      "RigForecast"
+    ],
+    [
+      "Watch",
+      "A"
+    ],
+    [
+      "F",
+      "A"
+    ],
+    [
+      "C",
+      "A"
+    ],
+    [
+      "RigLocal",
+      "A"
+    ]
+  ],
+  "alpha": 0.05,
+  "multiplicity": "Four conditions × 8 contrasts × 6 one-sided exact binomial limits. Independent new panel. Endpoints per pair are added or lost holds, extra forbidden contacts and extra non-arrivals at the handoff. ±0.5 percentage point margin and extra hazard cap 0.5 pp. Exploratory by design. No gate certificate transfers.",
+  "contact": "Both rails already closed. First downward crossing of 4 cm lower capsule clearance, linearly interpolated from 20 ms trajectory samples. Carry center pose, velocity and angular velocity to a free body. No residual engine thrust, gust or pilot commands thereafter. No mid-air interception or powered latch. Both slides passive.",
+  "geometry": "Relative to game COM at z=83. Pin capsule radius 0.40, at z+29.0, axes along local y=±4.7..±6.3, nominal supports y=±6.06, with beams and simplified tower. Vehicle mass=1. Gravity-compensated slides of mass 0.05. All coefficients and limits are invented for a game.",
+  "scoring": "All approaches in denominator. Strict entry thresholds applied at first handoff: maximum fitting offset <1.3, horizontal speed <1.8, vertical speed <3.2, two-point height split <0.42, vehicle tilt <0.070 rad and spin <0.13 rad/s. Other approaches may contact the rails but cannot earn a hold. Too far to simulate is a failure.",
+  "support": "1.80 s horizon. Both pins exceed 0.05 weight in vertical support by 0.75 s, separated by at most 0.50 s, and exceed that threshold together throughout the last 0.50 s. Forbid any active non-mating contact, solver warning or COM below 76. Peak normal force per side ≤4 weights, rail travel ≤1.10, penetration ≤0.10, upward rebound ≤1.60, lateral center excursion at fitting level ≤1.85.",
+  "sensitivity": "All attempts at 2.5, 1.25 and 0.625 ms integration steps, plus alternate low friction and doubled rail stiffness at 2.5 ms. No selection from sensitivity results.",
+  "training": "Three 48-generation × 16 siblings × 40-course searches on separate development seeds 810000, 811000 and 812000. Validation 512 approaches × 9 checkpoints per run, 820000..820007. Additional smoke and integration tests on the 460600..460699 range. Only local and upstream observations used by control. No cross-pilot replay of applied loads."
+}

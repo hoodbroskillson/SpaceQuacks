@@ -1,0 +1,13 @@
+{
+  "count": 8192,
+  "approaches": 16384,
+  "trajectoryFrames": 12096942,
+  "reference": "6b0eebd96efa304f8ce1bb821419908bb27729f2c29fb7f6ea96f62de562cb8d",
+  "maxMetricError": 2.358544470837387e-10,
+  "outcomes": [
+    213,
+    52,
+    2139,
+    5788
+  ]
+}

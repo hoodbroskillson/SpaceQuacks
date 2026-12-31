@@ -1,0 +1,222 @@
+{
+  "format": "spacequacks-v1",
+  "seed": 2026,
+  "profile": "quick",
+  "flights": 7416,
+  "count": 2040,
+  "history": [
+    {
+      "generation": 0,
+      "hits": 0,
+      "attempts": 1152,
+      "validationHits": 0
+    },
+    {
+      "generation": 1,
+      "hits": 0,
+      "attempts": 216,
+      "validationHits": 0
+    },
+    {
+      "generation": 2,
+      "hits": 0,
+      "attempts": 216,
+      "validationHits": 0
+    },
+    {
+      "generation": 3,
+      "hits": 0,
+      "attempts": 216,
+      "validationHits": 0
+    },
+    {
+      "generation": 4,
+      "hits": 0,
+      "attempts": 216,
+      "validationHits": 0
+    },
+    {
+      "generation": 5,
+      "hits": 0,
+      "attempts": 216,
+      "validationHits": 0
+    },
+    {
+      "generation": 6,
+      "hits": 1,
+      "attempts": 216,
+      "validationHits": 0
+    },
+    {
+      "generation": 7,
+      "hits": 0,
+      "attempts": 216,
+      "validationHits": 4
+    },
+    {
+      "generation": 8,
+      "hits": 1,
+      "attempts": 216,
+      "validationHits": 3
+    },
+    {
+      "generation": 9,
+      "hits": 56,
+      "attempts": 216,
+      "validationHits": 16
+    },
+    {
+      "generation": 10,
+      "hits": 100,
+      "attempts": 216,
+      "validationHits": 16
+    },
+    {
+      "generation": 11,
+      "hits": 86,
+      "attempts": 216,
+      "validationHits": 14
+    },
+    {
+      "generation": 12,
+      "hits": 142,
+      "attempts": 216,
+      "validationHits": 13
+    },
+    {
+      "generation": 13,
+      "hits": 115,
+      "attempts": 216,
+      "validationHits": 16
+    },
+    {
+      "generation": 14,
+      "hits": 151,
+      "attempts": 216,
+      "validationHits": 16
+    },
+    {
+      "generation": 15,
+      "hits": 287,
+      "attempts": 360,
+      "validationHits": 16
+    },
+    {
+      "generation": 16,
+      "hits": 245,
+      "attempts": 360,
+      "validationHits": 16
+    },
+    {
+      "generation": 17,
+      "hits": 243,
+      "attempts": 360,
+      "validationHits": 16
+    },
+    {
+      "generation": 18,
+      "hits": 286,
+      "attempts": 360,
+      "validationHits": 16
+    },
+    {
+      "generation": 19,
+      "hits": 245,
+      "attempts": 360,
+      "validationHits": 16
+    },
+    {
+      "generation": 20,
+      "hits": 248,
+      "attempts": 360,
+      "validationHits": 16
+    },
+    {
+      "generation": 21,
+      "hits": 286,
+      "attempts": 360,
+      "validationHits": 14
+    },
+    {
+      "generation": 22,
+      "hits": 227,
+      "attempts": 360,
+      "validationHits": 16
+    },
+    {
+      "generation": 23,
+      "hits": 208,
+      "attempts": 360,
+      "validationHits": 16
+    }
+  ],
+  "validation": 768,
+  "valid": 16,
+  "best": {
+    "generation": 23,
+    "weights": [
+      -4.564943170776498,
+      -0.02966414192425832,
+      -4.765894129721298,
+      1.8796329441926543,
+      -2.1359325697794427,
+      0.9981511008343251,
+      -2.478176585856212,
+      0.31799817517011764,
+      0.14742635740729357,
+      -0.366143598568442,
+      1.691079266066335,
+      -0.3589755976787149,
+      -5.718884838214453,
+      -0.596511712402965,
+      1.015347004273826,
+      -4.0417497175407044,
+      -1.6940876436330081,
+      -0.20530565393797048,
+      -0.8611078224641916,
+      -0.565447079413354,
+      2.609157612849324,
+      2.33947472189566,
+      2.6392234247057194,
+      2.64099457590283,
+      0.0029940761915680323,
+      -2.6267145970271324
+    ],
+    "hits": 16,
+    "valid": 16,
+    "quality": 1.8838572856885039
+  },
+  "first": 6,
+  "test": {
+    "hits": 128,
+    "cases": 128
+  },
+  "weights": [
+    -4.564943170776498,
+    -0.02966414192425832,
+    -4.765894129721298,
+    1.8796329441926543,
+    -2.1359325697794427,
+    0.9981511008343251,
+    -2.478176585856212,
+    0.31799817517011764,
+    0.14742635740729357,
+    -0.366143598568442,
+    1.691079266066335,
+    -0.3589755976787149,
+    -5.718884838214453,
+    -0.596511712402965,
+    1.015347004273826,
+    -4.0417497175407044,
+    -1.6940876436330081,
+    -0.20530565393797048,
+    -0.8611078224641916,
+    -0.565447079413354,
+    2.609157612849324,
+    2.33947472189566,
+    2.6392234247057194,
+    2.64099457590283,
+    0.0029940761915680323,
+    -2.6267145970271324
+  ]
+}

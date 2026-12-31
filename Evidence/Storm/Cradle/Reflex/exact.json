@@ -1,0 +1,889 @@
+{
+  "source": "468ac3522d26363d9e83e5a174536379b9913ead38304e7e2b473f8f448556bb",
+  "alphaDenominator": 4320,
+  "denominator": 100000000,
+  "description": "Outward integer endpoints for gain, loss, added interference, added missing. Each nontrivial marginal tail bracketed with exact integer arithmetic at adjacent numerators. Net subtracts opposing endpoints.",
+  "counts": [
+    "n",
+    "gain",
+    "loss",
+    "addedContacts",
+    "addedMissing"
+  ],
+  "bounds": [
+    "gainLo",
+    "gainHi",
+    "lossLo",
+    "lossHi",
+    "contactHi",
+    "missingHi"
+  ],
+  "checks": 216,
+  "distinctEvaluations": 238,
+  "comparisons": [
+    {
+      "group": "normal",
+      "pair": "Reflex-Level",
+      "counts": [
+        8192,
+        13,
+        24,
+        2,
+        0
+      ],
+      "bounds": [
+        47989,
+        377405,
+        127853,
+        564891,
+        158032,
+        102133
+      ],
+      "net": [
+        -516902,
+        249552
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Reflex-Mixed",
+      "counts": [
+        8192,
+        61,
+        81,
+        2,
+        0
+      ],
+      "bounds": [
+        456321,
+        1137612,
+        650186,
+        1431225,
+        158032,
+        102133
+      ],
+      "net": [
+        -974904,
+        487426
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Reflex-Snapshot",
+      "counts": [
+        8192,
+        13,
+        21,
+        2,
+        0
+      ],
+      "bounds": [
+        47989,
+        377405,
+        104587,
+        515186,
+        158032,
+        102133
+      ],
+      "net": [
+        -467197,
+        272818
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Reflex-Pulse",
+      "counts": [
+        8192,
+        22,
+        7,
+        0,
+        0
+      ],
+      "bounds": [
+        112244,
+        531849,
+        14454,
+        265519,
+        102133,
+        102133
+      ],
+      "net": [
+        -153275,
+        517395
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Reflex-Careful",
+      "counts": [
+        8192,
+        15,
+        22,
+        2,
+        0
+      ],
+      "bounds": [
+        61202,
+        412748,
+        112244,
+        531849,
+        158032,
+        102133
+      ],
+      "net": [
+        -470647,
+        300504
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Careful-Pulse",
+      "counts": [
+        8192,
+        34,
+        12,
+        1,
+        0
+      ],
+      "bounds": [
+        210511,
+        725637,
+        41689,
+        359440,
+        132278,
+        102133
+      ],
+      "net": [
+        -148929,
+        683948
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Reflex-Level",
+      "counts": [
+        8192,
+        1013,
+        6,
+        3,
+        0
+      ],
+      "bounds": [
+        11125687,
+        13684405,
+        10196,
+        245580,
+        181611,
+        102133
+      ],
+      "net": [
+        10880107,
+        13674209
+      ],
+      "passes": true
+    },
+    {
+      "group": "reversal",
+      "pair": "Reflex-Mixed",
+      "counts": [
+        8192,
+        48,
+        1255,
+        3,
+        0
+      ],
+      "bounds": [
+        334957,
+        942198,
+        13956926,
+        16755156,
+        181611,
+        102133
+      ],
+      "net": [
+        -16420199,
+        -13014728
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Reflex-Snapshot",
+      "counts": [
+        8192,
+        421,
+        433,
+        4,
+        0
+      ],
+      "bounds": [
+        4325614,
+        6046750,
+        4460539,
+        6204476,
+        203821,
+        102133
+      ],
+      "net": [
+        -1878862,
+        1586211
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Reflex-Pulse",
+      "counts": [
+        8192,
+        13,
+        1207,
+        1,
+        0
+      ],
+      "bounds": [
+        47989,
+        377405,
+        13393768,
+        16147669,
+        132278,
+        102133
+      ],
+      "net": [
+        -16099680,
+        -13016363
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Reflex-Careful",
+      "counts": [
+        8192,
+        497,
+        337,
+        4,
+        0
+      ],
+      "bounds": [
+        5183099,
+        7042724,
+        3387030,
+        4936803,
+        203821,
+        102133
+      ],
+      "net": [
+        246296,
+        3655694
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Careful-Pulse",
+      "counts": [
+        8192,
+        88,
+        1442,
+        2,
+        0
+      ],
+      "bounds": [
+        719568,
+        1532483,
+        16157387,
+        19115334,
+        158032,
+        102133
+      ],
+      "net": [
+        -18395766,
+        -14624904
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Reflex-Level",
+      "counts": [
+        2048,
+        13,
+        18,
+        0,
+        0
+      ],
+      "bounds": [
+        192242,
+        1504661,
+        329778,
+        1851355,
+        407907,
+        407907
+      ],
+      "net": [
+        -1659113,
+        1174883
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Reflex-Mixed",
+      "counts": [
+        2048,
+        5,
+        418,
+        0,
+        0
+      ],
+      "bounds": [
+        26069,
+        898044,
+        17395289,
+        23673042,
+        407907,
+        407907
+      ],
+      "net": [
+        -23646973,
+        -16497245
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Reflex-Snapshot",
+      "counts": [
+        2048,
+        12,
+        20,
+        0,
+        0
+      ],
+      "bounds": [
+        166992,
+        1433160,
+        388936,
+        1986056,
+        407907,
+        407907
+      ],
+      "net": [
+        -1819064,
+        1044224
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Reflex-Pulse",
+      "counts": [
+        2048,
+        10,
+        12,
+        0,
+        0
+      ],
+      "bounds": [
+        119465,
+        1287309,
+        166992,
+        1433160,
+        407907,
+        407907
+      ],
+      "net": [
+        -1313695,
+        1120317
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Reflex-Careful",
+      "counts": [
+        2048,
+        12,
+        19,
+        0,
+        0
+      ],
+      "bounds": [
+        166992,
+        1433160,
+        359108,
+        1918946,
+        407907,
+        407907
+      ],
+      "net": [
+        -1751954,
+        1074052
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Careful-Pulse",
+      "counts": [
+        2048,
+        16,
+        11,
+        0,
+        0
+      ],
+      "bounds": [
+        272783,
+        1714577,
+        142693,
+        1360748,
+        407907,
+        407907
+      ],
+      "net": [
+        -1087965,
+        1571884
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Reflex-Level",
+      "counts": [
+        2048,
+        338,
+        3,
+        1,
+        0
+      ],
+      "bounds": [
+        13750874,
+        19537943,
+        5608,
+        724862,
+        528160,
+        407907
+      ],
+      "net": [
+        13026012,
+        19532335
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Reflex-Mixed",
+      "counts": [
+        2048,
+        18,
+        294,
+        1,
+        0
+      ],
+      "bounds": [
+        329778,
+        1851355,
+        11770139,
+        17240019,
+        528160,
+        407907
+      ],
+      "net": [
+        -16910241,
+        -9918784
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Reflex-Snapshot",
+      "counts": [
+        2048,
+        109,
+        97,
+        1,
+        0
+      ],
+      "bounds": [
+        3747391,
+        7274549,
+        3256835,
+        6598542,
+        528160,
+        407907
+      ],
+      "net": [
+        -2851151,
+        4017714
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Reflex-Pulse",
+      "counts": [
+        2048,
+        6,
+        281,
+        0,
+        0
+      ],
+      "bounds": [
+        40815,
+        979779,
+        11188714,
+        16557309,
+        407907,
+        407907
+      ],
+      "net": [
+        -16516494,
+        -10208935
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Reflex-Careful",
+      "counts": [
+        2048,
+        138,
+        87,
+        1,
+        0
+      ],
+      "bounds": [
+        4955525,
+        8885836,
+        2853257,
+        6030045,
+        528160,
+        407907
+      ],
+      "net": [
+        -1074520,
+        6032579
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Careful-Pulse",
+      "counts": [
+        2048,
+        23,
+        349,
+        1,
+        0
+      ],
+      "bounds": [
+        481084,
+        2184825,
+        14248892,
+        20109599,
+        528160,
+        407907
+      ],
+      "net": [
+        -19628515,
+        -12064067
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Reflex-Level",
+      "counts": [
+        2048,
+        0,
+        1,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        407907,
+        11,
+        528160,
+        407907,
+        407907
+      ],
+      "net": [
+        -528160,
+        407896
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Reflex-Mixed",
+      "counts": [
+        2048,
+        0,
+        1,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        407907,
+        11,
+        528160,
+        407907,
+        407907
+      ],
+      "net": [
+        -528160,
+        407896
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Reflex-Snapshot",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        407907,
+        0,
+        407907,
+        407907,
+        407907
+      ],
+      "net": [
+        -407907,
+        407907
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Reflex-Pulse",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        407907,
+        0,
+        407907,
+        407907,
+        407907
+      ],
+      "net": [
+        -407907,
+        407907
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Reflex-Careful",
+      "counts": [
+        2048,
+        0,
+        1,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        407907,
+        11,
+        528160,
+        407907,
+        407907
+      ],
+      "net": [
+        -528160,
+        407896
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Careful-Pulse",
+      "counts": [
+        2048,
+        1,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        11,
+        528160,
+        0,
+        407907,
+        407907,
+        407907
+      ],
+      "net": [
+        -407896,
+        528160
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Reflex-Level",
+      "counts": [
+        1024,
+        36,
+        24,
+        6,
+        0
+      ],
+      "bounds": [
+        1835093,
+        5988934,
+        1028362,
+        4476007,
+        1952805,
+        814150
+      ],
+      "net": [
+        -2640914,
+        4960572
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Reflex-Mixed",
+      "counts": [
+        1024,
+        65,
+        111,
+        7,
+        0
+      ],
+      "bounds": [
+        3996781,
+        9438341,
+        7722840,
+        14617513,
+        2110779,
+        814150
+      ],
+      "net": [
+        -10620732,
+        1715501
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Reflex-Snapshot",
+      "counts": [
+        1024,
+        133,
+        50,
+        9,
+        0
+      ],
+      "bounds": [
+        9578364,
+        17021811,
+        2851352,
+        7680921,
+        2415973,
+        814150
+      ],
+      "net": [
+        1897443,
+        14170459
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Reflex-Pulse",
+      "counts": [
+        1024,
+        154,
+        36,
+        4,
+        0
+      ],
+      "bounds": [
+        11380613,
+        19286006,
+        1835093,
+        5988934,
+        1621732,
+        814150
+      ],
+      "net": [
+        5391679,
+        17450913
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Reflex-Careful",
+      "counts": [
+        1024,
+        111,
+        66,
+        5,
+        0
+      ],
+      "bounds": [
+        7722840,
+        14617513,
+        4074730,
+        9553943,
+        1790197,
+        814150
+      ],
+      "net": [
+        -1831103,
+        10542783
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Careful-Pulse",
+      "counts": [
+        1024,
+        108,
+        35,
+        15,
+        0
+      ],
+      "bounds": [
+        7472826,
+        14286670,
+        1765137,
+        5865507,
+        3275437,
+        814150
+      ],
+      "net": [
+        1607319,
+        12521533
+      ],
+      "passes": false
+    }
+  ]
+}

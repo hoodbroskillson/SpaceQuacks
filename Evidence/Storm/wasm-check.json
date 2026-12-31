@@ -1,0 +1,15 @@
+{
+  "gridChecks": 252,
+  "gridMax": 7.851497230149107e-13,
+  "curatedChecks": 252,
+  "curatedMax": 1.3321566072477253e-12,
+  "watchChecks": 36,
+  "count": 154,
+  "frames": 112881,
+  "values": 6665831,
+  "max": 1.1115552922547067e-12,
+  "verdictMismatch": 0,
+  "packetChecks": 30,
+  "forecastMax": 0,
+  "metadataChecks": 7600
+}

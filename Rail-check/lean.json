@@ -1,0 +1,39 @@
+{
+  "dependencies": [
+    "'RailEnvelope.prefer_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.adverse_identity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.charges_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.charge_pilot' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.charge_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.separated_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.shared_lower' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.total_mono' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.paired_min' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.paired_attained' does not depend on any axioms",
+    "'RailEnvelope.common_attained' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.order' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.overstatement' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'RailEnvelope.credit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "kernel": "replaying Envelope",
+  "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "ledger": "1c0a5f1c839e1ccdeb5cd2c60be3a341dc10afeff6198cc64a3f9974cacbb6f2",
+  "rejected": [
+    "Ledger length",
+    "Panel order",
+    "Pair order",
+    "Outcome code",
+    "Shared minimum",
+    "Separate minimum",
+    "Setting totals",
+    "Common floor",
+    "Lower totals",
+    "Adverse totals",
+    "Risk totals"
+  ],
+  "source": "21322b23ff56ba026c7ff938efa4f048dc2097e2b0c098fd6a27471d6372dfd2",
+  "statement": "Lean rail settings OK. 38912 pairs, 5 settings, 8 panels.",
+  "theorems": 15,
+  "verifier": "5a57f65678ca0a915c5a79e17c437f276f00b0daa1b81c203a4cb814dc334f06"
+}

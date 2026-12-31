@@ -1,0 +1,9 @@
+{
+  "objective":"Matched follow-up in the simulator, hard approaches only. No change to previous results.",
+  "seed":890000, "blocks":128, "n":64, "alpha":0.05,
+  "nominal":"One nominal contact test per approach. Both polarities for the same physical weather. Non-forecast controls do not depend on polarity.",
+  "pilots":["A","Earlier","Late","RigLocal","Bypass","RigCheck"],
+  "comparisons":[["Earlier","A"],["Late","A"],["RigLocal","Earlier"],["RigLocal","Late"],["RigCheck","Bypass"],["RigCheck","RigLocal"],["Bypass","RigLocal"]],
+  "treatment":"Bypass is RigCheck except the final direction/energy/count vote always returns true after the same 400 ms wait. The first-packet metadata gate and 240 ms packet-age cap still apply. Earlier is A with 1.70 clock. Late is RigLocal with 3.50 clock. All 2 x 7 contrasts share one simultaneous family, marginal exact binomial with six tails each. Reject any gain below a strict 0.5 pp lower bound or extra contact and lack-of-arrival upper limits above 0.5 pp.",
+  "illustration":"For a film only, select courses where both identical pilots pass on honest packets and one loses support or makes unwanted contact after reversal. Require the checked duck to accept the honest signal and to reject the reversed signal. Try the same five settings on both pilots and polarities. Prefer clear separation in support, no initial body overlap, and a visible miss. A selected case is never a population estimate."
+}

@@ -1,0 +1,17 @@
+{
+  "Six-Readings-X.mp4": {
+    "frames": 720,
+    "minimumLumaDeviation": 38.76994705200195,
+    "maxFrameChange": 69.661376953125,
+    "medianFrameChange": 2.8056249618530273
+  },
+  "Six-Readings-Master.mp4": {
+    "frames": 1440,
+    "minimumLumaDeviation": 38.67042541503906,
+    "maxFrameChange": 69.71074676513672,
+    "medianFrameChange": 1.7354999780654907
+  },
+  "alignedFrames": 720,
+  "maxMeanAbsoluteLumaDifference": 0.8840000033378601,
+  "meanAbsoluteLumaDifference": 0.7682334780693054
+}

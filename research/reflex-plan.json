@@ -1,0 +1,78 @@
+{
+  "objective": "Does a decision learned from the first 120 ms of motion recover catches during a sudden wind reversal while limiting additional interferences? This is a new test after the two earlier studies.",
+  "observations": "The local observer uses the same completed motion as Snapshot. z is the mean of its first six estimated disturbance changes (instant minus the estimate at 5 m). At tick 6 accept iff abs(z.y) <= cap and dot(z,z) >= weak squared. No further change to the decision. Frozen local feedback, steering adaptation and Early trim continue in both cases. All arms receive the same pilot-specific actuator dynamics. No forecast, course identity, clearance or future-state input.",
+  "training": "From Snapshot, refit ten coefficients twice, once with and once without extra penalties on potential interference, off-centre approach and lateral speed. 96 generations of 20 candidates on 48 shared hard starts with 3/4 reversed. Same initial weights, seeds and prior. Check 17 policies on 1,024 separate starts using each training objective. The training and checkpoint code may fork the common state at the 5 m crossing. Every scored flight must run from reset.",
+  "selection": "Use 4,096 new hard starts, each normal and reversed. Consider Snapshot, Pulse, Careful. Enumerate all thresholds for each including a never-open fallback. Require at most three additional interferences and zero added missing handoffs per wind setting compared with Early trim, and at most four net holds lost in normal weather. Maximize net reversal gains. Break ties by fewer new interferences, higher net normal gains, fewer admissions and first-in-file order. Results on these calibration starts are development measurements only.",
+  "populations": {
+    "normal": [
+      990000,
+      128,
+      64
+    ],
+    "reversal": [
+      990000,
+      128,
+      64
+    ],
+    "late": [
+      990200,
+      32,
+      64
+    ],
+    "turned": [
+      990300,
+      32,
+      64
+    ],
+    "ordinary": [
+      990400,
+      32,
+      64
+    ],
+    "fluid": [
+      990500,
+      64,
+      16
+    ]
+  },
+  "wind": "Same six weather definitions as gust-plan.json. Normal and reversal are paired and share 8,192 starts. Reversal means the extra opposing push begins at 5 m. Late begins 0.2 to 1.2 seconds later. Turned rotates the steady component by 90 degrees. These changes occur at the source before spatial wake. Pilots share the time of the 5 m trigger. No pooling across panels.",
+  "pilots": [
+    "Level",
+    "Mixed",
+    "Snapshot",
+    "Pulse",
+    "Careful",
+    "Reflex"
+  ],
+  "comparisons": [
+    [
+      "Reflex",
+      "Level"
+    ],
+    [
+      "Reflex",
+      "Mixed"
+    ],
+    [
+      "Reflex",
+      "Snapshot"
+    ],
+    [
+      "Reflex",
+      "Pulse"
+    ],
+    [
+      "Reflex",
+      "Careful"
+    ],
+    [
+      "Careful",
+      "Pulse"
+    ]
+  ],
+  "primary": "Reflex versus Level on reversal, plus noninferiority to Level under normal wind. Report the six contrasts for every weather, including the comparison with the selected unconditional source. No refits or changes to acceptance thresholds after testing.",
+  "alpha": 0.05,
+  "margin": 0.005,
+  "inference": "Allocate alpha over 36 simultaneous paired contrasts x six one-sided Clopper-Pearson limits. For each net difference subtract the opposite gain and loss limits. Require a lower net bound strictly above +0.005 (noninferiority above -0.005) and upper bounds for both new interference and new missing handoff at most 0.005. Count every start. Once the gate is closed state and events must remain equal to Early trim. When open they must match the selected unrestricted pilot. Same scoring as gust-plan.json.",
+  "sensitivity": "Five physical settings for the first 256 normal and first 256 reversal starts. Contact variants change the drop only. Reconstruct every selection from the archived sufficient observations and independently evaluate train-test separation, eligibility, exact integer binomial limits and active-control identity."
+}

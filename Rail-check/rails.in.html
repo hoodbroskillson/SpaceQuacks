@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';font-src data:; img-src data: file: 'self';media-src file: 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'">
+<title>SpaceQuacks · Rail check</title>
+<link rel="icon" href="@@mark@@">
+<style>
+@font-face{font-family:B;src:url(data:font/woff2;base64,@@barlow-latin-500-normal@@);font-weight:500}
+@font-face{font-family:B;src:url(data:font/woff2;base64,@@barlow-latin-700-normal@@);font-weight:700}
+@font-face{font-family:C;src:url(data:font/woff2;base64,@@barlow-condensed-latin-800-normal@@);font-weight:800}
+@font-face{font-family:M;src:url(data:font/woff2;base64,@@ibm-plex-mono-latin-500-normal@@);font-weight:500}
+:root{color-scheme:dark;--bg:#0b0f14;--panel:#151b23;--edge:#2d3642;--ink:#fcfcf7;--fog:#b8c4d0;--gold:#ffbf38;--mint:#68e9ca;--coral:#ff9383;--sky:#93cafa;font:500 16px/1.44 B,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,dl,dt,dd,button{margin:0}
+a{color:inherit;text-decoration:none}
+button,input,select,.button{font:700 15px B;background:#1c232d;border:1px solid #3a4655;color:var(--ink);padding:10px 15px;border-radius:8px;min-height:42px;cursor:pointer}
+select{padding-right:25px}
+button:disabled{opacity:.48;cursor:default}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button:not(:disabled):hover,.button:hover,select:hover{border-color:var(--fog)}
+a:hover{color:var(--gold)}
+p,dd,footer{color:var(--fog)}
+[hidden]{display:none!important}
+main,.bar,footer{width:min(1240px,calc(100% - 96px));margin:auto}
+header{background:#0a0d12;border-bottom:1px solid var(--edge)}
+.bar,.flex,.link,.logo,.controls,.pair,.row,.tools,footer{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.bar{min-height:72px}
+.logo{justify-content:flex-start;gap:0;font:800 italic 23px/1 C;letter-spacing:-.65px}
+.logo img{width:41px;height:41px;margin-right:11px}
+.logo span,.gold{color:var(--gold)}
+.mono,small,dt,.stamp,th{font:500 12px/1.5 M,monospace;color:var(--fog);letter-spacing:1px;text-transform:uppercase}
+.logo small{margin-left:18px;padding-left:18px;border-left:1px solid #414956}
+.link{font-weight:700;font-size:15px}
+#verified{color:var(--mint)}
+#verified:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;display:inline-block;vertical-align:1px;margin-right:8px}
+.top{margin:34px 0 20px;gap:24px;align-items:flex-end}
+h1{font:800 clamp(42px,4.6vw,66px)/1 C;letter-spacing:-.035em;text-transform:uppercase}
+.top p{margin-top:9px;max-width:660px;font-size:17px}
+.tools{justify-content:flex-start;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tools small{margin-right:10px}
+.tools button{background:transparent;font-size:14px;min-height:36px;padding:7px 12px}
+.tools button[aria-pressed=true]{background:#2e2718;color:var(--gold);border-color:#80652e}
+.chosen{flex:none;display:grid;gap:6px;width:min(330px,32%)}
+#group{width:100%;font-size:16px}
+.deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.07fr);gap:18px}
+.card{border:1px solid var(--edge);border-radius:16px;background:var(--panel);padding:24px 26px;min-width:0}
+#comp{display:flex;flex-direction:column}
+h2{font:700 clamp(21px,1.8vw,27px)/1.2 B;letter-spacing:-.8px}
+.subhead{font-size:15px;margin:5px 0 16px}
+#setting{display:grid;gap:5px}
+.row{padding:10px 12px;display:grid;grid-template-columns:115px minmax(50px,1fr) 65px;gap:16px;border:1px solid transparent;background:transparent;text-align:left;width:100%;min-height:50px;color:#d7e1ea}
+.row[aria-pressed=true]{background:#202a35;border-color:#657488;color:white}
+.row[aria-pressed=true] .label{color:var(--gold)}
+.line{display:block;position:relative;height:7px;background:#313c48;border-radius:3px}
+.line i{position:absolute;top:0;display:block;height:100%;background:var(--mint);border-radius:3px}
+.line i.negative{background:var(--coral)}
+.line:after{content:"";position:absolute;left:var(--zero);height:17px;top:-5px;width:1px;background:#d0d6dd}
+.row .value{font:700 16px B;text-align:right;white-space:nowrap}
+.mint{color:var(--mint)}
+.red{color:var(--coral)}
+.statrow{margin-top:auto;padding-top:16px}
+.stats{padding:15px 0 4px;border-top:1px solid var(--edge);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+dt{font-size:11px;letter-spacing:.7px}
+.stats dd{font:800 clamp(27px,2.65vw,37px)/1.1 C;color:var(--ink);letter-spacing:-.02em}
+.stats dd.mint{color:var(--mint)}
+.stats dd.red{color:var(--coral)}
+.rowTip{font-size:14px;min-height:38px;margin:12px 0 0;line-height:1.35}
+.caseTop{gap:10px}
+.controls{gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.arrow{width:36px;padding:5px 0;min-height:36px;font-size:17px}
+#caseId{cursor:text;text-align:center;font:500 14px M;padding:7px 4px;width:73px;min-height:36px;background:#0e141c}
+#caseHint{font-size:15px;margin:8px 0 0;min-height:22px}
+.pilot{padding-top:14px;border-top:1px solid #303945;margin-top:12px}
+.pair{gap:10px}
+h3{font-size:17px;line-height:1.2}
+.outcome{font:700 15px B;text-align:right}
+.outcome small{font-size:10px;vertical-align:1px;font-weight:500;color:inherit;margin-left:8px}
+.ruler{position:relative;display:block;border-radius:4px;margin:14px 0 10px;height:11px;background:#303c49}
+.ruler .terminal{position:absolute;background:var(--mint);border-radius:4px;opacity:.70;height:100%;right:0;top:0}
+.ruler .limit{position:absolute;left:41.6666667%;width:2px;background:var(--gold);height:21px;top:-5px}
+.ruler .a,.ruler .b{width:11px;height:11px;position:absolute;top:0;transform:translateX(-50%);box-shadow:0 0 0 2px #121820;background:var(--ink);border-radius:50%}
+.ruler .b{border-radius:1px;transform:translateX(-50%) rotate(45deg);background:var(--sky);width:9px;height:9px;top:1px}
+.timings{display:flex;flex-wrap:wrap;gap:5px 18px}
+.timings dt{font:500 14px B;letter-spacing:0;text-transform:none}
+.timings dd{font:500 14px M;color:var(--ink)}
+.timings .red{color:var(--coral)}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 19px;font-size:13px;color:var(--fog);margin-top:17px}
+.legend span{display:flex;align-items:center;gap:7px}
+.legend i{width:9px;height:9px;display:inline-block;flex-shrink:0;background:var(--ink);border-radius:50%}
+.legend .diamond{background:var(--sky);border-radius:0;transform:rotate(45deg);margin-right:1px}
+.legend .edge{width:2px;height:14px;border-radius:0;background:var(--gold)}
+.legend .retained{background:var(--mint);width:15px;border-radius:2px}
+.actions{margin-top:17px;gap:10px;justify-content:flex-start;flex-wrap:wrap}
+.actions button,.actions a{font-size:14px}
+#note{font-size:14px;margin:16px 0 0;line-height:1.4;max-width:560px}
+.primary{background:var(--gold);border-color:transparent;color:#17150f}
+.primary:hover{background:#ffd570;color:#17150f}
+#scope{margin:35px 0 22px}
+#scope>p{margin-top:8px}
+.floors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:25px 0;border-block:1px solid var(--edge);margin:22px 0}
+.floor{padding-right:14px}
+.floor dd{margin:8px 0 11px;font:800 clamp(34px,3.4vw,48px)/1 C;letter-spacing:-1px}
+.floor p{font-size:15px}
+.floor dt{color:var(--ink);font-size:13px}
+#caution{font-size:15px;max-width:1040px}
+details{border-top:1px solid var(--edge);padding:18px 0}
+summary{font-weight:700;font-size:18px;cursor:pointer}
+summary::marker{color:var(--gold)}
+details p{max-width:970px;margin:12px 0}
+.scroll{max-width:100%;overflow-x:auto;border:1px solid var(--edge);border-radius:10px}
+table{border-collapse:collapse;width:100%;background:var(--panel)}
+th{font-size:11px;letter-spacing:.5px}
+th,td{padding:12px 15px;text-align:right;white-space:nowrap}
+td{border-top:1px solid var(--edge);font:500 14px M}
+td:first-child,th:first-child{text-align:left}
+td:first-child{font:700 15px B}
+tr.active{background:#212b37;color:var(--gold)}
+footer{border-top:1px solid var(--edge);padding:24px 0 35px;margin-top:10px;font-size:14px}
+#loading{padding:60px 0}
+@media(max-width:1100px){
+ .bar,main,footer{width:calc(100% - 52px)}
+ .card{padding:20px}
+ .row{grid-template-columns:107px minmax(35px,1fr) 54px;gap:9px}
+ .timings{gap:6px 10px}
+ .timings dd,.timings dt{font-size:13px}
+ .actions{gap:8px}
+ .actions button,.actions a{padding:10px 12px}
+ .chosen{width:270px}
+}
+@media(max-width:920px){
+ .deck{grid-template-columns:1fr}
+ .row{min-height:42px;gap:20px}
+ #setting{gap:0}
+ .statrow{padding-top:12px}
+ .rowTip{min-height:0}
+ .chosen{width:242px}
+ .top p{font-size:16px}
+ .floors{gap:14px}
+ .top{margin-top:26px}
+ .timings{gap:8px 22px}
+ .timings dd,.timings dt{font-size:14px}
+ .timings>div{display:flex;align-items:center;gap:8px}
+}
+@media(max-width:680px){
+ .bar,main,footer{width:calc(100% - 30px)}
+ .bar{min-height:58px}
+ .link{gap:10px;font-size:14px}
+ #verified{display:none}
+ .logo{font-size:19px}.logo img{width:32px;height:32px;margin-right:6px}
+ .logo small{font-size:10px;margin-left:10px;padding-left:10px}
+ .top{display:grid;gap:14px;margin:22px 0 15px}
+ .chosen{width:100%}
+ h1{font-size:clamp(35px,9.3vw,49px)}
+ .top p{font-size:15px}
+ .card{padding:17px 15px}
+ .tools{margin-bottom:15px;gap:8px}
+ .tools small{margin-right:0;width:100%;display:none}
+ .tools button{font-size:13px;padding:7px 9px}
+ .caseTop{flex-wrap:wrap;gap:10px}
+ #caseHint{font-size:14px}
+ .row{padding:8px 9px;gap:9px;grid-template-columns:104px minmax(28px,1fr) 51px;font-size:14px}
+ .row .value{font-size:14px}
+ .floors{grid-template-columns:1fr;gap:20px}
+ .floor{padding-right:0}
+ .floor dd{margin:6px 0 8px}
+ .timings{gap:6px 14px}
+ .timings>div{display:block}
+ .timings dd,.timings dt{font-size:13px}
+ .outcome{font-size:14px}
+ .stats dd{font-size:clamp(23px,6.9vw,30px)}
+ #scope{margin-top:28px}
+ footer{flex-wrap:wrap}
+ .statrow dt{font-size:10px}
+}
+@media(max-width:405px){
+ .logo small{display:none}
+ .caseTop h2{font-size:20px}
+ .arrow{width:32px}
+ .timings{gap:8px 11px}
+ .controls{gap:4px}
+ .timings dd{font-size:12px}
+ .timings dt{font-size:12px}
+ .actions .primary{flex:1 0 100%;text-align:center}
+ .outcome small{display:none}
+ .stats{gap:5px}
+ .row{gap:7px}
+ .tools{gap:5px}
+ .tools button{font-size:12px;padding:6px 8px}
+}
+@media(min-width:921px) and (max-height:850px){
+ .bar{min-height:56px}
+ .logo img{width:34px;height:34px}
+ .top{margin:18px 0 13px}
+ h1{font-size:clamp(37px,3.7vw,49px)}
+ .top p{margin-top:5px;font-size:16px;max-width:710px}
+ .tools{margin-bottom:14px}
+ .card{padding:18px 21px}
+ .row{min-height:42px;padding:8px 11px}
+ #setting{gap:1px}
+ .statrow{padding-top:12px}
+ .rowTip{margin-top:8px}
+ .stats{padding:12px 0 0}
+ .subhead{margin:6px 0 10px}
+ .pilot{padding-top:10px;margin-top:10px}
+ .actions,.legend,#note{margin-top:12px}
+ #scope{margin-top:26px}
+}
+@media(min-width:921px) and (max-width:1110px){
+ .stats dt{font-size:10px;letter-spacing:0}
+ .stats dd{font-size:25px}
+}
+@media(max-width:405px){.stats dt{font-size:9px;letter-spacing:-.2px;min-height:27px}}
+#movie{display:flex;align-items:center;gap:8px;background:var(--gold);border-color:transparent;color:#17150f}
+#movie:hover{background:#ffd570}
+#movie svg{width:11px;height:12px;fill:currentColor}
+#movie span{font:500 12px M;letter-spacing:0}
+#theatre{color:var(--ink);width:min(588px,calc(100vw - 16px),max(360px,calc((100dvh - 202px) * .8)));background:#11171e;max-width:none;max-height:calc(100dvh - 16px);padding:0;border:1px solid #354150;border-radius:14px;overscroll-behavior:contain}
+#theatre::backdrop{background:#03070de8;backdrop-filter:blur(6px)}
+body:has(#theatre[open]){overflow:hidden}
+#film{background:#05080c;aspect-ratio:4/5;display:block;object-fit:contain;width:100%;max-height:calc(100dvh - 132px)}
+#film::cue{font:600 88% system-ui,sans-serif}
+.framebar,.reel{padding:10px 15px;gap:8px}
+#filmTitle{font:800 23px/1 C;text-transform:uppercase}
+#dismiss,#captions,#compare{padding:6px 10px;min-height:34px;font-size:14px}
+#captions[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+.reel{font-size:14px;font-weight:700;flex-wrap:wrap;justify-content:space-between}
+#compare{color:var(--gold)}
+#movieWarn,.choice{font-size:14px;line-height:1.3;padding:0 15px 14px}
+#movieWarn{color:var(--coral);padding-top:14px}
+@media(max-width:545px){
+ #quick{display:grid;grid-template-columns:1fr 1fr}
+ #movie{grid-column:1 / -1;justify-content:center}
+ .framebar,.reel{padding:8px 10px;gap:6px}
+ .reel{font-size:13px}
+ #captions,#compare{font-size:13px;padding:6px 8px}
+ .choice{font-size:13px;padding:0 10px 10px}
+}
+@media(max-height:510px){
+ #theatre{width:min(100vw - 20px,650px);max-height:97dvh}
+ #film{width:55%;height:calc(96dvh - 60px);float:left}
+ .reel,.choice{width:45%;float:right;padding:10px}
+ .choice{font-size:13px}
+}
+@media(min-width:921px){.actions button,.actions a{min-height:38px;font-size:13px;padding:8px 9px}.actions{gap:6px}}
+</style></head>
+<body>
+<header><div class="bar">
+ <div class="logo"><img alt="" src="@@mark@@">SPACE<span>QUACKS</span><small>Rail check</small></div>
+ <div class="link"><span class="stamp" id="verified">Reading data</span><a href="../Storm.html" target="_blank" rel="noopener">Open simulator ↗</a></div>
+</div></header>
+<main>
+<div class="flex top">
+ <div><h1>What if the <span class="gold">rails change?</span></h1>
+ <p>Keep the pilots, the approach and the weather fixed. Change how the two rails take the load and see which catches survive.</p></div>
+ <label class="chosen"><small>Paired flights</small><select id="group" disabled></select></label>
+</div>
+<p id="loading" role="status">Checking the records for every approach…</p>
+<div id="lab" hidden>
+<div class="tools" id="quick"><small>Film flights</small><button id="movie" hidden aria-haspopup="dialog" aria-label="Watch Five Settings, 24 seconds"><svg aria-hidden="true" viewBox="0 0 10 12"><path d="M0 0 L10 6 L0 12 Z"/></svg>Watch Five Settings <span>24s</span></button></div>
+<div class="deck">
+ <section id="comp" class="card">
+  <h2 id="title"></h2><p class="subhead" id="desc"></p>
+  <div id="setting" role="group" aria-label="Contact setting"></div>
+  <p class="rowTip" id="condition"></p>
+  <div class="statrow"><dl class="stats" id="stats"></dl></div>
+ </section>
+ <section class="card" id="right">
+  <div class="flex caseTop">
+   <h2 id="detailTitle">Flight pair</h2>
+   <div class="controls">
+    <button class="arrow" id="prev" title="Previous pair" aria-label="Previous pair">←</button>
+    <input id="caseId" aria-label="Flight number" maxlength="5" inputmode="numeric" autocomplete="off">
+    <button class="arrow" id="next" title="Next pair" aria-label="Next pair">→</button>
+   </div>
+  </div>
+  <p id="caseHint"></p>
+  <div id="pairView" aria-live="polite" aria-atomic="true"></div>
+  <div class="legend">
+   <span><i></i>Port</span><span><i class="diamond"></i>Starboard</span><span><i class="edge"></i>0.75 s limit</span><span><i class="retained"></i>Final support</span>
+  </div>
+  <div class="flex actions">
+   <button id="changed" title="Find a pair where the outcome changes with the setting">Next change</button><button id="saved">Next gain</button><button id="lost">Next loss</button><button id="stable" title="The second pilot holds all five and the first pilot misses all five">Next 5/5 gain</button>
+   <a class="button primary" id="play" href="../Storm.html" target="_blank" rel="noopener">Fly pair ↗</a>
+  </div>
+  <p id="note"></p>
+ </section>
+</div>
+<section id="scope">
+ <h2>How much of the lead survives?</h2><p id="alt"></p>
+ <div class="floors" id="floors"></div>
+ <p id="caution"></p>
+</section>
+<details id="all"><summary>Holds, losses and contact counts</summary>
+ <p id="legend"></p>
+ <div class="scroll" tabindex="0"><table>
+  <thead><tr><th>Setting</th><th id="head1"></th><th id="head2"></th><th>Gained</th><th>Lost</th><th>Net</th><th>New contacts</th><th>New missing</th><th>Pairs changed</th></tr></thead>
+  <tbody id="rows"></tbody>
+ </table></div>
+ <p>A changed pair has at least one verdict that differs from the standard setting. A new contact or a new missing handoff means it happened to the second pilot and the first pilot avoided it. The two counts can overlap. A red contact count is above 0.5% of recorded starts. This colour is descriptive. It does not incorporate sampling uncertainty.</p>
+ <button id="save">Download all five settings ↓</button>
+</details>
+<details id="how"><summary>What the bars mean</summary>
+ <p>The first plot shows additional holds by the second pilot. A bar to the left of zero means fewer holds. Each row uses all the same starting courses. Select any row, then enter a flight number or choose <b>Next change</b>. That button finds a flight with a change in verdict and selects a setting that shows it. <b>Next gain</b> shows a catch only the second pilot made. <b>Next loss</b> shows the reverse. These use the current setting. <b>Next 5/5 gain</b> finds a pair that the second pilot alone caught in every setting.</p>
+ <p><b>Five Settings</b> shows a case chosen after the study. Of 8,192 reversal starts, 709 favour Reflex in all five settings. We narrowed the list to 587 with clean contacts, a correction only in reversed wind and holds in normal wind. Only #07423 also shows Early trim eventually loading both rails in every setting, always after the deadline for the second rail. It fails the entry gap check, too.</p>
+ <p>Each horizontal timeline covers 1.80 simulated seconds after the lower pin comes within 4 cm of its rail. The two markers show the first time each rail carries more than 5% of the load. A missing marker means the rail never carried enough. The green segment shows the final unbroken period with both rails loaded.</p>
+ <p>Both rails must engage by 0.75 seconds and within 0.50 seconds of each other. Both must stay loaded for the final half second. The flight must also pass the entry, approach and contact checks. A gap of 42 cm or more already fails entry. Pin gaps are rounded to millimetres for display. All verdicts use the original values. When multiple checks fail we show a single reason. A disqualified approach can still have a drop timeline for diagnosis.</p>
+ <p><b>Fly pair</b> opens the corresponding standard replay in the simulator where a direct link exists. The simulator opens on standard rails. Select the setting again there to inspect it. Flight numbers belong to one test panel. The same number in another panel can be a different start.</p>
+</details>
+<details><summary>How we checked the result</summary>
+ <p id="inputNote"></p>
+ <p>We repeated drops at 400, 800 and 1,600 steps per second. The two remaining cases use 400 steps per second. One lowers sliding friction from 0.62 to 0.23. The other doubles the stiffness of both rail springs. The approach and closing arms stay fixed in all five cases. The force from an approach collision is outside this model.</p>
+ <p>The first floor tries the same setting across the entire panel. The second lets each start take its least favourable setting with both pilots sharing it. The third lets the pilots face different conditions. The third equals the standard advantage less every vulnerable candidate win and every baseline miss that could become a win. The settings include the standard one.</p>
+ <p>These floors describe a fixed collection of simulated flights. They are retrospective. The tests do not establish probabilities for new weather, actual hardware or rail settings between the five tested cases. The separate 65,536-start study keeps its own rules and verdict.</p>
+ <p id="kernel"></p>
+</details>
+</div>
+</main>
+<footer><span>Microduck &nbsp;/&nbsp; contact simulation</span><span>Flight records are stored locally.</span></footer>
+<dialog id="theatre" aria-labelledby="filmTitle">
+ <div class="flex framebar">
+  <h2 id="filmTitle">Five Settings <span class="gold">#07423</span></h2>
+  <button id="dismiss" autofocus aria-label="Close film">✕</button>
+ </div>
+ <video id="film" playsinline controls preload="none" aria-label="Five Settings, a selected simulated flight"></video>
+ <p id="movieWarn" hidden>Keep the Watch folder next to Rails.html so the film can play.</p>
+ <div class="flex reel">
+  <button id="captions" aria-label="English captions" aria-pressed="false">CC</button>
+  <a href="Watch/Five-Settings-X.mp4" download>Video ↓</a>
+  <a href="Watch/Five-Settings.srt" download>Captions ↓</a>
+  <button id="compare">See data →</button>
+ </div>
+ <p class="choice">In 709 of 8,192 reversal pairs, Reflex caught all five and Early trim missed all five. We picked #07423 to show how the second rail made a difference.</p>
+</dialog>
+<script type="text/plain" id="licenses">@@licenses@@</script>
+<script type="application/json" id="data">@@panels@@</script>
+
+<script>
+'use strict'
+const $=id=>document.getElementById(id),set=(id,text)=>{$(id).textContent=text}
+const create=(tag,parent,txt,cls)=>{const n=document.createElement(tag);if(txt!=null)n.textContent=txt;if(cls)n.className=cls;parent.appendChild(n);return n}
+const pack=JSON.parse($('data').textContent),panels=pack.panels,entries=Object.entries(panels)
+const modes=['Standard','Half step','Quarter step','Low friction','Stiff springs']
+const explain=[
+ 'Both rails use the original springs and friction. The solver takes 400 steps a second.',
+ '800 steps per second. The physical parameters stay the same.',
+ '1,600 steps per second. The physical parameters stay the same.',
+ 'Sliding friction drops from 0.62 to 0.23. The solver takes 400 steps a second.',
+ 'Both springs are twice as stiff. The solver takes 400 steps a second.'
+]
+const setup={
+ trim:'Extra correction begins at 91 m or 5 m in hard wind.',
+ gust:'Normal hard wind. Mixed trained on changing wind too.',
+ flip:'The steady push changes direction at 5 m.',
+ normal:'Normal hard wind. Reflex may allow a second correction.',
+ reversal:'The push reverses at 5 m. Reflex has six readings to decide.',
+ honest:'The upstream sensor reports normally.',
+ sensor:'The sensor reports the opposite direction. The wind itself stays the same.',
+ forecast:'A forecast with a packet check competes with local feedback. Closing-arm clearance is required.'
+}
+const num=v=>v.toLocaleString('en-US')
+const pad=i=>String(i).padStart(5,'0')
+const signed=v=>(v>0?'+':v<0?'−':'')+num(Math.abs(v))
+const color=v=>v>0?'mint':v<0?'red':''
+const timing=k=>k<0?'—':(k/1600).toFixed(6).replace(/0{1,4}$/,'')+' s'
+const fraction=x=>100*x/2880+'%'
+function check(ok){if(!ok)throw Error('The embedded rail records did not pass verification.')}
+function readRecord(group,i,j,m){
+ const data=group.binary,o=((i*2+j)*5+m)*10
+ return {bits:data.getUint8(o),reason:data.getUint8(o+1),port:data.getInt16(o+2,true),
+  star:data.getInt16(o+4,true),dwell:data.getInt16(o+6,true),gap:data.getUint16(o+8,true)}
+}
+async function unpack(g){
+ const raw=Uint8Array.from(atob(g.compressed),c=>c.charCodeAt(0))
+ const pieces=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()
+ const h=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',pieces)),v=>v.toString(16).padStart(2,'0')).join('')
+ check(h===g.sha256&&pieces.byteLength===g.counts.n*100)
+ g.binary=new DataView(pieces)
+ const keys=['baseline','pilot','gain','loss','net','newContacts','newMissing','statusChanges']
+ const sums=modes.map(()=>Object.fromEntries(keys.map(k=>[k,0])))
+ const facts=Object.fromEntries(Object.keys(g.counts).map(k=>[k,0]))
+ for(let i=0;i<g.counts.n;i++){
+   const a=[],b=[]
+   let contact=false,absent=false
+   for(let k=0;k<5;k++){
+      const u=sums[k],x=readRecord(g,i,0,k),y=readRecord(g,i,1,k)
+      for(const v of [x,y]){
+       check([0,1,2,4,6].includes(v.bits)&&v.reason<pack.reasons.length&&(v.bits===1)===(v.reason===0))
+       check((v.gap===65535)===!!(v.bits&4))
+       check([v.port,v.star,v.dwell].every(t=>t>=-1&&t<=2880))
+       if(v.bits===1)check(Math.min(v.port,v.star)>=0&&Math.max(v.port,v.star)<=1200&&Math.abs(v.port-v.star)<=800&&v.dwell>=800)
+      }
+      a.push(+(x.bits===1));b.push(+(y.bits===1))
+      u.baseline+=a[k];u.pilot+=b[k];u.net+=b[k]-a[k]
+      if(b[k]>a[k])u.gain++
+      if(b[k]<a[k])u.loss++
+      if((y.bits&2)&&!(x.bits&2)){contact=true;u.newContacts++}
+      if((y.bits&4)&&!(x.bits&4)){absent=true;u.newMissing++}
+      if(b[0]!==b[k]||a[0]!==a[k])u.statusChanges++
+   }
+   const floor=Math.min(...a.map((v,k)=>b[k]-v)),baseChange=new Set(a).size>1,change=new Set(b).size>1
+   facts.n++;facts.pair+=floor;facts.independent+=Math.min(...b)-Math.max(...a)
+   facts.additionalContacts+=+contact;facts.additionalMissing+=+absent
+   facts.stableGains+=+(floor===1);facts.possibleLosses+=+(floor===-1)
+   facts.baselineChanged+=+baseChange;facts.pilotChanged+=+change
+   facts.affectedPairs+=+(baseChange||change)
+   if(b[0]&&change)facts.pilotExposed++
+   if(!a[0]&&baseChange)facts.baselineExposed++
+ }
+ facts.nominal=sums[0].net;facts.common=Math.min(...sums.map(r=>r.net))
+ for(const k of Object.keys(facts))check(facts[k]===g.counts[k])
+ for(let k=0;k<5;k++)for(const v of keys)check(sums[k][v]===g.modes[k][v])
+ check(facts.common>=facts.pair&&facts.pair>=facts.independent)
+ check(facts.nominal-facts.pilotExposed-facts.baselineExposed===facts.independent)
+}
+let id='trim',mode=0,no=142
+const record=(side,m=mode,index=no)=>readRecord(panels[id],index-1,side,m)
+function changed(index,preferred=mode){
+ const order=[...new Set([preferred,4,3,1,2])].filter(k=>k)
+ return order.find(k=>[0,1].some(side=>(record(side,0,index).bits===1)!==(record(side,k,index).bits===1)))
+}
+function find(test){
+ const n=panels[id].counts.n
+ for(let k=1;k<=n;k++){
+  const j=(no-1+k)%n+1
+  if(test(j))return j
+ }
+}
+function stat(parent,label,value,cls){
+ const z=create('div',parent);create('dt',z,label);create('dd',z,value,cls)
+}
+function detail(pair,data,heading){
+ const box=create('div',pair,null,'pilot'),row=create('div',box,null,'pair')
+ create('h3',row,heading)
+ const flag=data.bits===1
+ const verdict=create('span',row,pack.reasons[data.reason],'outcome '+(flag?'mint':'red'))
+ if(!flag)create('small',verdict,'Miss')
+ const line=create('div',box,null,'ruler')
+ if(data.dwell>0)create('i',line,null,'terminal').style.width=fraction(data.dwell)
+ create('i',line,null,'limit')
+ for(const [name,tick,cls] of [['Port',data.port,'a'],['Starboard',data.star,'b']]){
+   if(tick<0)continue
+   const mark=create('i',line,null,cls)
+   mark.style.left=fraction(tick)
+   mark.title=name+' · '+timing(tick)
+ }
+ const dl=create('dl',box,null,'timings')
+ const gap=data.gap===65535?'—':(data.gap/10).toFixed(1)+' cm'
+ stat(dl,'Pin gap',gap)
+ stat(dl,'Port',timing(data.port),data.port>1200?'red':'')
+ stat(dl,'Starboard',timing(data.star),data.star>1200?'red':'')
+ stat(dl,'Support',timing(data.dwell),data.dwell>=0&&data.dwell<800?'red':'')
+}
+function renderPair(){
+ $('caseId').value=pad(no)
+ const g=panels[id],k=changed(no)
+ let note=modes[mode]+' · '+(k?'Verdict changes with '+modes[k].toLowerCase():'Same verdicts in all five settings')
+ if(mode&&k===mode)note=modes[mode]+' · Verdict changed from standard'
+ set('caseHint',note)
+ const out=$('pairView');out.replaceChildren()
+ detail(out,record(0),g.base);detail(out,record(1),g.candidate)
+ $('changed').disabled=!g.counts.affectedPairs
+ $('saved').disabled=!g.modes[mode].gain
+ $('stable').disabled=!g.counts.stableGains
+ $('lost').disabled=!g.modes[mode].loss
+ const selected=mode||k
+ const notes=[]
+ if(selected){
+   for(const j of [0,1]){
+     const a=record(j,0),b=record(j,selected)
+     if((a.bits===1)!==(b.bits===1)){
+       notes.push((j?g.candidate:g.base)+' '+(b.bits===1?'gains a hold':'loses a hold')+' with the '+modes[selected].toLowerCase()+' setting.')
+     }
+   }
+ }
+ if(!notes.length){
+   const a=record(0),b=record(1)
+   if(a.gap===65535||b.gap===65535)notes.push('A missing handoff counts as a miss. There is no contact trace for that pilot.')
+   else if(no===7423&&id==='reversal')notes.push('Reflex alone holds in all five settings. Early trim misses the 0.75 s deadline and its 51.4 cm gap exceeds the 42 cm limit. Change the panel to normal wind to see both hold.')
+   else if(no===142&&id==='trim')notes.push('The pins must be less than 42 cm apart vertically at entry. Late trim exceeds that limit before either rail takes load.')
+   else if(no===1962&&id==='sensor')notes.push('Both rails must take load by 0.75 s. Rail forecast also exceeds the vertical pin gap limit.')
+   else if([a,b].some(q=>q.reason===2||q.reason===3))notes.push('Contact with an obstacle can rule out a catch even when the green support segment is long enough.')
+   else if(a.bits===1&&b.bits===1)notes.push('Both pilots meet the 0.75 s load deadline and keep both rails loaded for the last half second.')
+   else notes.push('The timeline covers 1.80 s. Each rail must engage by 0.75 s. Both must stay loaded for the final 0.50 s.')
+ }
+ set('note',notes.join(' '))
+ const target=id==='trim'?'#pair-'+no:id==='reversal'?'#reflex-'+no:id==='sensor'&&no===1962?'':'skip'
+ $('play').hidden=target==='skip'
+ $('play').href='../Storm.html'+(target==='skip'?'':target)
+ for(const b of $('quick').querySelectorAll('button[data-id]'))b.setAttribute('aria-pressed',b.dataset.id===id&&Number(b.dataset.start)===no)
+}
+function selectSetting(next){
+ mode=next
+ const p=panels[id],r=p.modes[mode]
+ for(const b of $('setting').children)b.setAttribute('aria-pressed',Number(b.dataset.mode)===mode)
+ for(const [k,row] of [...$('rows').children].entries())row.classList.toggle('active',k===mode)
+ set('condition',explain[mode])
+ const zone=$('stats');zone.replaceChildren()
+ stat(zone,p.base,num(r.baseline));stat(zone,p.candidate,num(r.pilot))
+ const pp=100*r.net/r.n
+ stat(zone,'Net gain',signed(r.net),color(r.net))
+ zone.lastChild.title=(pp>0?'+':'')+pp.toFixed(3)+' percentage points'
+ stat(zone,'New contacts',num(r.newContacts),r.newContacts>r.n*.005?'red':'')
+ zone.lastChild.title='New interference with a closing arm or a forbidden loaded contact. Red means more than 0.5% of starts.'
+ renderPair()
+}
+function choose(n){if(!Number.isSafeInteger(n)||n<1||n>panels[id].counts.n){$('caseId').value=pad(no);return}no=n;renderPair()}
+function enter(key,index,setting=0){
+ const p=panels[key],q=p.counts
+ id=key
+ no=index||p.film||1
+ mode=setting
+ $('group').value=id
+ $('caseId').setAttribute('aria-description','Choose 1 to '+q.n)
+ set('title',p.candidate+' vs '+p.base)
+ set('desc','Extra holds by '+p.candidate+' in '+num(q.n)+' paired starts.')
+ set('alt',setup[id]+' Here’s the smallest net gain for '+p.candidate+' under each assumption.')
+ const box=$('setting');box.replaceChildren()
+ const a=Math.min(0,...p.modes.map(row=>row.net)),b=Math.max(0,...p.modes.map(row=>row.net))
+ const span=b-a||1
+ const mid=-a/span*100
+ const table=$('rows');table.replaceChildren()
+ set('head1',p.base);set('head2',p.candidate);set('legend',setup[id]+' All rows use '+num(q.n)+' matched pairs.')
+ p.modes.forEach((r,k)=>{
+    const row=create('button',box,null,'row')
+    row.dataset.mode=k;row.title=explain[k]
+    create('span',row,modes[k],'label')
+    const bar=create('span',row,null,'line')
+    bar.style.setProperty('--zero',mid+'%')
+    const block=create('i',bar,null,r.net>=0?'':'negative')
+    block.style.left=Math.min(mid,(r.net-a)/span*100)+'%'
+    block.style.width=(Math.abs(r.net)/span*100)+'%'
+    create('span',row,signed(r.net),'value '+color(r.net))
+    row.onclick=()=>selectSetting(k)
+    const tr=create('tr',table)
+    for(const v of [modes[k],r.baseline,r.pilot,r.gain,r.loss,signed(r.net),r.newContacts,r.newMissing,r.statusChanges]){
+       create('td',tr,typeof v==='number'?num(v):v)
+    }
+ })
+ const list=$('floors');list.replaceChildren()
+ for(const [label,v,txt] of [
+  ['One setting for all',q.common,`Try all five settings across every pair. The smallest lead comes from ${p.modes.filter(z=>z.net===q.common).map(z=>modes[p.modes.indexOf(z)].toLowerCase()).join(' and ')}.`],
+  ['One per pair',q.pair,`Choose the worst setting for each pair. ${num(q.stableGains)} gains survive every setting. ${num(q.possibleLosses)} losses are possible.`],
+  ['Different for each pilot',q.independent,`Allow separate settings. ${num(q.pilotExposed)} of the second pilot’s holds can fail. ${num(q.baselineExposed)} misses by the first pilot can turn into holds.`]
+ ]){
+   const d=create('div',list,null,'floor'),labelBox=create('dl',d)
+   create('dt',labelBox,label);create('dd',labelBox,signed(v),color(v))
+   create('p',d,txt)
+ }
+ set('caution',`${num(q.affectedPairs)} of ${num(q.n)} pairs have at least one verdict that changes. With one setting per pair, the largest possible count of new contacts is ${num(q.additionalContacts)}. For new missing handoffs it is ${num(q.additionalMissing)}. These are separate worst cases in this simulation.`)
+ if(!p.film&&!index&&q.affectedPairs){const j=find(x=>changed(x));if(j)no=j}
+ selectSetting(setting)
+}
+function save(){
+ const p=panels[id]
+ const lines=['panel,id,setting,pilot,role,held,contact,missing,display_reason,gap_mm,first_port_s,first_starboard_s,continuous_final_support_s']
+ const seconds=x=>x<0?'':String(x/1600)
+ for(let k=1;k<=p.counts.n;k++)for(let m=0;m<5;m++)for(let j=0;j<2;j++){
+    const v=record(j,m,k)
+    lines.push([id,k,p.modes[m].mode,j?p.candidate:p.base,j?'candidate':'baseline',
+      +(v.bits===1),+!!(v.bits&2),+!!(v.bits&4),pack.reasons[v.reason],v.gap===65535?'':v.gap,
+      seconds(v.port),seconds(v.star),seconds(v.dwell)].join(','))
+ }
+ const url=URL.createObjectURL(new Blob([lines.join('\r\n')+'\r\n'],{type:'text/csv'}))
+ const a=document.createElement('a');a.href=url;a.download='SpaceQuacks-Rails-'+id+'.csv';a.click()
+ setTimeout(()=>URL.revokeObjectURL(url),15000)
+}
+function prepareFilm(){
+ const dialog=$('theatre'),v=$('film'),launcher=$('movie')
+ let cc
+ launcher.onclick=()=>{
+   enter('reversal',7423,4)
+   dialog.showModal()
+   if(!cc){
+     v.src='Watch/Five-Settings-X.mp4'
+     v.poster='Watch/Five-Settings-Cover.jpg'
+     cc=v.addTextTrack('captions','English','en')
+     for(const [start,end,text] of pack.movieCues){
+       const cue=new VTTCue(start,end,text)
+       cue.line=3;cue.size=95
+       cc.addCue(cue)
+     }
+     cc.mode='hidden'
+     $('captions').onclick=()=>{cc.mode=cc.mode==='showing'?'hidden':'showing'}
+     v.textTracks.onchange=()=>$('captions').setAttribute('aria-pressed',cc.mode==='showing')
+   }
+   v.currentTime=0
+   v.play().catch(e=>{if(e.name==='NotSupportedError')$('movieWarn').hidden=false})
+ }
+ v.onerror=()=>{$('movieWarn').hidden=false}
+ $('dismiss').onclick=()=>dialog.close()
+ $('compare').onclick=()=>dialog.close('data')
+ dialog.addEventListener('close',()=>{
+   v.pause()
+   const data=dialog.returnValue==='data'
+   dialog.returnValue=''
+   if(data){$('right').scrollIntoView({block:'center'});$('caseId').focus({preventScroll:true})}
+   else launcher.focus({preventScroll:true})
+ })
+}
+function start(){
+ for(const [key,g] of entries)create('option',$('group'),g.title).value=key
+ for(const [key,label] of [['trim','Early Trim'],['sensor','Wind Check'],['reversal','Six Readings']]){
+  if(!panels[key])continue
+  const b=create('button',$('quick'),label)
+  b.dataset.id=key;b.dataset.start=panels[key].film
+  b.title='Flight #'+pad(panels[key].film)
+  b.onclick=()=>enter(key)
+ }
+ if(pack.movieCues&&panels.reversal){
+   check(panels.reversal.counts.stableGains===709)
+   const b=create('button',$('quick'),'Five Settings')
+   b.id='five';b.dataset.id='reversal';b.dataset.start='7423'
+   b.title='Flight #07423 · Stiff springs'
+   b.onclick=()=>enter('reversal',7423,4)
+   $('quick').appendChild($('movie'));$('movie').hidden=false
+   prepareFilm()
+ }
+ $('group').onchange=()=>{
+   const k=$('group').value
+   const same=[['gust','flip'],['normal','reversal'],['honest','sensor','forecast']].some(a=>a.includes(id)&&a.includes(k))
+   enter(k,same?no:null,same?mode:0)
+ }
+ $('save').onclick=save
+ $('caseId').onchange=e=>choose(Number(e.target.value))
+ $('caseId').onfocus=()=>$('caseId').select()
+ $('caseId').onkeydown=e=>{
+  if(e.key==='Enter'){e.preventDefault();choose(Number(e.target.value));e.target.select()}
+  if(e.key==='Escape'){e.target.value=pad(no);e.target.blur()}
+ }
+ $('prev').onclick=()=>choose(no===1?panels[id].counts.n:no-1)
+ $('next').onclick=()=>choose(no===panels[id].counts.n?1:no+1)
+ $('saved').onclick=()=>choose(find(k=>record(0,mode,k).bits!==1&&record(1,mode,k).bits===1))
+ $('lost').onclick=()=>choose(find(k=>record(0,mode,k).bits===1&&record(1,mode,k).bits!==1))
+ $('stable').onclick=()=>choose(find(k=>modes.every((_,i)=>record(0,i,k).bits!==1&&record(1,i,k).bits===1)))
+ $('changed').onclick=()=>{
+   const i=find(k=>changed(k))
+   if(i){no=i;selectSetting(changed(i))}
+ }
+ const total=entries.reduce((s,[k,g])=>s+g.counts.n,0)
+ set('verified',num(total)+' pairs checked')
+ set('inputNote',`All ${num(total)} paired starts include gains, losses, both holds and both misses. The normal and changed wind rows reuse starts. The three sensor comparisons also share starts. A failed handoff stays in the totals. We replayed each available handoff through the same MuJoCo rail model, then reconstructed the score from its measurements.`)
+ if(pack.proof)set('kernel',`Lean checked ${pack.proof.count} additional theorems on the finite bounds and replayed the integer ledger for all ${num(total)} pairs. The data reader rejected ${pack.proof.mutations} altered ledgers. A separate implementation in Python and the same MuJoCo solver reproduced ${num(pack.proof.integrations)} diagnostic drops across ${num(pack.proof.steps)} solver steps. This is a check on the model calculations.`)
+ else set('kernel','Preview. Additional replay checks are still in progress.')
+ const navigate=()=>{
+  const m=/^#([a-z]+)-([0-9]{1,5})(?:-([0-4]))?$/.exec(location.hash)
+  if(m&&Object.hasOwn(panels,m[1])&&+m[2]>0&&+m[2]<=panels[m[1]].counts.n)enter(m[1],+m[2],Number(m[3]||0))
+  else if($('five'))enter('reversal',7423,4)
+  else enter('trim')
+ }
+ navigate()
+ window.addEventListener('hashchange',navigate)
+ $('group').disabled=false
+ $('loading').hidden=true
+ $('lab').hidden=false
+}
+Promise.all(entries.map(([id,v])=>unpack(v))).then(start).catch(e=>{
+ set('verified','Check failed')
+ set('loading','Could not verify the rail records. Open the intact HTML file in a recent version of Chrome or Edge. '+e.message)
+ console.error(e)
+})
+</script></body></html>

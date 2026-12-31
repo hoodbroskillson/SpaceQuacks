@@ -1,0 +1,10 @@
+{
+  "segments": 20000,
+  "maxDistanceError": 7.105427357601002e-15,
+  "edgeCases": 5,
+  "mujocoPoses": 88278,
+  "overlapping": 3062,
+  "trajectories": 12,
+  "minSampledClearGap": 0.03999999999999543,
+  "confirmedBorderlineIntersections": 14
+}

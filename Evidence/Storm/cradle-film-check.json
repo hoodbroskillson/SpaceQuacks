@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Two-Rails-X.mp4",
+    "bytes": 23222512,
+    "sha256": "6fc108abeb02d5802bbf8673099c071d12d294f883ced0523257f252e3784bbc",
+    "width": 1080,
+    "height": 1350,
+    "frames": 720,
+    "frameRate": 30,
+    "audioHz": 48000,
+    "seconds": 24,
+    "integratedLUFS": -13.9,
+    "truePeak": -1.2,
+    "fastStart": true,
+    "decode": true
+  },
+  {
+    "file": "Two-Rails-Master.mp4",
+    "bytes": 78974677,
+    "sha256": "b3b915aa13765ebbd9dbfa577837769b672525a3befacd1610cf8f854853d2e6",
+    "width": 1728,
+    "height": 2160,
+    "frames": 1440,
+    "frameRate": 60,
+    "audioHz": 48000,
+    "seconds": 24,
+    "integratedLUFS": -13.9,
+    "truePeak": -1.4,
+    "fastStart": true,
+    "decode": true
+  }
+]

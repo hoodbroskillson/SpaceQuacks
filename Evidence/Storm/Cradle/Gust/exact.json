@@ -1,0 +1,1465 @@
+{
+  "source": "9c69a530f33f0dfb154e3f45231e92c14672016f80bd6f46f848070eceab5a01",
+  "alphaDenominator": 7200,
+  "denominator": 100000000,
+  "description": "Outward integer endpoints for gain, loss, added interference, added missing. Each nontrivial marginal tail bracketed with exact integer arithmetic at adjacent numerators. Net subtracts opposing endpoints.",
+  "counts": [
+    "n",
+    "gain",
+    "loss",
+    "addedContacts",
+    "addedMissing"
+  ],
+  "bounds": [
+    "gainLo",
+    "gainHi",
+    "lossLo",
+    "lossHi",
+    "contactHi",
+    "missingHi"
+  ],
+  "checks": 360,
+  "distinctEvaluations": 418,
+  "comparisons": [
+    {
+      "group": "normal",
+      "pair": "Mixed-Standard",
+      "counts": [
+        4096,
+        18,
+        31,
+        40,
+        0
+      ],
+      "bounds": [
+        157768,
+        950355,
+        359375,
+        1380546,
+        1664845,
+        216607
+      ],
+      "net": [
+        -1222778,
+        590980
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Mixed-Level",
+      "counts": [
+        4096,
+        53,
+        22,
+        69,
+        0
+      ],
+      "bounds": [
+        746730,
+        2063650,
+        216367,
+        1086046,
+        2541419,
+        216607
+      ],
+      "net": [
+        -339316,
+        1847283
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Mixed-LateTrim",
+      "counts": [
+        4096,
+        1089,
+        13,
+        53,
+        0
+      ],
+      "bounds": [
+        24119801,
+        29159166,
+        91015,
+        774473,
+        2063650,
+        216607
+      ],
+      "net": [
+        23345328,
+        29068151
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Snapshot-Level",
+      "counts": [
+        4096,
+        9,
+        3,
+        0,
+        0
+      ],
+      "bounds": [
+        45403,
+        626243,
+        2353,
+        378185,
+        216607,
+        216607
+      ],
+      "net": [
+        -332782,
+        623890
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Tracking-Level",
+      "counts": [
+        4096,
+        8,
+        12,
+        18,
+        0
+      ],
+      "bounds": [
+        35572,
+        587656,
+        78819,
+        738182,
+        950355,
+        216607
+      ],
+      "net": [
+        -702610,
+        508837
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Tracking-Snapshot",
+      "counts": [
+        4096,
+        8,
+        18,
+        18,
+        0
+      ],
+      "bounds": [
+        35572,
+        587656,
+        157768,
+        950355,
+        950355,
+        216607
+      ],
+      "net": [
+        -914783,
+        429888
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Snapshot-Mixed",
+      "counts": [
+        4096,
+        23,
+        48,
+        0,
+        0
+      ],
+      "bounds": [
+        231573,
+        1119431,
+        655402,
+        1911620,
+        216607,
+        216607
+      ],
+      "net": [
+        -1680047,
+        464029
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Tracking-Mixed",
+      "counts": [
+        4096,
+        23,
+        58,
+        2,
+        0
+      ],
+      "bounds": [
+        231573,
+        1119431,
+        839506,
+        2214262,
+        330305,
+        216607
+      ],
+      "net": [
+        -1982689,
+        279925
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "KeepUpdating-Snapshot",
+      "counts": [
+        4096,
+        5,
+        346,
+        294,
+        0
+      ],
+      "bounds": [
+        11655,
+        466316,
+        6949076,
+        10132760,
+        8753007,
+        216607
+      ],
+      "net": [
+        -10121105,
+        -6482760
+      ],
+      "passes": false
+    },
+    {
+      "group": "normal",
+      "pair": "Tracking-StopUpdating",
+      "counts": [
+        4096,
+        9,
+        16,
+        18,
+        0
+      ],
+      "bounds": [
+        45403,
+        626243,
+        130053,
+        880980,
+        950355,
+        216607
+      ],
+      "net": [
+        -835577,
+        496190
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Mixed-Standard",
+      "counts": [
+        4096,
+        859,
+        2,
+        220,
+        0
+      ],
+      "bounds": [
+        18713876,
+        23359911,
+        409,
+        330305,
+        6765583,
+        216607
+      ],
+      "net": [
+        18383571,
+        23359502
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Mixed-Level",
+      "counts": [
+        4096,
+        1110,
+        1,
+        497,
+        0
+      ],
+      "bounds": [
+        24616153,
+        29685899,
+        3,
+        277955,
+        14085232,
+        216607
+      ],
+      "net": [
+        24338198,
+        29685896
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Mixed-LateTrim",
+      "counts": [
+        4096,
+        309,
+        55,
+        231,
+        0
+      ],
+      "bounds": [
+        6127128,
+        9152241,
+        783678,
+        2124055,
+        7063166,
+        216607
+      ],
+      "net": [
+        4003073,
+        8368563
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Snapshot-Level",
+      "counts": [
+        4096,
+        519,
+        0,
+        320,
+        0
+      ],
+      "bounds": [
+        10853942,
+        14655843,
+        0,
+        216607,
+        9444357,
+        216607
+      ],
+      "net": [
+        10637335,
+        14655843
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Tracking-Level",
+      "counts": [
+        4096,
+        419,
+        0,
+        452,
+        0
+      ],
+      "bounds": [
+        8585906,
+        12052202,
+        0,
+        216607,
+        12914344,
+        216607
+      ],
+      "net": [
+        8369299,
+        12052202
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Tracking-Snapshot",
+      "counts": [
+        4096,
+        40,
+        140,
+        226,
+        0
+      ],
+      "bounds": [
+        512876,
+        1664845,
+        2477414,
+        4569580,
+        6928007,
+        216607
+      ],
+      "net": [
+        -4056704,
+        -812569
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Snapshot-Mixed",
+      "counts": [
+        4096,
+        18,
+        608,
+        132,
+        0
+      ],
+      "bounds": [
+        157768,
+        950355,
+        12892146,
+        16953477,
+        4345977,
+        216607
+      ],
+      "net": [
+        -16795709,
+        -11941791
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Tracking-Mixed",
+      "counts": [
+        4096,
+        3,
+        693,
+        167,
+        0
+      ],
+      "bounds": [
+        2353,
+        378185,
+        14852757,
+        19133861,
+        5318042,
+        216607
+      ],
+      "net": [
+        -19131508,
+        -14474572
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "KeepUpdating-Snapshot",
+      "counts": [
+        4096,
+        75,
+        215,
+        491,
+        0
+      ],
+      "bounds": [
+        1163612,
+        2717817,
+        4070232,
+        6630029,
+        13929410,
+        216607
+      ],
+      "net": [
+        -5466417,
+        -1352415
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Tracking-StopUpdating",
+      "counts": [
+        4096,
+        61,
+        79,
+        169,
+        0
+      ],
+      "bounds": [
+        895789,
+        2304021,
+        1241476,
+        2834721,
+        5373145,
+        216607
+      ],
+      "net": [
+        -1938932,
+        1062545
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Mixed-Standard",
+      "counts": [
+        2048,
+        256,
+        7,
+        64,
+        0
+      ],
+      "bounds": [
+        9990107,
+        15348281,
+        53165,
+        1094435,
+        4766450,
+        432745
+      ],
+      "net": [
+        8895672,
+        15295116
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Mixed-Level",
+      "counts": [
+        2048,
+        391,
+        4,
+        223,
+        0
+      ],
+      "bounds": [
+        16053494,
+        22408487,
+        12346,
+        845111,
+        13590649,
+        432745
+      ],
+      "net": [
+        15208383,
+        22396141
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Mixed-LateTrim",
+      "counts": [
+        2048,
+        313,
+        6,
+        144,
+        0
+      ],
+      "bounds": [
+        12527803,
+        18351581,
+        37084,
+        1013921,
+        9305041,
+        432745
+      ],
+      "net": [
+        11513882,
+        18314497
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Snapshot-Level",
+      "counts": [
+        2048,
+        26,
+        13,
+        2,
+        0
+      ],
+      "bounds": [
+        557558,
+        2429830,
+        182216,
+        1545391,
+        659679,
+        432745
+      ],
+      "net": [
+        -987833,
+        2247614
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Tracking-Level",
+      "counts": [
+        2048,
+        58,
+        7,
+        78,
+        0
+      ],
+      "bounds": [
+        1683730,
+        4410533,
+        53165,
+        1094435,
+        5585192,
+        432745
+      ],
+      "net": [
+        589295,
+        4357368
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Tracking-Snapshot",
+      "counts": [
+        2048,
+        52,
+        14,
+        76,
+        0
+      ],
+      "bounds": [
+        1460510,
+        4050949,
+        207517,
+        1616872,
+        5469116,
+        432745
+      ],
+      "net": [
+        -156362,
+        3843432
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Snapshot-Mixed",
+      "counts": [
+        2048,
+        6,
+        380,
+        0,
+        0
+      ],
+      "bounds": [
+        37084,
+        1013921,
+        15553097,
+        21839534,
+        432745,
+        432745
+      ],
+      "net": [
+        -21802450,
+        -14539176
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Tracking-Mixed",
+      "counts": [
+        2048,
+        6,
+        342,
+        7,
+        0
+      ],
+      "bounds": [
+        37084,
+        1013921,
+        13832234,
+        19866301,
+        1094435,
+        432745
+      ],
+      "net": [
+        -19829217,
+        -12818313
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "KeepUpdating-Snapshot",
+      "counts": [
+        2048,
+        96,
+        129,
+        387,
+        0
+      ],
+      "bounds": [
+        3167551,
+        6618911,
+        4519195,
+        8474419,
+        22201706,
+        432745
+      ],
+      "net": [
+        -5306868,
+        2099716
+      ],
+      "passes": false
+    },
+    {
+      "group": "late",
+      "pair": "Tracking-StopUpdating",
+      "counts": [
+        2048,
+        51,
+        8,
+        76,
+        0
+      ],
+      "bounds": [
+        1423711,
+        3990621,
+        71192,
+        1173000,
+        5469116,
+        432745
+      ],
+      "net": [
+        250711,
+        3919429
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Mixed-Standard",
+      "counts": [
+        2048,
+        438,
+        4,
+        27,
+        0
+      ],
+      "bounds": [
+        18201918,
+        24829129,
+        12346,
+        845111,
+        2494919,
+        432745
+      ],
+      "net": [
+        17356807,
+        24816783
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Mixed-Level",
+      "counts": [
+        2048,
+        618,
+        4,
+        79,
+        0
+      ],
+      "bounds": [
+        26559266,
+        33970593,
+        12346,
+        845111,
+        5643130,
+        432745
+      ],
+      "net": [
+        25714155,
+        33958247
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Mixed-LateTrim",
+      "counts": [
+        2048,
+        439,
+        15,
+        61,
+        0
+      ],
+      "bounds": [
+        18247802,
+        24880460,
+        233607,
+        1687591,
+        4588917,
+        432745
+      ],
+      "net": [
+        16560211,
+        24646853
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Snapshot-Level",
+      "counts": [
+        2048,
+        310,
+        1,
+        22,
+        0
+      ],
+      "bounds": [
+        12393338,
+        18194411,
+        6,
+        555205,
+        2166091,
+        432745
+      ],
+      "net": [
+        11838133,
+        18194405
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Tracking-Level",
+      "counts": [
+        2048,
+        256,
+        4,
+        54,
+        0
+      ],
+      "bounds": [
+        9990107,
+        15348281,
+        12346,
+        845111,
+        4171252,
+        432745
+      ],
+      "net": [
+        9144996,
+        15335935
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Tracking-Snapshot",
+      "counts": [
+        2048,
+        23,
+        80,
+        41,
+        0
+      ],
+      "bounds": [
+        463858,
+        2232573,
+        2530681,
+        5701002,
+        3379988,
+        432745
+      ],
+      "net": [
+        -5237144,
+        -298108
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Snapshot-Mixed",
+      "counts": [
+        2048,
+        12,
+        317,
+        16,
+        0
+      ],
+      "bounds": [
+        157790,
+        1473066,
+        12707234,
+        18560997,
+        1757618,
+        432745
+      ],
+      "net": [
+        -18403207,
+        -11234168
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Tracking-Mixed",
+      "counts": [
+        2048,
+        8,
+        370,
+        25,
+        0
+      ],
+      "bounds": [
+        71192,
+        1173000,
+        15099042,
+        21321455,
+        2364422,
+        432745
+      ],
+      "net": [
+        -21250263,
+        -13926042
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "KeepUpdating-Snapshot",
+      "counts": [
+        2048,
+        39,
+        145,
+        201,
+        0
+      ],
+      "bounds": [
+        993014,
+        3256023,
+        5188548,
+        9360179,
+        12409567,
+        432745
+      ],
+      "net": [
+        -8367165,
+        -1932525
+      ],
+      "passes": false
+    },
+    {
+      "group": "turned",
+      "pair": "Tracking-StopUpdating",
+      "counts": [
+        2048,
+        34,
+        42,
+        36,
+        0
+      ],
+      "bounds": [
+        820810,
+        2942853,
+        1098598,
+        3441718,
+        3068716,
+        432745
+      ],
+      "net": [
+        -2620908,
+        1844255
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Mixed-Standard",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        432745,
+        0,
+        432745,
+        432745,
+        432745
+      ],
+      "net": [
+        -432745,
+        432745
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Mixed-Level",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        432745,
+        0,
+        432745,
+        432745,
+        432745
+      ],
+      "net": [
+        -432745,
+        432745
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Mixed-LateTrim",
+      "counts": [
+        2048,
+        7,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        53165,
+        1094435,
+        0,
+        432745,
+        432745,
+        432745
+      ],
+      "net": [
+        -379580,
+        1094435
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Snapshot-Level",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        432745,
+        0,
+        432745,
+        432745,
+        432745
+      ],
+      "net": [
+        -432745,
+        432745
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Tracking-Level",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        432745,
+        0,
+        432745,
+        432745,
+        432745
+      ],
+      "net": [
+        -432745,
+        432745
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Tracking-Snapshot",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        432745,
+        0,
+        432745,
+        432745,
+        432745
+      ],
+      "net": [
+        -432745,
+        432745
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Snapshot-Mixed",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        432745,
+        0,
+        432745,
+        432745,
+        432745
+      ],
+      "net": [
+        -432745,
+        432745
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Tracking-Mixed",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        432745,
+        0,
+        432745,
+        432745,
+        432745
+      ],
+      "net": [
+        -432745,
+        432745
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "KeepUpdating-Snapshot",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        432745,
+        0,
+        432745,
+        432745,
+        432745
+      ],
+      "net": [
+        -432745,
+        432745
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Tracking-StopUpdating",
+      "counts": [
+        2048,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        432745,
+        0,
+        432745,
+        432745,
+        432745
+      ],
+      "net": [
+        -432745,
+        432745
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Mixed-Standard",
+      "counts": [
+        1024,
+        96,
+        47,
+        230,
+        0
+      ],
+      "bounds": [
+        6384618,
+        13102096,
+        2568336,
+        7440052,
+        27485503,
+        863617
+      ],
+      "net": [
+        -1055434,
+        10533760
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Mixed-Level",
+      "counts": [
+        1024,
+        135,
+        44,
+        288,
+        0
+      ],
+      "bounds": [
+        9630815,
+        17402427,
+        2350820,
+        7077537,
+        33462370,
+        863617
+      ],
+      "net": [
+        2553278,
+        15051607
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Mixed-LateTrim",
+      "counts": [
+        1024,
+        193,
+        31,
+        248,
+        0
+      ],
+      "bounds": [
+        14648409,
+        23609322,
+        1445676,
+        5470057,
+        29352347,
+        863617
+      ],
+      "net": [
+        9178352,
+        22163646
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Snapshot-Level",
+      "counts": [
+        1024,
+        76,
+        128,
+        315,
+        0
+      ],
+      "bounds": [
+        4779884,
+        10837444,
+        9039025,
+        16639632,
+        36209478,
+        863617
+      ],
+      "net": [
+        -11859748,
+        1798419
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Tracking-Level",
+      "counts": [
+        1024,
+        81,
+        75,
+        342,
+        0
+      ],
+      "bounds": [
+        5176218,
+        11408397,
+        4701052,
+        10722824,
+        38936645,
+        863617
+      ],
+      "net": [
+        -5546606,
+        6707345
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Tracking-Snapshot",
+      "counts": [
+        1024,
+        106,
+        48,
+        127,
+        0
+      ],
+      "bounds": [
+        7204128,
+        14217473,
+        2641433,
+        7560312,
+        16530372,
+        863617
+      ],
+      "net": [
+        -356184,
+        11576040
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Snapshot-Mixed",
+      "counts": [
+        1024,
+        53,
+        196,
+        201,
+        0
+      ],
+      "bounds": [
+        3010979,
+        8157625,
+        14912608,
+        23925727,
+        24452193,
+        863617
+      ],
+      "net": [
+        -20914748,
+        -6754983
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Tracking-Mixed",
+      "counts": [
+        1024,
+        38,
+        123,
+        142,
+        0
+      ],
+      "bounds": [
+        1924677,
+        6343808,
+        8618530,
+        16092584,
+        18161849,
+        863617
+      ],
+      "net": [
+        -14167907,
+        -2274722
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "KeepUpdating-Snapshot",
+      "counts": [
+        1024,
+        108,
+        64,
+        191,
+        0
+      ],
+      "bounds": [
+        7369208,
+        14439382,
+        3844542,
+        9451516,
+        23398162,
+        863617
+      ],
+      "net": [
+        -2082308,
+        10594840
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Tracking-StopUpdating",
+      "counts": [
+        1024,
+        99,
+        45,
+        127,
+        0
+      ],
+      "bounds": [
+        6629400,
+        13437770,
+        2423020,
+        7198674,
+        16530372,
+        863617
+      ],
+      "net": [
+        -569274,
+        11014750
+      ],
+      "passes": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "source": "f94fdeed2c9cc564fede44943312465f9b5b77566a57ad1c04125b675c0cb208",
+  "bank": "3163ca909ce76019a3cd42aae6135ec1c742a4f62a430db3287143f60a31a76c",
+  "projection": "c5da3929293692e6ee4b788a4452b62cd4180ace22e0e62ca843423b7cc84b5c",
+  "pairs": 8192,
+  "columns": 28,
+  "units": "microunits for loads, speeds, offsets and angles, nanometres for gap, 400 ticks/s, first tick is numbered one, zero if absent"
+}

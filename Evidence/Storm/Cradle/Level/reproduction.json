@@ -1,0 +1,18 @@
+{
+  "freeze": "1dbaeba57483bd839e6f8e8b85b4854b1e437f38d8538d2fc4da684bef9d3f40",
+  "training": {
+    "trim": {
+      "training": 38400,
+      "selection": 5632,
+      "hash": "de928d0af530e92f8e29018aac7a5782a4cb73e4f862cc6d9f33a7fa858ea8d6"
+    },
+    "late": {
+      "training": 38400,
+      "selection": 5632,
+      "hash": "39491e4d88c77d571716dfc88b5fa726e7bd9a8f50693dbb10e29f135d817722"
+    }
+  },
+  "panelApproaches": 93184,
+  "sensitivityExtras": 14336,
+  "absoluteApproaches": 24576
+}

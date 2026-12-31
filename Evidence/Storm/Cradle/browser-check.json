@@ -1,0 +1,16 @@
+{
+  "flights": 308,
+  "settings": 1540,
+  "frames": 264600,
+  "values": 4302284,
+  "holds": 936,
+  "collisions": 334,
+  "notSimulated": 70,
+  "abstentions": 184,
+  "delta": {
+    "approach": 9.008627177564676e-13,
+    "handoff": 3.064215547965432e-14,
+    "support": 3.2198910204783715e-10,
+    "frame": 1.1894446538818215e-10
+  }
+}

@@ -1,0 +1,13 @@
+SPACEQUACKS   /   FIVE RAIL SETTINGS
+
+Extract the ZIP. Open Rail-check/Rails.html in Chrome or Edge. The entire viewer works offline.
+Start with Watch Five Settings. The 24-second film shows flight #07423, a selected example. Use CC for English captions and See data to compare both pilots.
+The video is also in Rail-check/Watch/Five-Settings-X.mp4.
+
+Try Next 5/5 gain to find similar pairs. Try Next change, Next gain and Next loss to see the variety of outcomes.
+Select Six Readings, then Stiff springs, to see a catch that fails when the springs change.
+Fly pair opens Storm.html for supported comparisons. You can change the rail setting on the flight deck.
+
+The arithmetic and trajectories are for this game. There is no control of a real robot or rocket.
+Rail-check/README.md explains the tests and how to repeat them with the source ZIP.
+The raw contact records are under Rail-check/results. Credits and licenses are in Notices.

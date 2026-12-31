@@ -1,0 +1,10 @@
+{
+  "freeze": "37941c7406531a32a9b546b9508b34625cb8dbe246c05628c6def319709e2d15",
+  "nominal": 122880,
+  "extraSettings": 16384,
+  "records": 139264,
+  "comparisons": 60,
+  "limits": 360,
+  "training": 184320,
+  "selection": 26624
+}

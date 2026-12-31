@@ -1,0 +1,15 @@
+{
+  "freeze": "f5374e2bff895f21ebfd53b32b2112c0b6575bca5f6bdd3efb39171db2a6ba1d",
+  "starts": 23552,
+  "nominal": 141312,
+  "extraSettings": 12288,
+  "records": 153600,
+  "comparisons": 36,
+  "limits": 216,
+  "used": 7056,
+  "declined": 16496,
+  "training": 184320,
+  "selection": 34816,
+  "calibrationApproaches": 32768,
+  "rulesChecked": 5767
+}

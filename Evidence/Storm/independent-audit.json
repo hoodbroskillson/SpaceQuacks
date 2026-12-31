@@ -1,0 +1,33 @@
+{
+  "frozenInputs": 52,
+  "comparisons": {
+    "arrival": 36,
+    "balanced": 18,
+    "monitor": 14,
+    "challenges": 25,
+    "Cradle": 32,
+    "Cradle/Control": 14,
+    "timing": 252
+  },
+  "totalComparisons": 391,
+  "gridDecisions": {
+    "unresolved": 113,
+    "benefit": 92,
+    "harm": 25,
+    "equivalent": 22
+  },
+  "distinctWeatherDigests": 36864,
+  "exactGateRadiiMilli": {
+    "1": 3457,
+    "2": 4716,
+    "3": null
+  },
+  "clopperPearsonRoots": 754,
+  "contactRecords": {
+    "Cradle records": 286720,
+    "Cradle integrated": 286640,
+    "Cradle/Control records": 98304,
+    "Cradle/Control integrated": 98124
+  },
+  "verification": "Independent counts, binomial CDF root finding and adverse transfer identity"
+}

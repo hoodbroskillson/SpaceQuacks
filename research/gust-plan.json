@@ -1,0 +1,100 @@
+{
+  "objective": "Can a seated, local-feedback pilot trained with a change of wind retain more holds after the change without losing holds on routine hard flights?",
+  "scope": "Game only. Follow-up motivated by the previous 1,024-course reversal diagnostic. Nominal and reversal reuse exactly the same fresh hard starts, field and relative gust clock. A fixed absolute steering schedule and one coupled near-tower wake remain in force. Pilots do not see a scenario tag or a wind measurement.",
+  "training": "Developed after the Level panels. Keep the early 14-weight trim. Standard and Mixed each refit 12 local coefficients starting from the identical parent. Even-numbered zero-based rows of each Mixed training batch get a sudden opposing push. All four extra searches use identical fitness and training seeds, 72 generations of 16 candidates on 40 hard courses each. Compare 13 checkpoints including the unchanged parent using one common 512-course selection set. The two 10-weight policies use a different basis, so the matched training comparison is within each family.",
+  "observer": "Snapshot and Tracking share the same early parent and estimate a disturbance from their last completed motion and actuator readings. Both average the first 6 samples after descending through 5 m. Snapshot holds the estimate. Tracking continues to smooth with gain 1/6. No new action until k=6 (120 ms). Ten new gains interpolate every 12 ticks, with endpoint clamping. Independent optimizations share random seeds and directions before covariance adaptation. Crossed gains use the other fitted coefficients without further training.",
+  "pilots": [
+    "LateTrim",
+    "Level",
+    "Standard",
+    "Mixed",
+    "Snapshot",
+    "Tracking",
+    "KeepUpdating",
+    "StopUpdating"
+  ],
+  "tags": {
+    "KeepUpdating": "Snapshot gains with continuous updates",
+    "StopUpdating": "Tracking gains with updates stopped after six steps"
+  },
+  "populations": {
+    "normal": [
+      970000,
+      64,
+      64
+    ],
+    "reversal": [
+      970000,
+      64,
+      64
+    ],
+    "late": [
+      970200,
+      32,
+      64
+    ],
+    "turned": [
+      970300,
+      32,
+      64
+    ],
+    "ordinary": [
+      970400,
+      32,
+      64
+    ],
+    "fluid": [
+      970500,
+      64,
+      16
+    ]
+  },
+  "exposure": "Normal is hard weather. Reversal adds negative twice the steady vector to the source field as the vehicle reaches 5 m. Late uses the same rule starting at a random 0.2 to 1.2 seconds after the trigger. Turned changes the steady vector by plus or minus 90 degrees at the trigger. These perturbations modify the incoming field before the spatial wake. Ordinary uses fresh mild weather. Fluid uses a fresh 32 by 32 forced periodic 2D field.",
+  "primary": "Mixed vs Standard in reversal. Also require noninferiority against Level in normal weather for any proposed replacement. Compare Tracking with Snapshot in each group. Do not choose or refit the winner using any evaluation row.",
+  "comparisons": [
+    [
+      "Mixed",
+      "Standard"
+    ],
+    [
+      "Mixed",
+      "Level"
+    ],
+    [
+      "Mixed",
+      "LateTrim"
+    ],
+    [
+      "Snapshot",
+      "Level"
+    ],
+    [
+      "Tracking",
+      "Level"
+    ],
+    [
+      "Tracking",
+      "Snapshot"
+    ],
+    [
+      "Snapshot",
+      "Mixed"
+    ],
+    [
+      "Tracking",
+      "Mixed"
+    ],
+    [
+      "KeepUpdating",
+      "Snapshot"
+    ],
+    [
+      "Tracking",
+      "StopUpdating"
+    ]
+  ],
+  "alpha": 0.05,
+  "margin": 0.005,
+  "inference": "Simultaneous 95% family for 60 paired contrasts with 6 one-sided Clopper-Pearson endpoints each. Pass a superiority test only if the lower net difference is above +0.5 points and the new-interference and new-no-handoff upper limits are at most 0.5 points. Noninferiority requires the same limits and lower net above -0.5 points. Report every flight including aborted or uncertain approaches. Do not pool repeated starts across panels.",
+  "sensitivity": "Repeat first 256 normal and first 256 reversal histories through all 5 integration and contact settings. Report sensitivity, causal prefix checks and crossover controls separately. Outcomes refer to the single selected reproducible checkpoint per arm."
+}

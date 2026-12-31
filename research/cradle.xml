@@ -1,0 +1,35 @@
+<mujoco model="SpaceQuacks capture bench">
+  <!-- Game dimensions. Unit vehicle mass. These are invented experiment settings. -->
+  <compiler angle="radian" autolimits="true"/>
+  <option gravity="0 0 -9.81" timestep="0.0025" integrator="implicitfast" solver="Newton" iterations="30" tolerance="1e-10" cone="elliptic"/>
+  <default>
+    <geom friction="0.62 0.002 0.0001" solref="0.022 1.1" solimp="0.88 0.96 0.009" condim="3"/>
+    <default class="rack">
+      <geom type="box" contype="2" conaffinity="1"/>
+      <joint type="slide" axis="0 0 1" damping="4.8" stiffness="15"/>
+    </default>
+    <default class="body"><geom type="capsule" contype="1" conaffinity="2"/></default>
+  </default>
+  <worldbody>
+    <body name="booster" pos="0 0 83">
+      <freejoint name="free"/>
+      <inertial pos="0 0 0" mass="1" diaginertia="390 390 10.125"/>
+      <geom class="body" name="hull" size="4.5" fromto="0 0 -29 0 0 29"/>
+      <geom class="body" name="port_pin" size="0.4" fromto="0 -4.7 29 0 -6.3 29"/>
+      <geom class="body" name="starboard_pin" size="0.4" fromto="0 4.7 29 0 6.3 29"/>
+    </body>
+    <body name="port" pos="-7 -6.06 111.6" gravcomp="1">
+      <inertial pos="0 0 0" mass="0.05" diaginertia="1 5 5"/>
+      <joint class="rack" name="port_slide"/>
+      <geom class="rack" name="port_rail" pos="0 0 -0.065" size="18.5 0.29 0.065"/>
+      <geom class="rack" name="port_beam" pos="0 0 -0.65" size="18.5 1.075 0.375"/>
+    </body>
+    <body name="starboard" pos="-7 6.06 111.6" gravcomp="1">
+      <inertial pos="0 0 0" mass="0.05" diaginertia="1 5 5"/>
+      <joint class="rack" name="starboard_slide"/>
+      <geom class="rack" name="starboard_rail" pos="0 0 -0.065" size="18.5 0.29 0.065"/>
+      <geom class="rack" name="starboard_beam" pos="0 0 -0.65" size="18.5 1.075 0.375"/>
+    </body>
+    <geom class="rack" name="tower" pos="-27 0 75" size="6 6 75"/>
+  </worldbody>
+</mujoco>

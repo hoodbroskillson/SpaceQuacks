@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Wind-Check-X.mp4",
+    "bytes": 22523751,
+    "sha256": "f38aa0e091f7e802bce7b78a0ec984d989f90e2e35d930136e77550466e4bb13",
+    "width": 1080,
+    "height": 1350,
+    "frames": 720,
+    "frameRate": 30,
+    "audioHz": 48000,
+    "seconds": 24,
+    "integratedLUFS": -13.9,
+    "truePeak": -1.2,
+    "fastStart": true,
+    "decode": true
+  },
+  {
+    "file": "Wind-Check-Master.mp4",
+    "bytes": 76234158,
+    "sha256": "6ad139def9d15a1ea4103dd3e6b5f32b36d42617c5a2f78aca2d58e42af69414",
+    "width": 1728,
+    "height": 2160,
+    "frames": 1440,
+    "frameRate": 60,
+    "audioHz": 48000,
+    "seconds": 24,
+    "integratedLUFS": -13.9,
+    "truePeak": -1.4,
+    "fastStart": true,
+    "decode": true
+  }
+]

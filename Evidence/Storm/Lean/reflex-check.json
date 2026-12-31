@@ -1,0 +1,19 @@
+{
+  "freeze": "f5374e2bff895f21ebfd53b32b2112c0b6575bca5f6bdd3efb39171db2a6ba1d",
+  "inputs": {
+    "normal": "25c5a757bf5a116fb6e83910b834498e72e86edf318496c80a1a1ae861066e25",
+    "reversal": "61e33b5fc3674d7ce7c5606d85dddb8a183dca611ae2f559ada17f162e623cf0",
+    "late": "39a73c9b7f8057e4eb742e6ce77a9680c3bca7590da569248b3f92aa1d1874aa",
+    "turned": "16b3ba12ff4ca536ce3956aa89d909323f4f8413a1a3d7c5bd4c17ef89a99301",
+    "ordinary": "8e5d9bbfb2c82d18dfaa90e27bcadeab098240e01c31411e9eed74634bf36d89",
+    "fluid": "3e4dd2a4ff21a121d90912133a0d0128b445d74b7073e1b49ac441391a96f711"
+  },
+  "table": "d65a1fadd038e0eae52e5c666617cab5a8f3a0550bfa277127a3568f689d08ba",
+  "scale": 1000000000,
+  "rows": 23552,
+  "accepted": 7056,
+  "declined": 16496,
+  "source": "Pulse",
+  "cap": 625000000,
+  "minimum": 300000000
+}

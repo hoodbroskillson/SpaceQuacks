@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark"><title>SpaceQuacks · Storm Lab</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="storm.css">
+</head><body>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M5 4h5v16H5zm9 0h5v16h-5z" stroke="none" fill="currentColor"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4 Q6 2 8 3 L21 11 Q22 12 21 13 L8 21 Q6 22 6 20Z" stroke="none" fill="currentColor"/></symbol>
+<symbol id="replay" viewBox="0 0 24 24"><path d="M3 9a9 9 0 1 1 0 6M3 3v6h6"/></symbol>
+<symbol id="skip" viewBox="0 0 24 24"><path d="M5 4v16m14-16L8 12l11 8z"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="launch" viewBox="0 0 24 24"><path d="M6 15 20 1M8 2h12v12" transform="translate(0,3)"/></symbol>
+<symbol id="wind" viewBox="0 0 24 24"><path d="M2 8h10a3 3 0 1 0-3-3M2 12h17a3 3 0 1 0-3-3M2 16h12a3 3 0 1 1-3 3"/></symbol>
+<symbol id="vol" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8c2 2 2 6 0 8M19 5c4 4 4 10 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="switch" viewBox="0 0 24 24"><path d="M2 6h4c6 0 6 12 12 12h4m-4-4 4 4-4 4M2 18h4c2 0 3-2 4-3m4-6 4-3h4m-4-4 4 4-4 4"/></symbol>
+<symbol id="plane" viewBox="0 0 24 24"><path d="M3 20 12 3l9 17-9-5-9 5Z"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="db" viewBox="0 0 24 24"><path d="M12 4v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+</defs></svg>
+<header>
+ <button id="home" aria-label="Storm Lab home" class="brand"><img alt="" src="mark.svg"><strong>SPACE<span>QUACKS</span></strong><b>STORM LAB</b></button>
+ <nav aria-label="Main"><button data-go="deck" class="selected">Flight deck</button><button data-go="book">Flight log</button><button data-go="map">Timing map</button><button data-go="academy">Training</button><button data-go="scores">Evidence</button></nav>
+ <div class="utility"><span class="live"><i></i>LOCAL SIM</span><button id="export" class="icon" title="Save both flight traces as CSV" aria-label="Save flight traces"><svg><use href="#db"/></svg></button><button id="audio" class="icon" aria-label="Enable sound" title="Toggle sound · M"><svg><use href="#mute"/></svg></button><button id="full" class="icon" aria-label="Full screen" title="Full screen · F"><svg><use href="#expand"/></svg></button></div>
+</header>
+<main id="deck" class="view">
+<div id="toolbar">
+ <label class="pick mission" title="Choose a recorded or experimental flight"><svg><use href="#plane"/></svg><span id="missionName">Late second rail</span><b id="flightNo">#01962</b><svg class="carat"><use href="#down"/></svg><select id="case" aria-label="Choose scenario"></select></label>
+ <div id="flightControls">
+   <div class="wire"><span>Sensor</span><div class="seg" role="group" aria-label="Wind sensor"><button id="normal">Normal</button><button id="reverse" class="on">Reversed</button></div></div>
+   <label class="pick delay">Delay <b id="lagLabel">+0 ms</b><svg class="carat"><use href="#down"/></svg><select id="lag" aria-label="Extra sensor delay"><option value="0">+0 ms</option><option value="2">+40 ms</option><option value="5">+100 ms</option><option value="10">+200 ms</option><option value="20">+400 ms</option><option value="30">+600 ms</option><option value="50">+1,000 ms</option></select></label>
+ </div>
+ <button id="backMap" class="ghost" hidden>Change timing</button>
+ <button id="backBook" class="ghost" hidden>Back to flight log</button>
+ <div class="views">
+   <label class="pick physics" title="Full path checks the closing arms and rail loads. Two rails starts at 4 cm clearance."><span id="physLabel">Full path</span><svg class="carat"><use href="#down"/></svg><select id="physics" aria-label="Physics and scoring">
+    <optgroup label="Closing arms + contact"><option value="5">Full path</option></optgroup>
+    <optgroup label="Contact test"><option value="0">Two rails</option><option value="1">Half step</option><option value="2">Quarter step</option><option value="3">Low friction</option><option value="4">Stiff rails</option></optgroup>
+    <optgroup label="Game rules"><option value="-1">Arrival only</option></optgroup>
+   </select></label>
+   <button id="tracers" aria-label="Show wind trails" title="Illustrative wind trails" aria-pressed="true" class="icon"><svg><use href="#wind"/></svg></button>
+   <label class="pick skyCam"><svg><use href="#camera"/></svg><span id="viewLabel">Tracking</span><svg class="carat"><use href="#down"/></svg><select id="cameraMode" aria-label="Tower camera">
+   <option value="track">Tracking</option><option value="lug">Rail cam</option><option value="pins">Catch arms</option><option value="base">Low angle</option><option value="orbit">Orbit</option><option value="wide">Wide</option><option value="chase">Chase</option><option value="burn">Engines</option></select></label>
+ </div>
+</div>
+<div id="stage">
+ <canvas id="viewport" aria-label="Simulated side by side tower approaches and a live Microduck cockpit"></canvas>
+ <div class="worlds"><div class="lane" id="left"></div><div class="lane" id="right"></div></div>
+ <aside id="instrument">
+  <div id="cockpit">
+    <button id="inside" class="glass"><svg><use href="#camera"/></svg><span>Pilot cam</span><svg class="carat"><use href="#next"/></svg></button>
+    <div class="duckline"><strong id="birdLabel">Cross-check</strong><span id="pedal">FOOT 0%</span></div>
+  </div>
+  <div id="sense">
+    <div class="sensehead"><h2>Wind check</h2><span id="compareTime">400 ms</span></div>
+    <div id="scope">
+      <canvas title="Average vectors over matched fresh readings during the first 400 ms. The decision uses the entire window, not just these headings." id="radar" width="400" height="400" aria-label="Direction of reported and sensed changes in wind"></canvas>
+      <div class="legend">
+        <div><span class="red"><i></i>Sensor</span><strong id="reportDir">—</strong></div>
+        <div><span class="mint"><i></i>Body</span><strong id="bodyDir">—</strong></div>
+      </div>
+    </div>
+    <div id="decision"><div class="headline"><i></i><strong id="verdict">Waiting for the wind</strong></div><p id="explain"></p></div>
+  </div>
+  <div id="loads" hidden>
+    <div class="sensehead"><h2>Rail loads</h2><span id="holdTime"></span></div>
+    <div id="loadplot"><canvas width="800" height="320" id="railgraph" aria-label="Upward force from the two rails over time"></canvas></div>
+    <div class="loadtags"><b><i></i>Rail 1</b><b><i></i>Rail 2</b><span>× weight</span></div>
+    <div id="held"><div class="headline"><i></i><strong id="heldTitle"></strong></div><p id="heldText"></p></div>
+  </div>
+ </aside>
+</div>
+<div id="playbar">
+  <button id="toggle" aria-label="Pause" title="Play or pause · Space" class="icon bright"><svg><use href="#pause"/></svg></button>
+  <button id="rewind" aria-label="Restart" title="Restart from the beginning · R" class="icon"><svg><use href="#replay"/></svg></button>
+  <span id="clock"><b>00.00</b><span> / 14.92 s</span></span>
+  <div id="rail"><div class="track"><div id="progress"></div><b id="markGate" title="Final approach"></b><b id="markWind" title="Peak reference gust"></b></div>
+  <input type="range" id="time" aria-label="Flight time in seconds" min="0" max="15" step=".001" value="0"></div>
+  <label class="pick speed"><span id="rateLabel">1×</span><svg class="carat"><use href="#down"/></svg><select id="rate" aria-label="Playback speed"><option value=".1">0.1×</option><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+  <button id="approach" class="ghost" title="Jump to final approach · A">Final approach</button>
+  <button id="new" class="gold"><svg><use href="#switch"/></svg>New flight</button>
+</div>
+</main>
+<main id="book" hidden class="view page"></main>
+<main id="map" hidden class="view page"></main>
+<main id="academy" hidden class="view page"></main>
+<main id="scores" hidden class="view page"></main>
+<div id="notice" hidden role="status"></div>
+<section id="loading" role="status"><img alt="" src="mark.svg"><h2>Storm Lab</h2><p>Starting the cockpit…</p></section>
+<script src="storm.js" defer></script>
+</body></html>

@@ -1,0 +1,30 @@
+{
+  "freeze": "1dbaeba57483bd839e6f8e8b85b4854b1e437f38d8538d2fc4da684bef9d3f40",
+  "description": "All three local pilots encounter the same reference field at the original trigger frame. The near-tower wake depends on each trajectory. No forecast inputs.",
+  "num": 8192,
+  "offsetHistogram": {
+    "-2": 14,
+    "-1": 3234,
+    "0": 4943,
+    "1": 1
+  },
+  "arms": {
+    "RigLocal": {
+      "normal": 4366,
+      "absolute": 4366,
+      "changed": 0
+    },
+    "Level": {
+      "normal": 7927,
+      "absolute": 7935,
+      "changed": 10
+    },
+    "LateTrim": {
+      "normal": 5840,
+      "absolute": 5840,
+      "changed": 0
+    }
+  },
+  "gained": 2146,
+  "lost": 51
+}

@@ -1,0 +1,275 @@
+{
+  "revision": "Storm 1",
+  "description": "Randomized synthetic tower game, frozen champion 58, final approach triggered at first h <= 5 m, 20 ms tick, scheduled encounter 3500 ms later.",
+  "populations": {
+    "ordinary": {
+      "weight": 0.5,
+      "lateral_multiplier": 1
+    },
+    "hard": {
+      "weight": 0.5,
+      "lateral_multiplier": 2.27
+    },
+    "note": "Separate strata. Equal weighting applies only to this designed game population."
+  },
+  "policy": {
+    "main": "preview-3001",
+    "local": "first 12 parameters of preview-3001 shared with local-3000",
+    "challenger": "retune-3002",
+    "replicas": [
+      "preview-3011",
+      "preview-3021"
+    ],
+    "selection": "First seed fixed before final scores. No selecting a different winner from holdout. All arms adaptive. Asynchronous forecast independent of clock. Delayed-local B is same schedule as A."
+  },
+  "partitions": {
+    "predictor": {
+      "base": 230100,
+      "blocks": 10,
+      "n": 80
+    },
+    "evolution": {
+      "seeds": [
+        3000,
+        3001,
+        3002,
+        3003,
+        3004,
+        3005,
+        3010,
+        3011,
+        3012,
+        3020,
+        3021,
+        3022
+      ],
+      "generations": 52,
+      "episodes_per_generation": 1536
+    },
+    "checkpoints": {
+      "base": 170100,
+      "blocks": 10,
+      "n": 96
+    },
+    "development": {
+      "blocks": [
+        230218,
+        240003,
+        240004,
+        415010,
+        415011,
+        415012
+      ],
+      "ranges": [
+        [
+          430100,
+          430127
+        ],
+        [
+          460000,
+          460999
+        ]
+      ]
+    },
+    "calibration": {
+      "base": 510000,
+      "blocks": 64,
+      "n": 128
+    },
+    "certification": {
+      "base": 520000,
+      "blocks": 192,
+      "n": 128
+    },
+    "ordinary": {
+      "base": 610000,
+      "blocks": 96,
+      "n": 128
+    },
+    "hard": {
+      "base": 620000,
+      "blocks": 96,
+      "n": 128
+    },
+    "grid": {
+      "base": 630000,
+      "blocks": 128,
+      "n": 32
+    },
+    "shift": {
+      "base": 640000,
+      "blocks": 32,
+      "n": 64
+    },
+    "fluid": {
+      "base": 650000,
+      "blocks": 32,
+      "n": 32
+    },
+    "resolution": {
+      "base": 660000,
+      "blocks": 16,
+      "n": 64
+    },
+    "jitter": {
+      "base": 670000,
+      "blocks": 32,
+      "n": 64
+    },
+    "replication": {
+      "base": 680000,
+      "blocks": 32,
+      "n": 128
+    }
+  },
+  "gate": {
+    "group_codes": [
+      1,
+      2,
+      3
+    ],
+    "rank_numerator": 975,
+    "rank_denominator": 1000,
+    "minimum_calibration": 256,
+    "minimum_certification": 1024,
+    "error_ceiling_milli": 4500,
+    "coverage": "max Euclidean plane error over all fresh packets, 270 decision ticks times 7 leads, real-time decisions never see the error",
+    "scale": 1000000,
+    "alpha_max": 50000,
+    "margin": 5000,
+    "conditional_strike_cap": 5000,
+    "conditional_abort_cap": 5000,
+    "confidence_loss": 0.05,
+    "tails": 18,
+    "penalty": 0,
+    "domain": "Synthetic game only. Gate must refuse elsewhere. Certify each eligible group within iid 50:50 mixture."
+  },
+  "test": {
+    "primary": "Catch probability F - A on each independently drawn stratum and an equally weighted average. Endpoints also reported as rescued and spoiled counts. Entire draws paired. Terminal catch from core.cpp. Diagnostics use both fitting velocities and swept tower flags.",
+    "margin": 0.005,
+    "confidence_loss": 0.05,
+    "main_family": "Both strata x all fixed contrasts x six one-sided bounds. Bonferroni exact binomial limits rescue, spoil and adverse strike/abort. Weighted intervals from their simultaneous weighted endpoints. No pooled confidence claims across families.",
+    "grid_family": "252 cells x six one-sided bounds. Report actual warning rounded down to 20 ms. Isolated fixed packets, revealed once. Diagnostic only.",
+    "strike_limit": 0.005,
+    "abort_limit": 0.005,
+    "grid": {
+      "warning_requested_ms": [
+        -100,
+        0,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "usable_ms": [
+        -100,
+        0,
+        100,
+        240,
+        500,
+        1000
+      ],
+      "error_ms": [
+        -500,
+        -250,
+        -100,
+        0,
+        100,
+        250,
+        500
+      ],
+      "onset_ms": [
+        1200,
+        2300,
+        3000
+      ],
+      "jitter_ms": 120,
+      "amplitude_ranges": [
+        [
+          2.5,
+          4
+        ],
+        [
+          4.5,
+          6.7
+        ]
+      ],
+      "cells": 252
+    },
+    "decision": "benefit if lower > margin and both additional-risk upper limits <= their caps, harm if upper < -margin, equivalent if contained in margins, unresolved otherwise. Separate adverse flags. Held-out distribution shifts, fluid, timing, resolution and repeat training are diagnostics."
+  },
+  "contrasts": [
+    [
+      "F",
+      "A"
+    ],
+    [
+      "C",
+      "A"
+    ],
+    [
+      "C",
+      "B"
+    ],
+    [
+      "B",
+      "A"
+    ],
+    [
+      "A",
+      "Legacy"
+    ],
+    [
+      "C",
+      "D"
+    ],
+    [
+      "C",
+      "Shift"
+    ],
+    [
+      "C",
+      "Shuffle"
+    ],
+    [
+      "E",
+      "A"
+    ],
+    [
+      "F",
+      "C"
+    ],
+    [
+      "F",
+      "TunedLocal"
+    ],
+    [
+      "C",
+      "TunedLocal"
+    ],
+    [
+      "DFast",
+      "D"
+    ],
+    [
+      "Eplus",
+      "A"
+    ],
+    [
+      "Dplus",
+      "A"
+    ],
+    [
+      "Joint",
+      "A"
+    ],
+    [
+      "C",
+      "Linear"
+    ],
+    [
+      "F",
+      "Legacy"
+    ]
+  ]
+}

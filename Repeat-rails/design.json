@@ -1,0 +1,39 @@
+{
+  "question": "How sensitive is the larger fixed Reflex result to the same five rail settings? Re-evaluate the existing 65,536 starts per weather. The first study and larger study both retain their original verdicts.",
+  "status": "Retrospective. Chosen after seeing the larger result on standard rails and the separate five-setting check on the earlier logs. No pooling, fitting, exclusions, additional starts or selection of new thresholds.",
+  "pilots": [
+    "Level",
+    "Pulse",
+    "Reflex"
+  ],
+  "weather": [
+    "normal",
+    "reversal"
+  ],
+  "comparisons": [
+    "Reflex-Level",
+    "Reflex-Pulse"
+  ],
+  "settings": [
+    "nominal",
+    "half",
+    "quarter",
+    "lowFriction",
+    "stiff"
+  ],
+  "bounds": [
+    "shared",
+    "separate"
+  ],
+  "seed": 1100000,
+  "blocks": 1024,
+  "batch": 64,
+  "starts": 65536,
+  "margin": 0.005,
+  "alphaDenominator": 4320,
+  "claim": "For each choice compare Reflex with Early trim. As before, require a lower difference bound above -0.005 in normal hard wind and above +0.005 on reversal. The added contact and added missing-handoff upper bounds in each weather must both be at most 0.005. Show all fixed settings and both worst-case rules. Keep the Pulse comparison as a diagnostic. The primary study is unchanged.",
+  "limits": "There are 2 weather cases, 2 comparisons, 7 rules, 2 tails on gain, 2 tails on loss, and 1 upper tail per additional risk. This is 168 one-sided bounds in the retrospective table. Each uses the same probability 1/4320. Their sum is below 0.05. Coverage is conditional on simulated sampling assumptions and the specified rules. This calculation cannot undo outcome-dependent selection of the study.",
+  "scope": "The five fixed choices use the same setting throughout the panel. Under shared, assign each start its least favourable shared setting. Under separate, allow separate settings for the two pilots within a start. Risks use their own maximizing settings. The resulting lower and upper limits can come from different assignments. The rules describe finite choices, with no interpolation. The separate rule can compare different settings even on identical trajectories.",
+  "mix": "For each rule, carry the endpoint limits through all 101 whole-percent weather mixtures. Report the smallest assumed percentage of reversals satisfying the +0.005 lower bound and both risk limits. No estimate of actual reversal frequency.",
+  "identity": "Regenerate all three approaches from reset. Check the selected branch against the two fixed policies on all settings, the unmodified inputs and signal bytes, and every original 64-start digest on the nominal slice. Compare the remaining settings against the scoring predicates independently. No future wind packets are available to the pilots."
+}

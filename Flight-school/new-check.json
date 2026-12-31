@@ -1,0 +1,102 @@
+{
+  "normal": {
+    "n": 4096,
+    "pilots": {
+      "Early": {
+        "used": 0,
+        "held": 3990,
+        "gained": 0,
+        "lost": 0,
+        "interferences": 0,
+        "added": 0,
+        "missing": 2
+      },
+      "Pulse": {
+        "used": 4094,
+        "held": 3979,
+        "gained": 10,
+        "lost": 21,
+        "interferences": 2,
+        "added": 2,
+        "missing": 2
+      },
+      "strength only": {
+        "used": 913,
+        "held": 3983,
+        "gained": 6,
+        "lost": 13,
+        "interferences": 2,
+        "added": 2,
+        "missing": 2
+      },
+      "side limit only": {
+        "used": 4072,
+        "held": 3982,
+        "gained": 9,
+        "lost": 17,
+        "interferences": 0,
+        "added": 0,
+        "missing": 2
+      },
+      "Reflex": {
+        "used": 891,
+        "held": 3986,
+        "gained": 5,
+        "lost": 9,
+        "interferences": 0,
+        "added": 0,
+        "missing": 2
+      }
+    }
+  },
+  "reversal": {
+    "n": 4096,
+    "pilots": {
+      "Early": {
+        "used": 0,
+        "held": 1018,
+        "gained": 0,
+        "lost": 0,
+        "interferences": 7,
+        "added": 0,
+        "missing": 2
+      },
+      "Pulse": {
+        "used": 4094,
+        "held": 2066,
+        "gained": 1061,
+        "lost": 13,
+        "interferences": 397,
+        "added": 391,
+        "missing": 2
+      },
+      "strength only": {
+        "used": 3944,
+        "held": 2065,
+        "gained": 1060,
+        "lost": 13,
+        "interferences": 397,
+        "added": 391,
+        "missing": 2
+      },
+      "side limit only": {
+        "used": 1685,
+        "held": 1486,
+        "gained": 474,
+        "lost": 6,
+        "interferences": 8,
+        "added": 1,
+        "missing": 2
+      },
+      "Reflex": {
+        "used": 1535,
+        "held": 1485,
+        "gained": 473,
+        "lost": 6,
+        "interferences": 8,
+        "added": 1,
+        "missing": 2
+      }
+    }
+  }
+}

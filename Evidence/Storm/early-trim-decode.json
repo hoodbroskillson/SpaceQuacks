@@ -1,0 +1,17 @@
+{
+  "Early-Trim-X.mp4": {
+    "frames": 720,
+    "minimumLumaDeviation": 44.868160247802734,
+    "maxFrameChange": 74.23812866210938,
+    "medianFrameChange": 2.283874988555908
+  },
+  "Early-Trim-Master.mp4": {
+    "frames": 1440,
+    "minimumLumaDeviation": 44.75728225708008,
+    "maxFrameChange": 74.15037536621094,
+    "medianFrameChange": 1.437749981880188
+  },
+  "alignedFrames": 720,
+  "maxMeanAbsoluteLumaDifference": 0.8382499814033508,
+  "meanAbsoluteLumaDifference": 0.7447805404663086
+}

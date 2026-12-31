@@ -1,0 +1,16 @@
+{
+  "parent": "1dbaeba57483bd839e6f8e8b85b4854b1e437f38d8538d2fc4da684bef9d3f40",
+  "files": {
+    "research/gust_build.py": "c660b2fa32b42278c0a1642c7491a3235bd8cc7fdef850ee32d8deb22cb7e4f4",
+    "research/gust_engine.py": "53c9f0ab205993b92aa471347d993e4902d17a144c568346d268d938dc59b46b",
+    "research/reaction.hpp": "bb1d42c1770e92cf79af2b911575d4f6217491cfafca24b0ddbffe79764d90e9",
+    "research/gust_train.py": "119f0fa6af300b5071972559dc960ff1cf4e29a37ba1905608afbc049ec1bbb3",
+    "research/reaction_train.py": "20e9e5618117d0259145fe14d6c8cec37b082138c1273328a440266c73879967",
+    "research/gust_study.py": "ff5f00925d2b86a244f31a1662d179bb1663c8bdf9c0066bed4550d4421f7f58",
+    "research/gust-plan.json": "e3fae0dc8737231008fab2339c4b6419263b69ad4c2522b80e7b6a74146e9de7",
+    "Evidence/Storm/Cradle/Gust/Standard.json": "ab076ad26a555d03b6ff953fb656d75c9f8c988e1357683bdb2983ab50e30e1a",
+    "Evidence/Storm/Cradle/Gust/Mixed.json": "9a17127a4770f4b5c3e535f12c0674e6398dec152f66bcbe9d4a0fa10432819b",
+    "Evidence/Storm/Cradle/Gust/Snapshot.json": "4acd12d50cd3ace0071bde8288dae73387f12e1050949da23acb182edfa75e09",
+    "Evidence/Storm/Cradle/Gust/Tracking.json": "1d8f58f71144a6d6c7cd250c3ba1d7cd9b61842a489f9a79763463e4fe17eb9d"
+  }
+}

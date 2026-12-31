@@ -1,0 +1,1972 @@
+{
+  "freeze": "63a96ca6d192df96eba0a0af167d02464616069345d0c2abe9f71fdee812dbee",
+  "modes": [
+    "nominal",
+    "half",
+    "quarter",
+    "lowFriction",
+    "stiff"
+  ],
+  "fields": [
+    "held",
+    "reached",
+    "time",
+    "entry",
+    "offset",
+    "speed",
+    "vertical",
+    "split",
+    "tilt",
+    "spin",
+    "simulated",
+    "firstPort",
+    "firstStar",
+    "peakPort",
+    "peakStar",
+    "minLoad",
+    "dwell",
+    "travel",
+    "depth",
+    "rebound",
+    "swing",
+    "collision",
+    "paired",
+    "retained",
+    "escape",
+    "warning"
+  ],
+  "populations": {
+    "ordinary": {
+      "normal": {
+        "pilots": {
+          "A": {
+            "n": 2048,
+            "game": 2048,
+            "held": 1816,
+            "entry": 1855,
+            "lostAfterEntry": 39,
+            "retained": 1945,
+            "bothRails": 2033,
+            "collision": 102,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 232,
+            "benchOnly": 0,
+            "finalSupportFailures": 4,
+            "overload": 0,
+            "peakMedian": 0.8896536934993038,
+            "peakWorst5": 1.3420603584888977,
+            "sensitivity": {
+              "half": {
+                "held": 1816,
+                "changed": 0,
+                "collision": 102
+              },
+              "quarter": {
+                "held": 1816,
+                "changed": 0,
+                "collision": 102
+              },
+              "lowFriction": {
+                "held": 1813,
+                "changed": 5,
+                "collision": 114
+              },
+              "stiff": {
+                "held": 1788,
+                "changed": 28,
+                "collision": 106
+              }
+            }
+          },
+          "C": {
+            "n": 2048,
+            "game": 2048,
+            "held": 1764,
+            "entry": 1866,
+            "lostAfterEntry": 102,
+            "retained": 1861,
+            "bothRails": 2042,
+            "collision": 187,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 284,
+            "benchOnly": 0,
+            "finalSupportFailures": 0,
+            "overload": 1,
+            "peakMedian": 0.8884202156152292,
+            "peakWorst5": 1.5343622000782635,
+            "sensitivity": {
+              "half": {
+                "held": 1764,
+                "changed": 0,
+                "collision": 187
+              },
+              "quarter": {
+                "held": 1764,
+                "changed": 0,
+                "collision": 187
+              },
+              "lowFriction": {
+                "held": 1760,
+                "changed": 8,
+                "collision": 192
+              },
+              "stiff": {
+                "held": 1743,
+                "changed": 23,
+                "collision": 191
+              }
+            }
+          },
+          "F": {
+            "n": 2048,
+            "game": 2048,
+            "held": 1779,
+            "entry": 1865,
+            "lostAfterEntry": 86,
+            "retained": 1884,
+            "bothRails": 2034,
+            "collision": 164,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 269,
+            "benchOnly": 0,
+            "finalSupportFailures": 2,
+            "overload": 1,
+            "peakMedian": 0.884898844844192,
+            "peakWorst5": 1.509354253765703,
+            "sensitivity": {
+              "half": {
+                "held": 1779,
+                "changed": 0,
+                "collision": 164
+              },
+              "quarter": {
+                "held": 1779,
+                "changed": 0,
+                "collision": 164
+              },
+              "lowFriction": {
+                "held": 1775,
+                "changed": 6,
+                "collision": 174
+              },
+              "stiff": {
+                "held": 1756,
+                "changed": 23,
+                "collision": 169
+              }
+            }
+          },
+          "Watch": {
+            "n": 2048,
+            "game": 2048,
+            "held": 1778,
+            "entry": 1863,
+            "lostAfterEntry": 85,
+            "retained": 1885,
+            "bothRails": 2034,
+            "collision": 163,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 270,
+            "benchOnly": 0,
+            "finalSupportFailures": 2,
+            "overload": 2,
+            "peakMedian": 0.8882049221412063,
+            "peakWorst5": 1.5363202222321206,
+            "sensitivity": {
+              "half": {
+                "held": 1778,
+                "changed": 0,
+                "collision": 163
+              },
+              "quarter": {
+                "held": 1778,
+                "changed": 0,
+                "collision": 163
+              },
+              "lowFriction": {
+                "held": 1772,
+                "changed": 8,
+                "collision": 175
+              },
+              "stiff": {
+                "held": 1755,
+                "changed": 23,
+                "collision": 167
+              }
+            }
+          },
+          "RigLocal": {
+            "n": 2048,
+            "game": 2039,
+            "held": 2032,
+            "entry": 2032,
+            "lostAfterEntry": 0,
+            "retained": 2047,
+            "bothRails": 2047,
+            "collision": 0,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 14,
+            "benchOnly": 7,
+            "finalSupportFailures": 0,
+            "overload": 0,
+            "peakMedian": 0.8674172715512249,
+            "peakWorst5": 1.1584338803696927,
+            "sensitivity": {
+              "half": {
+                "held": 2032,
+                "changed": 0,
+                "collision": 0
+              },
+              "quarter": {
+                "held": 2032,
+                "changed": 0,
+                "collision": 0
+              },
+              "lowFriction": {
+                "held": 2032,
+                "changed": 0,
+                "collision": 0
+              },
+              "stiff": {
+                "held": 2022,
+                "changed": 10,
+                "collision": 0
+              }
+            }
+          },
+          "RigForecast": {
+            "n": 2048,
+            "game": 2043,
+            "held": 2035,
+            "entry": 2035,
+            "lostAfterEntry": 0,
+            "retained": 2047,
+            "bothRails": 2047,
+            "collision": 0,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 11,
+            "benchOnly": 3,
+            "finalSupportFailures": 0,
+            "overload": 0,
+            "peakMedian": 0.8676969020629582,
+            "peakWorst5": 1.1458198373905752,
+            "sensitivity": {
+              "half": {
+                "held": 2035,
+                "changed": 0,
+                "collision": 0
+              },
+              "quarter": {
+                "held": 2035,
+                "changed": 0,
+                "collision": 0
+              },
+              "lowFriction": {
+                "held": 2035,
+                "changed": 0,
+                "collision": 0
+              },
+              "stiff": {
+                "held": 2026,
+                "changed": 9,
+                "collision": 0
+              }
+            }
+          },
+          "RigCheck": {
+            "n": 2048,
+            "game": 2042,
+            "held": 2033,
+            "entry": 2033,
+            "lostAfterEntry": 0,
+            "retained": 2047,
+            "bothRails": 2047,
+            "collision": 0,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 13,
+            "benchOnly": 4,
+            "finalSupportFailures": 0,
+            "overload": 0,
+            "peakMedian": 0.8676000833604317,
+            "peakWorst5": 1.1550572212310253,
+            "sensitivity": {
+              "half": {
+                "held": 2033,
+                "changed": 0,
+                "collision": 0
+              },
+              "quarter": {
+                "held": 2033,
+                "changed": 0,
+                "collision": 0
+              },
+              "lowFriction": {
+                "held": 2033,
+                "changed": 0,
+                "collision": 0
+              },
+              "stiff": {
+                "held": 2023,
+                "changed": 10,
+                "collision": 0
+              }
+            }
+          }
+        },
+        "pairs": {
+          "RigCheck-RigLocal": {
+            "n": 2048,
+            "gain": 1,
+            "loss": 0,
+            "net": 0.00048828125,
+            "low": -0.004021660002700964,
+            "high": 0.005219063258809393,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": true,
+            "gameAdvantage": 0.00146484375,
+            "overstatement": 0.0009765625,
+            "adverseF": 13,
+            "adverseA": 7,
+            "advantageousChanges": 18,
+            "finiteCap": 0.009765625,
+            "populationCap": 0.02377858539332054
+          },
+          "RigCheck-Watch": {
+            "n": 2048,
+            "gain": 255,
+            "loss": 0,
+            "net": 0.12451171875,
+            "low": 0.09649778788757635,
+            "high": 0.15160434258218422,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": true,
+            "passesExtraLimits": true,
+            "gameAdvantage": -0.0029296875,
+            "overstatement": -0.12744140625,
+            "adverseF": 13,
+            "adverseA": 0,
+            "advantageousChanges": 274,
+            "finiteCap": 0.00634765625,
+            "populationCap": 0.017533741012996838
+          },
+          "RigForecast-RigLocal": {
+            "n": 2048,
+            "gain": 3,
+            "loss": 0,
+            "net": 0.00146484375,
+            "low": -0.003963386610603405,
+            "high": 0.007178240307859093,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": true,
+            "gameAdvantage": 0.001953125,
+            "overstatement": 0.00048828125,
+            "adverseF": 11,
+            "adverseA": 7,
+            "advantageousChanges": 17,
+            "finiteCap": 0.0087890625,
+            "populationCap": 0.02238226426289753
+          },
+          "RigCheck-RigForecast": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 2,
+            "net": -0.0009765625,
+            "low": -0.006241857872270449,
+            "high": 0.004010555384018597,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": true,
+            "gameAdvantage": -0.00048828125,
+            "overstatement": 0.00048828125,
+            "adverseF": 13,
+            "adverseA": 3,
+            "advantageousChanges": 15,
+            "finiteCap": 0.0078125,
+            "populationCap": 0.02056024909138699
+          },
+          "Watch-A": {
+            "n": 2048,
+            "gain": 39,
+            "loss": 77,
+            "net": -0.0185546875,
+            "low": -0.04413789421550456,
+            "high": 0.007211925169724704,
+            "addedContacts": 71,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.05092346681372747,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": 0.0,
+            "overstatement": 0.0185546875,
+            "adverseF": 270,
+            "adverseA": 0,
+            "advantageousChanges": 232,
+            "finiteCap": 0.1318359375,
+            "populationCap": 0.16047220053417632
+          },
+          "F-A": {
+            "n": 2048,
+            "gain": 43,
+            "loss": 80,
+            "net": -0.01806640625,
+            "low": -0.044428488492654315,
+            "high": 0.008471678126325911,
+            "addedContacts": 73,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.05208292740219562,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": 0.0,
+            "overstatement": 0.01806640625,
+            "adverseF": 269,
+            "adverseA": 0,
+            "advantageousChanges": 232,
+            "finiteCap": 0.13134765625,
+            "populationCap": 0.15994857341917576
+          },
+          "C-A": {
+            "n": 2048,
+            "gain": 54,
+            "loss": 106,
+            "net": -0.025390625,
+            "low": -0.05511784582185818,
+            "high": 0.004572365326825686,
+            "addedContacts": 99,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.06693404632930271,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": 0.0,
+            "overstatement": 0.025390625,
+            "adverseF": 284,
+            "adverseA": 0,
+            "advantageousChanges": 232,
+            "finiteCap": 0.138671875,
+            "populationCap": 0.16779198505522466
+          },
+          "RigLocal-A": {
+            "n": 2048,
+            "gain": 216,
+            "loss": 0,
+            "net": 0.10546875,
+            "low": 0.07929156224763063,
+            "high": 0.1308848646183631,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": true,
+            "passesExtraLimits": true,
+            "gameAdvantage": -0.00439453125,
+            "overstatement": -0.10986328125,
+            "adverseF": 14,
+            "adverseA": 0,
+            "advantageousChanges": 239,
+            "finiteCap": 0.0068359375,
+            "populationCap": 0.018220315994794112
+          }
+        }
+      },
+      "reversed": {
+        "pilots": {
+          "A": {
+            "n": 2048,
+            "game": 2048,
+            "held": 1816,
+            "entry": 1855,
+            "lostAfterEntry": 39,
+            "retained": 1945,
+            "bothRails": 2033,
+            "collision": 102,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 232,
+            "benchOnly": 0,
+            "finalSupportFailures": 4,
+            "overload": 0,
+            "peakMedian": 0.8896536934993038,
+            "peakWorst5": 1.3420603584888977,
+            "sensitivity": {
+              "half": {
+                "held": 1816,
+                "changed": 0,
+                "collision": 102
+              },
+              "quarter": {
+                "held": 1816,
+                "changed": 0,
+                "collision": 102
+              },
+              "lowFriction": {
+                "held": 1813,
+                "changed": 5,
+                "collision": 114
+              },
+              "stiff": {
+                "held": 1788,
+                "changed": 28,
+                "collision": 106
+              }
+            }
+          },
+          "C": {
+            "n": 2048,
+            "game": 2043,
+            "held": 1671,
+            "entry": 1724,
+            "lostAfterEntry": 53,
+            "retained": 1866,
+            "bothRails": 2007,
+            "collision": 166,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 374,
+            "benchOnly": 2,
+            "finalSupportFailures": 30,
+            "overload": 0,
+            "peakMedian": 0.9153417147264913,
+            "peakWorst5": 1.647870830679967,
+            "sensitivity": {
+              "half": {
+                "held": 1671,
+                "changed": 0,
+                "collision": 166
+              },
+              "quarter": {
+                "held": 1671,
+                "changed": 0,
+                "collision": 166
+              },
+              "lowFriction": {
+                "held": 1666,
+                "changed": 7,
+                "collision": 185
+              },
+              "stiff": {
+                "held": 1636,
+                "changed": 35,
+                "collision": 174
+              }
+            }
+          },
+          "F": {
+            "n": 2048,
+            "game": 2045,
+            "held": 1697,
+            "entry": 1752,
+            "lostAfterEntry": 55,
+            "retained": 1880,
+            "bothRails": 2011,
+            "collision": 156,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 350,
+            "benchOnly": 2,
+            "finalSupportFailures": 20,
+            "overload": 0,
+            "peakMedian": 0.9106031925638942,
+            "peakWorst5": 1.5834598208669615,
+            "sensitivity": {
+              "half": {
+                "held": 1697,
+                "changed": 0,
+                "collision": 156
+              },
+              "quarter": {
+                "held": 1697,
+                "changed": 0,
+                "collision": 156
+              },
+              "lowFriction": {
+                "held": 1693,
+                "changed": 6,
+                "collision": 175
+              },
+              "stiff": {
+                "held": 1666,
+                "changed": 31,
+                "collision": 163
+              }
+            }
+          },
+          "Watch": {
+            "n": 2048,
+            "game": 2048,
+            "held": 1816,
+            "entry": 1855,
+            "lostAfterEntry": 39,
+            "retained": 1945,
+            "bothRails": 2033,
+            "collision": 102,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 232,
+            "benchOnly": 0,
+            "finalSupportFailures": 4,
+            "overload": 0,
+            "peakMedian": 0.8896536934993038,
+            "peakWorst5": 1.3420603584888977,
+            "sensitivity": {
+              "half": {
+                "held": 1816,
+                "changed": 0,
+                "collision": 102
+              },
+              "quarter": {
+                "held": 1816,
+                "changed": 0,
+                "collision": 102
+              },
+              "lowFriction": {
+                "held": 1813,
+                "changed": 5,
+                "collision": 114
+              },
+              "stiff": {
+                "held": 1788,
+                "changed": 28,
+                "collision": 106
+              }
+            }
+          },
+          "RigLocal": {
+            "n": 2048,
+            "game": 2039,
+            "held": 2032,
+            "entry": 2032,
+            "lostAfterEntry": 0,
+            "retained": 2047,
+            "bothRails": 2047,
+            "collision": 0,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 14,
+            "benchOnly": 7,
+            "finalSupportFailures": 0,
+            "overload": 0,
+            "peakMedian": 0.8674172715512249,
+            "peakWorst5": 1.1584338803696927,
+            "sensitivity": {
+              "half": {
+                "held": 2032,
+                "changed": 0,
+                "collision": 0
+              },
+              "quarter": {
+                "held": 2032,
+                "changed": 0,
+                "collision": 0
+              },
+              "lowFriction": {
+                "held": 2032,
+                "changed": 0,
+                "collision": 0
+              },
+              "stiff": {
+                "held": 2022,
+                "changed": 10,
+                "collision": 0
+              }
+            }
+          },
+          "RigForecast": {
+            "n": 2048,
+            "game": 2031,
+            "held": 2025,
+            "entry": 2025,
+            "lostAfterEntry": 0,
+            "retained": 2043,
+            "bothRails": 2043,
+            "collision": 0,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 17,
+            "benchOnly": 11,
+            "finalSupportFailures": 0,
+            "overload": 0,
+            "peakMedian": 0.8742201579249824,
+            "peakWorst5": 1.1712533276926926,
+            "sensitivity": {
+              "half": {
+                "held": 2025,
+                "changed": 0,
+                "collision": 0
+              },
+              "quarter": {
+                "held": 2025,
+                "changed": 0,
+                "collision": 0
+              },
+              "lowFriction": {
+                "held": 2025,
+                "changed": 0,
+                "collision": 0
+              },
+              "stiff": {
+                "held": 2005,
+                "changed": 20,
+                "collision": 0
+              }
+            }
+          },
+          "RigCheck": {
+            "n": 2048,
+            "game": 2039,
+            "held": 2032,
+            "entry": 2032,
+            "lostAfterEntry": 0,
+            "retained": 2047,
+            "bothRails": 2047,
+            "collision": 0,
+            "warnings": 0,
+            "noArrival": 0,
+            "outside": 0,
+            "simulated": 2048,
+            "aborted": 0,
+            "strikes": 0,
+            "gameOnly": 14,
+            "benchOnly": 7,
+            "finalSupportFailures": 0,
+            "overload": 0,
+            "peakMedian": 0.8674172715512249,
+            "peakWorst5": 1.1584338803696927,
+            "sensitivity": {
+              "half": {
+                "held": 2032,
+                "changed": 0,
+                "collision": 0
+              },
+              "quarter": {
+                "held": 2032,
+                "changed": 0,
+                "collision": 0
+              },
+              "lowFriction": {
+                "held": 2032,
+                "changed": 0,
+                "collision": 0
+              },
+              "stiff": {
+                "held": 2022,
+                "changed": 10,
+                "collision": 0
+              }
+            }
+          }
+        },
+        "pairs": {
+          "RigCheck-RigLocal": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "net": 0.0,
+            "low": -0.004021787175828119,
+            "high": 0.004021787175828119,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": true,
+            "gameAdvantage": 0.0,
+            "overstatement": 0.0,
+            "adverseF": 14,
+            "adverseA": 7,
+            "advantageousChanges": 21,
+            "finiteCap": 0.01025390625,
+            "populationCap": 0.02446516037511782
+          },
+          "RigCheck-Watch": {
+            "n": 2048,
+            "gain": 216,
+            "loss": 0,
+            "net": 0.10546875,
+            "low": 0.07929156224763063,
+            "high": 0.1308848646183631,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": true,
+            "passesExtraLimits": true,
+            "gameAdvantage": -0.00439453125,
+            "overstatement": -0.10986328125,
+            "adverseF": 14,
+            "adverseA": 0,
+            "advantageousChanges": 239,
+            "finiteCap": 0.0068359375,
+            "populationCap": 0.018220315994794112
+          },
+          "RigForecast-RigLocal": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 7,
+            "net": -0.00341796875,
+            "low": -0.010510128080552846,
+            "high": 0.0034315747310008447,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": true,
+            "gameAdvantage": -0.00390625,
+            "overstatement": -0.00048828125,
+            "adverseF": 17,
+            "adverseA": 7,
+            "advantageousChanges": 25,
+            "finiteCap": 0.01171875,
+            "populationCap": 0.026487038471722655
+          },
+          "RigCheck-RigForecast": {
+            "n": 2048,
+            "gain": 7,
+            "loss": 0,
+            "net": 0.00341796875,
+            "low": -0.0034315747310008447,
+            "high": 0.010510128080552846,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": true,
+            "gameAdvantage": 0.00390625,
+            "overstatement": 0.00048828125,
+            "adverseF": 14,
+            "adverseA": 11,
+            "advantageousChanges": 24,
+            "finiteCap": 0.01220703125,
+            "populationCap": 0.027382996912949355
+          },
+          "Watch-A": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "net": 0.0,
+            "low": -0.004021787175828119,
+            "high": 0.004021787175828119,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": true,
+            "gameAdvantage": 0.0,
+            "overstatement": 0.0,
+            "adverseF": 232,
+            "adverseA": 0,
+            "advantageousChanges": 232,
+            "finiteCap": 0.11328125,
+            "populationCap": 0.14049425823069933
+          },
+          "F-A": {
+            "n": 2048,
+            "gain": 8,
+            "loss": 127,
+            "net": -0.05810546875,
+            "low": -0.08179757226749297,
+            "high": -0.03379314304068217,
+            "addedContacts": 64,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.04684162221870634,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": -0.00146484375,
+            "overstatement": 0.056640625,
+            "adverseF": 350,
+            "adverseA": 0,
+            "advantageousChanges": 234,
+            "finiteCap": 0.1708984375,
+            "populationCap": 0.20205250897212415
+          },
+          "C-A": {
+            "n": 2048,
+            "gain": 14,
+            "loss": 159,
+            "net": -0.07080078125,
+            "low": -0.09794285505893002,
+            "high": -0.04296182186150092,
+            "addedContacts": 80,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.056119685305903284,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": -0.00244140625,
+            "overstatement": 0.068359375,
+            "adverseF": 374,
+            "adverseA": 0,
+            "advantageousChanges": 234,
+            "finiteCap": 0.1826171875,
+            "populationCap": 0.21442238540180963
+          },
+          "RigLocal-A": {
+            "n": 2048,
+            "gain": 216,
+            "loss": 0,
+            "net": 0.10546875,
+            "low": 0.07929156224763063,
+            "high": 0.1308848646183631,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": true,
+            "passesExtraLimits": true,
+            "gameAdvantage": -0.00439453125,
+            "overstatement": -0.10986328125,
+            "adverseF": 14,
+            "adverseA": 0,
+            "advantageousChanges": 239,
+            "finiteCap": 0.0068359375,
+            "populationCap": 0.018220315994794112
+          }
+        }
+      }
+    },
+    "hard": {
+      "normal": {
+        "pilots": {
+          "A": {
+            "n": 2048,
+            "game": 1864,
+            "held": 609,
+            "entry": 650,
+            "lostAfterEntry": 41,
+            "retained": 1167,
+            "bothRails": 1589,
+            "collision": 763,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 1280,
+            "benchOnly": 25,
+            "finalSupportFailures": 280,
+            "overload": 6,
+            "peakMedian": 1.2353223033699148,
+            "peakWorst5": 2.766349534895829,
+            "sensitivity": {
+              "half": {
+                "held": 609,
+                "changed": 0,
+                "collision": 764
+              },
+              "quarter": {
+                "held": 609,
+                "changed": 0,
+                "collision": 763
+              },
+              "lowFriction": {
+                "held": 608,
+                "changed": 5,
+                "collision": 751
+              },
+              "stiff": {
+                "held": 563,
+                "changed": 46,
+                "collision": 779
+              }
+            }
+          },
+          "C": {
+            "n": 2048,
+            "game": 1976,
+            "held": 551,
+            "entry": 659,
+            "lostAfterEntry": 108,
+            "retained": 985,
+            "bothRails": 1681,
+            "collision": 932,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 1428,
+            "benchOnly": 3,
+            "finalSupportFailures": 208,
+            "overload": 48,
+            "peakMedian": 1.241525797550176,
+            "peakWorst5": 5.270059883435671,
+            "sensitivity": {
+              "half": {
+                "held": 551,
+                "changed": 0,
+                "collision": 932
+              },
+              "quarter": {
+                "held": 551,
+                "changed": 0,
+                "collision": 932
+              },
+              "lowFriction": {
+                "held": 540,
+                "changed": 11,
+                "collision": 949
+              },
+              "stiff": {
+                "held": 510,
+                "changed": 41,
+                "collision": 950
+              }
+            }
+          },
+          "F": {
+            "n": 2048,
+            "game": 1946,
+            "held": 566,
+            "entry": 656,
+            "lostAfterEntry": 90,
+            "retained": 1038,
+            "bothRails": 1650,
+            "collision": 881,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 1389,
+            "benchOnly": 9,
+            "finalSupportFailures": 228,
+            "overload": 34,
+            "peakMedian": 1.239322752863456,
+            "peakWorst5": 4.557442086058553,
+            "sensitivity": {
+              "half": {
+                "held": 566,
+                "changed": 0,
+                "collision": 882
+              },
+              "quarter": {
+                "held": 566,
+                "changed": 0,
+                "collision": 881
+              },
+              "lowFriction": {
+                "held": 559,
+                "changed": 11,
+                "collision": 881
+              },
+              "stiff": {
+                "held": 520,
+                "changed": 46,
+                "collision": 895
+              }
+            }
+          },
+          "Watch": {
+            "n": 2048,
+            "game": 1942,
+            "held": 566,
+            "entry": 657,
+            "lostAfterEntry": 91,
+            "retained": 1036,
+            "bothRails": 1639,
+            "collision": 880,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 1385,
+            "benchOnly": 9,
+            "finalSupportFailures": 230,
+            "overload": 33,
+            "peakMedian": 1.2396108163548678,
+            "peakWorst5": 4.495784696192926,
+            "sensitivity": {
+              "half": {
+                "held": 566,
+                "changed": 0,
+                "collision": 881
+              },
+              "quarter": {
+                "held": 566,
+                "changed": 0,
+                "collision": 880
+              },
+              "lowFriction": {
+                "held": 561,
+                "changed": 9,
+                "collision": 876
+              },
+              "stiff": {
+                "held": 524,
+                "changed": 42,
+                "collision": 890
+              }
+            }
+          },
+          "RigLocal": {
+            "n": 2048,
+            "game": 1532,
+            "held": 1089,
+            "entry": 1099,
+            "lostAfterEntry": 10,
+            "retained": 1763,
+            "bothRails": 1825,
+            "collision": 182,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 589,
+            "benchOnly": 146,
+            "finalSupportFailures": 51,
+            "overload": 0,
+            "peakMedian": 1.131996505120612,
+            "peakWorst5": 1.2572481618968312,
+            "sensitivity": {
+              "half": {
+                "held": 1089,
+                "changed": 0,
+                "collision": 182
+              },
+              "quarter": {
+                "held": 1089,
+                "changed": 0,
+                "collision": 182
+              },
+              "lowFriction": {
+                "held": 1089,
+                "changed": 0,
+                "collision": 189
+              },
+              "stiff": {
+                "held": 967,
+                "changed": 122,
+                "collision": 185
+              }
+            }
+          },
+          "RigForecast": {
+            "n": 2048,
+            "game": 1565,
+            "held": 1100,
+            "entry": 1108,
+            "lostAfterEntry": 8,
+            "retained": 1777,
+            "bothRails": 1840,
+            "collision": 167,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 609,
+            "benchOnly": 144,
+            "finalSupportFailures": 37,
+            "overload": 0,
+            "peakMedian": 1.1296882918340037,
+            "peakWorst5": 1.2436261701290268,
+            "sensitivity": {
+              "half": {
+                "held": 1100,
+                "changed": 0,
+                "collision": 167
+              },
+              "quarter": {
+                "held": 1100,
+                "changed": 0,
+                "collision": 167
+              },
+              "lowFriction": {
+                "held": 1100,
+                "changed": 0,
+                "collision": 177
+              },
+              "stiff": {
+                "held": 986,
+                "changed": 114,
+                "collision": 169
+              }
+            }
+          },
+          "RigCheck": {
+            "n": 2048,
+            "game": 1542,
+            "held": 1094,
+            "entry": 1103,
+            "lostAfterEntry": 9,
+            "retained": 1767,
+            "bothRails": 1828,
+            "collision": 181,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 593,
+            "benchOnly": 145,
+            "finalSupportFailures": 48,
+            "overload": 0,
+            "peakMedian": 1.1295709396590914,
+            "peakWorst5": 1.2536011710606387,
+            "sensitivity": {
+              "half": {
+                "held": 1094,
+                "changed": 0,
+                "collision": 181
+              },
+              "quarter": {
+                "held": 1094,
+                "changed": 0,
+                "collision": 181
+              },
+              "lowFriction": {
+                "held": 1094,
+                "changed": 0,
+                "collision": 187
+              },
+              "stiff": {
+                "held": 977,
+                "changed": 117,
+                "collision": 184
+              }
+            }
+          }
+        },
+        "pairs": {
+          "RigCheck-RigLocal": {
+            "n": 2048,
+            "gain": 7,
+            "loss": 2,
+            "net": 0.00244140625,
+            "low": -0.005651645427443175,
+            "high": 0.010498896288743325,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": true,
+            "gameAdvantage": 0.0048828125,
+            "overstatement": 0.00244140625,
+            "adverseF": 593,
+            "adverseA": 146,
+            "advantageousChanges": 734,
+            "finiteCap": 0.36083984375,
+            "populationCap": 0.4131948808773543
+          },
+          "RigCheck-Watch": {
+            "n": 2048,
+            "gain": 535,
+            "loss": 7,
+            "net": 0.2578125,
+            "low": 0.21782320651324488,
+            "high": 0.2955028366314453,
+            "addedContacts": 23,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.021736772047661137,
+            "missingUpper": 0.004021787175828119,
+            "advantage": true,
+            "passesExtraLimits": false,
+            "gameAdvantage": -0.1953125,
+            "overstatement": -0.453125,
+            "adverseF": 593,
+            "adverseA": 9,
+            "advantageousChanges": 1530,
+            "finiteCap": 0.2939453125,
+            "populationCap": 0.3333966389362133
+          },
+          "RigForecast-RigLocal": {
+            "n": 2048,
+            "gain": 30,
+            "loss": 19,
+            "net": 0.00537109375,
+            "low": -0.011947892054298368,
+            "high": 0.022619390936279557,
+            "addedContacts": 8,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.011283081641824023,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": 0.01611328125,
+            "overstatement": 0.0107421875,
+            "adverseF": 609,
+            "adverseA": 146,
+            "advantageousChanges": 733,
+            "finiteCap": 0.36865234375,
+            "populationCap": 0.4212273580784022
+          },
+          "RigCheck-RigForecast": {
+            "n": 2048,
+            "gain": 17,
+            "loss": 23,
+            "net": -0.0029296875,
+            "low": -0.018695409188569073,
+            "high": 0.012878349118417174,
+            "addedContacts": 22,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.021079678386844502,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": -0.01123046875,
+            "overstatement": -0.00830078125,
+            "adverseF": 593,
+            "adverseA": 144,
+            "advantageousChanges": 754,
+            "finiteCap": 0.35986328125,
+            "populationCap": 0.4121081784543108
+          },
+          "Watch-A": {
+            "n": 2048,
+            "gain": 50,
+            "loss": 93,
+            "net": -0.02099609375,
+            "low": -0.049278723166708165,
+            "high": 0.007485073088917198,
+            "addedContacts": 191,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.11748095032094193,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": 0.0380859375,
+            "overstatement": 0.05908203125,
+            "adverseF": 1385,
+            "adverseA": 25,
+            "advantageousChanges": 1289,
+            "finiteCap": 0.6884765625,
+            "populationCap": 0.7305096501548721
+          },
+          "F-A": {
+            "n": 2048,
+            "gain": 52,
+            "loss": 95,
+            "net": -0.02099609375,
+            "low": -0.049666608514202334,
+            "high": 0.007871909128707298,
+            "addedContacts": 195,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.11963281627926527,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": 0.0400390625,
+            "overstatement": 0.06103515625,
+            "adverseF": 1389,
+            "adverseA": 25,
+            "advantageousChanges": 1289,
+            "finiteCap": 0.6904296875,
+            "populationCap": 0.7324044200546809
+          },
+          "C-A": {
+            "n": 2048,
+            "gain": 73,
+            "loss": 131,
+            "net": -0.0283203125,
+            "low": -0.061716781405861135,
+            "high": 0.005329979103867552,
+            "addedContacts": 282,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.16583356090463833,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": 0.0546875,
+            "overstatement": 0.0830078125,
+            "adverseF": 1428,
+            "adverseA": 25,
+            "advantageousChanges": 1283,
+            "finiteCap": 0.70947265625,
+            "populationCap": 0.7508437462853623
+          },
+          "RigLocal-A": {
+            "n": 2048,
+            "gain": 483,
+            "loss": 3,
+            "net": 0.234375,
+            "low": 0.19699894069908613,
+            "high": 0.26961927896195953,
+            "addedContacts": 13,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.014951703787598221,
+            "missingUpper": 0.004021787175828119,
+            "advantage": true,
+            "passesExtraLimits": false,
+            "gameAdvantage": -0.162109375,
+            "overstatement": -0.396484375,
+            "adverseF": 589,
+            "adverseA": 25,
+            "advantageousChanges": 1426,
+            "finiteCap": 0.2998046875,
+            "populationCap": 0.34211544474057776
+          }
+        }
+      },
+      "reversed": {
+        "pilots": {
+          "A": {
+            "n": 2048,
+            "game": 1864,
+            "held": 609,
+            "entry": 650,
+            "lostAfterEntry": 41,
+            "retained": 1167,
+            "bothRails": 1589,
+            "collision": 763,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 1280,
+            "benchOnly": 25,
+            "finalSupportFailures": 280,
+            "overload": 6,
+            "peakMedian": 1.2353223033699148,
+            "peakWorst5": 2.766349534895829,
+            "sensitivity": {
+              "half": {
+                "held": 609,
+                "changed": 0,
+                "collision": 764
+              },
+              "quarter": {
+                "held": 609,
+                "changed": 0,
+                "collision": 763
+              },
+              "lowFriction": {
+                "held": 608,
+                "changed": 5,
+                "collision": 751
+              },
+              "stiff": {
+                "held": 563,
+                "changed": 46,
+                "collision": 779
+              }
+            }
+          },
+          "C": {
+            "n": 2048,
+            "game": 1655,
+            "held": 473,
+            "entry": 563,
+            "lostAfterEntry": 90,
+            "retained": 921,
+            "bothRails": 1522,
+            "collision": 974,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 1,
+            "simulated": 2046,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 1204,
+            "benchOnly": 22,
+            "finalSupportFailures": 335,
+            "overload": 25,
+            "peakMedian": 1.2533709857781394,
+            "peakWorst5": 3.9835507446740923,
+            "sensitivity": {
+              "half": {
+                "held": 473,
+                "changed": 0,
+                "collision": 975
+              },
+              "quarter": {
+                "held": 473,
+                "changed": 0,
+                "collision": 975
+              },
+              "lowFriction": {
+                "held": 467,
+                "changed": 10,
+                "collision": 999
+              },
+              "stiff": {
+                "held": 422,
+                "changed": 51,
+                "collision": 992
+              }
+            }
+          },
+          "F": {
+            "n": 2048,
+            "game": 1716,
+            "held": 500,
+            "entry": 575,
+            "lostAfterEntry": 75,
+            "retained": 975,
+            "bothRails": 1537,
+            "collision": 925,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 1,
+            "simulated": 2046,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 1236,
+            "benchOnly": 20,
+            "finalSupportFailures": 316,
+            "overload": 22,
+            "peakMedian": 1.2490128558611309,
+            "peakWorst5": 3.882176613929033,
+            "sensitivity": {
+              "half": {
+                "held": 500,
+                "changed": 0,
+                "collision": 926
+              },
+              "quarter": {
+                "held": 500,
+                "changed": 0,
+                "collision": 925
+              },
+              "lowFriction": {
+                "held": 499,
+                "changed": 7,
+                "collision": 929
+              },
+              "stiff": {
+                "held": 456,
+                "changed": 44,
+                "collision": 940
+              }
+            }
+          },
+          "Watch": {
+            "n": 2048,
+            "game": 1864,
+            "held": 609,
+            "entry": 650,
+            "lostAfterEntry": 41,
+            "retained": 1167,
+            "bothRails": 1589,
+            "collision": 763,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 1280,
+            "benchOnly": 25,
+            "finalSupportFailures": 280,
+            "overload": 6,
+            "peakMedian": 1.2353223033699148,
+            "peakWorst5": 2.766349534895829,
+            "sensitivity": {
+              "half": {
+                "held": 609,
+                "changed": 0,
+                "collision": 764
+              },
+              "quarter": {
+                "held": 609,
+                "changed": 0,
+                "collision": 763
+              },
+              "lowFriction": {
+                "held": 608,
+                "changed": 5,
+                "collision": 751
+              },
+              "stiff": {
+                "held": 563,
+                "changed": 46,
+                "collision": 779
+              }
+            }
+          },
+          "RigLocal": {
+            "n": 2048,
+            "game": 1532,
+            "held": 1089,
+            "entry": 1099,
+            "lostAfterEntry": 10,
+            "retained": 1763,
+            "bothRails": 1825,
+            "collision": 182,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 589,
+            "benchOnly": 146,
+            "finalSupportFailures": 51,
+            "overload": 0,
+            "peakMedian": 1.131996505120612,
+            "peakWorst5": 1.2572481618968312,
+            "sensitivity": {
+              "half": {
+                "held": 1089,
+                "changed": 0,
+                "collision": 182
+              },
+              "quarter": {
+                "held": 1089,
+                "changed": 0,
+                "collision": 182
+              },
+              "lowFriction": {
+                "held": 1089,
+                "changed": 0,
+                "collision": 189
+              },
+              "stiff": {
+                "held": 967,
+                "changed": 122,
+                "collision": 185
+              }
+            }
+          },
+          "RigForecast": {
+            "n": 2048,
+            "game": 1483,
+            "held": 1078,
+            "entry": 1092,
+            "lostAfterEntry": 14,
+            "retained": 1739,
+            "bothRails": 1800,
+            "collision": 197,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 562,
+            "benchOnly": 157,
+            "finalSupportFailures": 71,
+            "overload": 0,
+            "peakMedian": 1.1321503730270202,
+            "peakWorst5": 1.3455918458143648,
+            "sensitivity": {
+              "half": {
+                "held": 1078,
+                "changed": 0,
+                "collision": 197
+              },
+              "quarter": {
+                "held": 1078,
+                "changed": 0,
+                "collision": 197
+              },
+              "lowFriction": {
+                "held": 1078,
+                "changed": 0,
+                "collision": 203
+              },
+              "stiff": {
+                "held": 951,
+                "changed": 127,
+                "collision": 197
+              }
+            }
+          },
+          "RigCheck": {
+            "n": 2048,
+            "game": 1532,
+            "held": 1089,
+            "entry": 1099,
+            "lostAfterEntry": 10,
+            "retained": 1763,
+            "bothRails": 1825,
+            "collision": 182,
+            "warnings": 0,
+            "noArrival": 1,
+            "outside": 0,
+            "simulated": 2047,
+            "aborted": 1,
+            "strikes": 0,
+            "gameOnly": 589,
+            "benchOnly": 146,
+            "finalSupportFailures": 51,
+            "overload": 0,
+            "peakMedian": 1.131996505120612,
+            "peakWorst5": 1.2572481618968312,
+            "sensitivity": {
+              "half": {
+                "held": 1089,
+                "changed": 0,
+                "collision": 182
+              },
+              "quarter": {
+                "held": 1089,
+                "changed": 0,
+                "collision": 182
+              },
+              "lowFriction": {
+                "held": 1089,
+                "changed": 0,
+                "collision": 189
+              },
+              "stiff": {
+                "held": 967,
+                "changed": 122,
+                "collision": 185
+              }
+            }
+          }
+        },
+        "pairs": {
+          "RigCheck-RigLocal": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "net": 0.0,
+            "low": -0.004021787175828119,
+            "high": 0.004021787175828119,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": true,
+            "gameAdvantage": 0.0,
+            "overstatement": 0.0,
+            "adverseF": 589,
+            "adverseA": 146,
+            "advantageousChanges": 735,
+            "finiteCap": 0.35888671875,
+            "populationCap": 0.4111849927933159
+          },
+          "RigCheck-Watch": {
+            "n": 2048,
+            "gain": 483,
+            "loss": 3,
+            "net": 0.234375,
+            "low": 0.19699894069908613,
+            "high": 0.26961927896195953,
+            "addedContacts": 13,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.014951703787598221,
+            "missingUpper": 0.004021787175828119,
+            "advantage": true,
+            "passesExtraLimits": false,
+            "gameAdvantage": -0.162109375,
+            "overstatement": -0.396484375,
+            "adverseF": 589,
+            "adverseA": 25,
+            "advantageousChanges": 1426,
+            "finiteCap": 0.2998046875,
+            "populationCap": 0.34211544474057776
+          },
+          "RigForecast-RigLocal": {
+            "n": 2048,
+            "gain": 14,
+            "loss": 25,
+            "net": -0.00537109375,
+            "low": -0.02083075161325493,
+            "high": 0.010167889859829535,
+            "addedContacts": 21,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.020418715096211015,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": -0.02392578125,
+            "overstatement": -0.0185546875,
+            "adverseF": 562,
+            "adverseA": 146,
+            "advantageousChanges": 746,
+            "finiteCap": 0.345703125,
+            "populationCap": 0.39759929622863355
+          },
+          "RigCheck-RigForecast": {
+            "n": 2048,
+            "gain": 25,
+            "loss": 14,
+            "net": 0.00537109375,
+            "low": -0.010167889859829535,
+            "high": 0.02083075161325493,
+            "addedContacts": 6,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.009718445953295407,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": 0.02392578125,
+            "overstatement": 0.0185546875,
+            "adverseF": 589,
+            "adverseA": 157,
+            "advantageousChanges": 708,
+            "finiteCap": 0.3642578125,
+            "populationCap": 0.4171450503920855
+          },
+          "Watch-A": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "net": 0.0,
+            "low": -0.004021787175828119,
+            "high": 0.004021787175828119,
+            "addedContacts": 0,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.004021787175828119,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": true,
+            "gameAdvantage": 0.0,
+            "overstatement": 0.0,
+            "adverseF": 1280,
+            "adverseA": 25,
+            "advantageousChanges": 1305,
+            "finiteCap": 0.63720703125,
+            "populationCap": 0.680547949053894
+          },
+          "F-A": {
+            "n": 2048,
+            "gain": 15,
+            "loss": 124,
+            "net": -0.05322265625,
+            "low": -0.07843704324381987,
+            "high": -0.027467712253773757,
+            "addedContacts": 227,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.136750689869927,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": -0.072265625,
+            "overstatement": -0.01904296875,
+            "adverseF": 1236,
+            "adverseA": 25,
+            "advantageousChanges": 1300,
+            "finiteCap": 0.61572265625,
+            "populationCap": 0.6594892878593902
+          },
+          "C-A": {
+            "n": 2048,
+            "gain": 35,
+            "loss": 171,
+            "net": -0.06640625,
+            "low": -0.09782741160552541,
+            "high": -0.034376058705908055,
+            "addedContacts": 313,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.18207147681607724,
+            "missingUpper": 0.004021787175828119,
+            "advantage": false,
+            "passesExtraLimits": false,
+            "gameAdvantage": -0.10205078125,
+            "overstatement": -0.03564453125,
+            "adverseF": 1204,
+            "adverseA": 25,
+            "advantageousChanges": 1302,
+            "finiteCap": 0.60009765625,
+            "populationCap": 0.6441305964322227
+          },
+          "RigLocal-A": {
+            "n": 2048,
+            "gain": 483,
+            "loss": 3,
+            "net": 0.234375,
+            "low": 0.19699894069908613,
+            "high": 0.26961927896195953,
+            "addedContacts": 13,
+            "addedNonArrivals": 0,
+            "contactUpper": 0.014951703787598221,
+            "missingUpper": 0.004021787175828119,
+            "advantage": true,
+            "passesExtraLimits": false,
+            "gameAdvantage": -0.162109375,
+            "overstatement": -0.396484375,
+            "adverseF": 589,
+            "adverseA": 25,
+            "advantageousChanges": 1426,
+            "finiteCap": 0.2998046875,
+            "populationCap": 0.34211544474057776
+          }
+        }
+      }
+    }
+  }
+}

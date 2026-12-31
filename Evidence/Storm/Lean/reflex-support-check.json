@@ -1,0 +1,14 @@
+{
+  "course": 2017,
+  "runs": 20,
+  "integrationSteps": 25920,
+  "peakAndMinimumLoadMaxError": 1.5304424394457783e-13,
+  "comparedRenderPoses": 720,
+  "projections": "236b00fe67888f5ebc142586cb716314f9251dfdcd14e62910adad16f5796c6e",
+  "inputs": {
+    "normal": "25c5a757bf5a116fb6e83910b834498e72e86edf318496c80a1a1ae861066e25",
+    "reversal": "61e33b5fc3674d7ce7c5606d85dddb8a183dca611ae2f559ada17f162e623cf0"
+  },
+  "selected": "55717463e72b641476ec39cbb4f7ae3a90bbc0ce4a079ccecef634195fa8f203",
+  "model": "c53f94bfcf976ebf59bfc9e334faf1e9c264eae144631a5cef8b640d00222754"
+}

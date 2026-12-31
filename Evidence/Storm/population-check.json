@@ -1,0 +1,38 @@
+{
+  "replicationDraws": "0f0fb87c0a987f7a6f4411290af895a36374e70bd2e57c07fd9a35af5bc990ab",
+  "searches": 23,
+  "rewardEvaluations": 1496064,
+  "checkpointEvaluations": 190208,
+  "calibrationEvaluations": 32768,
+  "distinctDraws": 166624,
+  "counts": {
+    "training": 55584,
+    "checkpoint": 3520,
+    "threshold": 4096,
+    "Level": 11264,
+    "Gust": 11264,
+    "Reflex": 15360,
+    "replication": 65536
+  },
+  "archives": {
+    "Level": {
+      "starts": 8192,
+      "initialValues": 114688,
+      "switchCodes": 65536,
+      "draws": "8135e5f659f4e25ba3d282aa0c8520d72eb3a22f6578856a018c73ef331a3a89"
+    },
+    "Gust": {
+      "starts": 4096,
+      "initialValues": 57344,
+      "switchCodes": 32768,
+      "draws": "91accea4e3f46d45693088bbf265aad4f96d2f3c44becf3a353b0d9ba8302874"
+    },
+    "Reflex": {
+      "starts": 8192,
+      "initialValues": 114688,
+      "switchCodes": 65536,
+      "draws": "7677aa4c54fdbce0f27578145801797b03328d7d0598d3fc20704a41c4e326cc"
+    }
+  },
+  "method": "Recreate four unscaled starting variables from training and validation schedules, and from the three latest study plans. Normal and flip reuse starts by design. Compare the main archives with all 14 input fields and 8 steering codes per draw."
+}

@@ -1,0 +1,101 @@
+{
+  "freeze": "5b8eefae146dcfd591db30e82fd3e7dcf8cab85b5cc939991e72526caf9a4171",
+  "method": "Exact equality of every array element and every training history value",
+  "stages": {
+    "train": {
+      "flights": 1062144,
+      "searches": {
+        "ideal-3003": "07749ae9b1af996604d44055f7f718b5909a020d72d14ba7c12084a37d42cf09",
+        "joint-3005": "66b856cf465d951d6370acf6ae6d3ca9174ad7150f2f8426046d4a6589915cad",
+        "local-3000": "4aec705d2c05b43786f399c50b3aa202b2db9d65b244adbb1b6444ce15f7ee03",
+        "preview-3001": "ff918dfa3684c7033f61f1517946f31bafb152590b5afd227196d490e6c83519",
+        "retune-3002": "6fdb04e06823f98f9d7f5256056eb3eb347cd09b7f32a5878182869c82d9490e",
+        "transport-3004": "d583070d50312b79d3eead7621a9b9c64c96ec0f35ff59e54689c3db27144164",
+        "local-3010": "5d478ac987dae428bad3b262a032cb076a1a78b15fd4a235685321b15c11a730",
+        "preview-3011": "1390e3ca03151d67784d72a060bbc643b4b2612e38d8956231cb4df89e326e66",
+        "retune-3012": "a04c4d0628f8d010cecd92d7c12ddb8c6d4603a8158a3096f44c53534cdc98bc",
+        "local-3020": "443ac995999a4de0f8d68753100c1dc12b589bf2a391ecbae42ff8d19096ff15",
+        "preview-3021": "1f7059f8ea44afee4d4d9de50993f13858ce23d617447d28a79f1329da772cc2",
+        "retune-3022": "4fa24cbdbc9fb68206918d3ea88d02ee0a3cca3a8601d16b53643a6bc78b52cb"
+      },
+      "generations": 624,
+      "rewardEpisodes": 958464,
+      "selectionEpisodes": 103680
+    },
+    "gate": {
+      "flights": 49152,
+      "calibrationHistories": 8192,
+      "certificationPairs": 24576
+    },
+    "ordinary": {
+      "flights": 184320,
+      "records": 7004160
+    },
+    "hard": {
+      "flights": 184320,
+      "records": 7004160
+    },
+    "monitor": {
+      "flights": 81920,
+      "records": 3112960
+    },
+    "fluid": {
+      "flights": 10240
+    },
+    "shift": {
+      "flights": 10240
+    },
+    "jitter": {
+      "flights": 20480
+    },
+    "resolution": {
+      "flights": 15360
+    },
+    "replication": {
+      "flights": 49152
+    },
+    "grid-0-0": {
+      "flights": 176128,
+      "records": 6692864
+    },
+    "grid-0-1": {
+      "flights": 176128,
+      "records": 6692864
+    },
+    "grid-1-0": {
+      "flights": 176128,
+      "records": 6692864
+    },
+    "grid-1-1": {
+      "flights": 176128,
+      "records": 6692864
+    },
+    "grid-2-0": {
+      "flights": 176128,
+      "records": 6692864
+    },
+    "grid-2-1": {
+      "flights": 176128,
+      "records": 6692864
+    }
+  },
+  "flights": 2724096,
+  "predictorExact": true,
+  "all": true,
+  "evidence": {
+    "Flights/fluid.npz": "ba029797fd7c50b11f2b8a110d0f44122142f126096f5c1817e9aa8d1c2a6ab2",
+    "Flights/grid-0-0.npz": "75df5b490f95f072623cd68c9dff56811b009202547bf86b2816b437dfc15f3e",
+    "Flights/grid-0-1.npz": "3906d3ef51316564566b9b66b72b6359d12bf043ba8ca359fc70f7c53afb5b15",
+    "Flights/grid-1-0.npz": "879a7b586026c24693815ff1b84b8f9de551b919661cbddd094e8174bb485fcd",
+    "Flights/grid-1-1.npz": "a7b401b1b880ddda728e6e6f573d7a6aaabca2317acc25e53696a38835ab9c0d",
+    "Flights/grid-2-0.npz": "4e8c54567198418cbc2b070ac3bc5f4ae2f4c3d1a1be5aee7965f71ce62aa6f3",
+    "Flights/grid-2-1.npz": "ae9b1bd0af1060b2c5b47e9daa5a07bc5d65511a126e95acb8b2028e0b74d69a",
+    "Flights/hard.npz": "356fb226abb7219d1e5cb1af3ff79779932081e1147fde0db9e36bed013b5dd5",
+    "Flights/jitter.npz": "835704b48fd3e00e4357a365ba38354f8e67e68186282167a580c5c74f8082ba",
+    "Flights/monitor.npz": "17bfcdc4789f997b1d47db11cd767c7d9b76dcac6c912dcc800c6cfcd41518d5",
+    "Flights/ordinary.npz": "b1d2556e95bc88326c12360bd72e34da403c9b7e9b3884fc5c27517982baa6bb",
+    "Flights/replication.npz": "2d5b1dc457f333b452ae045834111c7490a7b4395c120b287d5c2e08596df293",
+    "Flights/resolution.npz": "f6565618fd352de7b3e2e3f434435fc4046c7062f5ec9bb65044a40aa98fef6e",
+    "Flights/shift.npz": "eb51895526b63c80853646cf6c5506750307ae5fba72602f4517a15bc61f0440"
+  }
+}

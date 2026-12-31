@@ -1,0 +1,9 @@
+{
+  "approaches": 80,
+  "alteredWindPrefixes": 2800,
+  "matchedFrameRows": 1613315,
+  "initialWindows": 160,
+  "divergentObserverPairs": 80,
+  "nullExtensions": 160,
+  "changedPreviewPackets": 108000
+}

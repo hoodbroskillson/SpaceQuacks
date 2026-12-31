@@ -1,0 +1,865 @@
+{
+  "source": "a004d5f66e556970f1bb02c8d347dd636d863030f38e35d6be76e3f7dd0692f1",
+  "alphaDenominator": 4200,
+  "denominator": 100000000,
+  "description": "Outward integer endpoints for gain, loss, added interference, added missing. Each nontrivial marginal tail bracketed with exact integer arithmetic at adjacent numerators. Net subtracts opposing endpoints.",
+  "counts": [
+    "n",
+    "gain",
+    "loss",
+    "addedContacts",
+    "addedMissing"
+  ],
+  "bounds": [
+    "gainLo",
+    "gainHi",
+    "lossLo",
+    "lossHi",
+    "contactHi",
+    "missingHi"
+  ],
+  "checks": 210,
+  "distinctEvaluations": 198,
+  "comparisons": [
+    {
+      "group": "hard",
+      "pair": "Level-LateTrim",
+      "counts": [
+        8192,
+        2139,
+        52,
+        1,
+        0
+      ],
+      "bounds": [
+        24434621,
+        27836695,
+        372269,
+        1001921,
+        131903,
+        101790
+      ],
+      "net": [
+        23432700,
+        27464426
+      ],
+      "passes": true
+    },
+    {
+      "group": "hard",
+      "pair": "Level-RigLocal",
+      "counts": [
+        8192,
+        3638,
+        77,
+        0,
+        0
+      ],
+      "bounds": [
+        42491686,
+        46338283,
+        611459,
+        1372026,
+        101790,
+        101790
+      ],
+      "net": [
+        41119660,
+        45726824
+      ],
+      "passes": true
+    },
+    {
+      "group": "hard",
+      "pair": "Level-RigCheck",
+      "counts": [
+        8192,
+        3635,
+        78,
+        0,
+        0
+      ],
+      "bounds": [
+        42455263,
+        46301540,
+        621272,
+        1386588,
+        101790,
+        101790
+      ],
+      "net": [
+        41068675,
+        45680268
+      ],
+      "passes": true
+    },
+    {
+      "group": "hard",
+      "pair": "LateTrim-RigLocal",
+      "counts": [
+        8192,
+        1533,
+        59,
+        565,
+        0
+      ],
+      "bounds": [
+        17234695,
+        20257109,
+        437870,
+        1106898,
+        7926332,
+        101790
+      ],
+      "net": [
+        16127797,
+        19819239
+      ],
+      "passes": false
+    },
+    {
+      "group": "hard",
+      "pair": "Level-BeforeOnly",
+      "counts": [
+        8192,
+        130,
+        23,
+        0,
+        0
+      ],
+      "bounds": [
+        1148108,
+        2127503,
+        120246,
+        547741,
+        101790,
+        101790
+      ],
+      "net": [
+        600367,
+        2007257
+      ],
+      "passes": true
+    },
+    {
+      "group": "hard",
+      "pair": "Level-AfterOnly",
+      "counts": [
+        8192,
+        3976,
+        72,
+        0,
+        0
+      ],
+      "bounds": [
+        46602113,
+        50471242,
+        562634,
+        1298975,
+        101790,
+        101790
+      ],
+      "net": [
+        45303138,
+        49908608
+      ],
+      "passes": true
+    },
+    {
+      "group": "hard",
+      "pair": "LevelCheck-Level",
+      "counts": [
+        8192,
+        28,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        160380,
+        629271,
+        0,
+        101790,
+        101790,
+        101790
+      ],
+      "net": [
+        58590,
+        629271
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Level-LateTrim",
+      "counts": [
+        2048,
+        8,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        77175,
+        1134728,
+        0,
+        406537,
+        406537,
+        406537
+      ],
+      "net": [
+        -329362,
+        1134728
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Level-RigLocal",
+      "counts": [
+        2048,
+        18,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        330568,
+        1848878,
+        0,
+        406537,
+        406537,
+        406537
+      ],
+      "net": [
+        -75969,
+        1848878
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Level-RigCheck",
+      "counts": [
+        2048,
+        17,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        301737,
+        1780810,
+        0,
+        406537,
+        406537,
+        406537
+      ],
+      "net": [
+        -104800,
+        1780810
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "LateTrim-RigLocal",
+      "counts": [
+        2048,
+        10,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        119896,
+        1285187,
+        0,
+        406537,
+        406537,
+        406537
+      ],
+      "net": [
+        -286641,
+        1285187
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Level-BeforeOnly",
+      "counts": [
+        2048,
+        0,
+        1,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        406537,
+        11,
+        526665,
+        406537,
+        406537
+      ],
+      "net": [
+        -526665,
+        406526
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "Level-AfterOnly",
+      "counts": [
+        2048,
+        27,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        610305,
+        2441998,
+        0,
+        406537,
+        406537,
+        406537
+      ],
+      "net": [
+        203768,
+        2441998
+      ],
+      "passes": false
+    },
+    {
+      "group": "ordinary",
+      "pair": "LevelCheck-Level",
+      "counts": [
+        2048,
+        1,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        11,
+        526665,
+        0,
+        406537,
+        406537,
+        406537
+      ],
+      "net": [
+        -406526,
+        526665
+      ],
+      "passes": false
+    },
+    {
+      "group": "steady",
+      "pair": "Level-LateTrim",
+      "counts": [
+        1024,
+        201,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        15508138,
+        24258043,
+        0,
+        811421,
+        811421,
+        811421
+      ],
+      "net": [
+        14696717,
+        24258043
+      ],
+      "passes": false
+    },
+    {
+      "group": "steady",
+      "pair": "Level-RigLocal",
+      "counts": [
+        1024,
+        434,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        37019762,
+        47873008,
+        0,
+        811421,
+        811421,
+        811421
+      ],
+      "net": [
+        36208341,
+        47873008
+      ],
+      "passes": false
+    },
+    {
+      "group": "steady",
+      "pair": "Level-RigCheck",
+      "counts": [
+        1024,
+        434,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        37019762,
+        47873008,
+        0,
+        811421,
+        811421,
+        811421
+      ],
+      "net": [
+        36208341,
+        47873008
+      ],
+      "passes": false
+    },
+    {
+      "group": "steady",
+      "pair": "LateTrim-RigLocal",
+      "counts": [
+        1024,
+        233,
+        0,
+        62,
+        0
+      ],
+      "bounds": [
+        18367731,
+        27595806,
+        0,
+        811421,
+        9083336,
+        811421
+      ],
+      "net": [
+        17556310,
+        27595806
+      ],
+      "passes": false
+    },
+    {
+      "group": "steady",
+      "pair": "Level-BeforeOnly",
+      "counts": [
+        1024,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        811421,
+        0,
+        811421,
+        811421,
+        811421
+      ],
+      "net": [
+        -811421,
+        811421
+      ],
+      "passes": false
+    },
+    {
+      "group": "steady",
+      "pair": "Level-AfterOnly",
+      "counts": [
+        1024,
+        474,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        40845050,
+        51795011,
+        0,
+        811421,
+        811421,
+        811421
+      ],
+      "net": [
+        40033629,
+        51795011
+      ],
+      "passes": false
+    },
+    {
+      "group": "steady",
+      "pair": "LevelCheck-Level",
+      "counts": [
+        1024,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        811421,
+        0,
+        811421,
+        811421,
+        811421
+      ],
+      "net": [
+        -811421,
+        811421
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Level-LateTrim",
+      "counts": [
+        1024,
+        0,
+        214,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        811421,
+        16665138,
+        25618698,
+        811421,
+        811421
+      ],
+      "net": [
+        -25618698,
+        -15853717
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Level-RigLocal",
+      "counts": [
+        1024,
+        1,
+        374,
+        3,
+        0
+      ],
+      "bounds": [
+        23,
+        1050812,
+        31346753,
+        41925140,
+        1442182,
+        811421
+      ],
+      "net": [
+        -41925117,
+        -30295941
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Level-RigCheck",
+      "counts": [
+        1024,
+        1,
+        375,
+        3,
+        0
+      ],
+      "bounds": [
+        23,
+        1050812,
+        31440640,
+        42024934,
+        1442182,
+        811421
+      ],
+      "net": [
+        -42024911,
+        -30389828
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "LateTrim-RigLocal",
+      "counts": [
+        1024,
+        1,
+        160,
+        91,
+        0
+      ],
+      "bounds": [
+        23,
+        1050812,
+        11907638,
+        19918503,
+        12387848,
+        811421
+      ],
+      "net": [
+        -19918480,
+        -10856826
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Level-BeforeOnly",
+      "counts": [
+        1024,
+        18,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        662805,
+        3679628,
+        0,
+        811421,
+        811421,
+        811421
+      ],
+      "net": [
+        -148616,
+        3679628
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "Level-AfterOnly",
+      "counts": [
+        1024,
+        3,
+        426,
+        1,
+        0
+      ],
+      "bounds": [
+        11331,
+        1442182,
+        36258787,
+        47084528,
+        1050812,
+        811421
+      ],
+      "net": [
+        -47073197,
+        -34816605
+      ],
+      "passes": false
+    },
+    {
+      "group": "reversal",
+      "pair": "LevelCheck-Level",
+      "counts": [
+        1024,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bounds": [
+        0,
+        811421,
+        0,
+        811421,
+        811421,
+        811421
+      ],
+      "net": [
+        -811421,
+        811421
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Level-LateTrim",
+      "counts": [
+        1024,
+        165,
+        74,
+        13,
+        0
+      ],
+      "bounds": [
+        12342354,
+        20452059,
+        4708914,
+        10465322,
+        2991652,
+        811421
+      ],
+      "net": [
+        1877032,
+        15743145
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Level-RigLocal",
+      "counts": [
+        1024,
+        182,
+        107,
+        6,
+        0
+      ],
+      "bounds": [
+        13829849,
+        22256747,
+        7395476,
+        14167693,
+        1949046,
+        811421
+      ],
+      "net": [
+        -337844,
+        14861271
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Level-RigCheck",
+      "counts": [
+        1024,
+        185,
+        110,
+        7,
+        0
+      ],
+      "bounds": [
+        14093780,
+        22573797,
+        7645322,
+        14498722,
+        2106900,
+        811421
+      ],
+      "net": [
+        -404942,
+        14928475
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "LateTrim-RigLocal",
+      "counts": [
+        1024,
+        38,
+        54,
+        80,
+        0
+      ],
+      "bounds": [
+        1979133,
+        6228516,
+        3155759,
+        8147453,
+        11148091,
+        811421
+      ],
+      "net": [
+        -6168320,
+        3072757
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Level-BeforeOnly",
+      "counts": [
+        1024,
+        32,
+        10,
+        11,
+        0
+      ],
+      "bounds": [
+        1560453,
+        5486897,
+        240178,
+        2560070,
+        2705917,
+        811421
+      ],
+      "net": [
+        -999617,
+        5246719
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "Level-AfterOnly",
+      "counts": [
+        1024,
+        195,
+        118,
+        6,
+        0
+      ],
+      "bounds": [
+        14976462,
+        23627736,
+        8315328,
+        15377751,
+        1949046,
+        811421
+      ],
+      "net": [
+        -401289,
+        15312408
+      ],
+      "passes": false
+    },
+    {
+      "group": "fluid",
+      "pair": "LevelCheck-Level",
+      "counts": [
+        1024,
+        13,
+        3,
+        0,
+        0
+      ],
+      "bounds": [
+        386397,
+        2991652,
+        11331,
+        1442182,
+        811421,
+        811421
+      ],
+      "net": [
+        -1055785,
+        2980321
+      ],
+      "passes": false
+    }
+  ]
+}

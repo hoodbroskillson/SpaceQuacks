@@ -1,0 +1,52 @@
+{
+  "alignment": {
+    "averageDifference": 0.739334762096405,
+    "frames": 720,
+    "maxMeanAbsoluteDifference": 0.8631250262260437
+  },
+  "captionHash": "5476f3d0b46aef16fee85a4e54bf3dee6fd9e80ea3a15bb35bbefca03abd96b6",
+  "cueCount": 12,
+  "files": [
+    {
+      "audioHz": 48000,
+      "bytes": 22439391,
+      "decode": true,
+      "fastStart": true,
+      "file": "Five-Settings-X.mp4",
+      "frameRate": 30,
+      "frames": 720,
+      "height": 1350,
+      "integratedLUFS": -13.9,
+      "minimumLumaDeviation": 37.235923767089844,
+      "seconds": 24,
+      "sha256": "1c20d8eb9ea6034b63ea18fdad81757afe60d0c5aade3c3085508de2cc6230e7",
+      "truePeak": -1.2,
+      "width": 1080
+    },
+    {
+      "audioHz": 48000,
+      "bytes": 74452358,
+      "decode": true,
+      "fastStart": true,
+      "file": "Five-Settings-Master.mp4",
+      "frameRate": 60,
+      "frames": 1440,
+      "height": 2160,
+      "integratedLUFS": -13.9,
+      "minimumLumaDeviation": 37.199241638183594,
+      "seconds": 24,
+      "sha256": "79a5eb3d39e66704f09332b98657664657e422d64b98e2336118d8d11af63347",
+      "truePeak": -1.4,
+      "width": 1728
+    }
+  ],
+  "id": 7423,
+  "mix": "4c489f8a030c1133d2c664e799892ab2a9bc56e4ec17cff84151f5d75ae65146",
+  "records": "dee15dd4225d15db100911090ea5ea6c88c073fe4d903522c040235f28863b30",
+  "script": "4ecf3633861bf146ab1e04e0355c21916888078ba6557c58c109b3f1c7d671ec",
+  "shots": {
+    "Five-Settings-Cover.jpg": "5e8d8fb550868fddf3bb6d5b5a85fbc2f41a55a4db736e596697438276612649",
+    "Five-Settings-Deadline.jpg": "3f13d6f20357e31730f98953c995f194a50a702aa01c678f0c8e20a5a65dab8d",
+    "Five-Settings-Grid.jpg": "cc8e80497c02e9d58b481b1692f7cf930461024e40140e4166cd0dc736e92ea7"
+  }
+}

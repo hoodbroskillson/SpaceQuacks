@@ -1,0 +1,9 @@
+{
+  "examples": 24,
+  "flights": 306,
+  "clear": 230,
+  "intersections": 62,
+  "missed": 14,
+  "hingeFrames": 203554,
+  "maxDifference": 2.4657359487534336e-14
+}

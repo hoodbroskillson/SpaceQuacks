@@ -1,0 +1,58 @@
+1
+00:00:00,000 --> 00:00:02,030
+[Music. A virtual Microduck
+grips a joystick with its beak.]
+
+2
+00:00:02,040 --> 00:00:04,110
+[Its rocket descends toward
+the tower in normal wind.]
+
+3
+00:00:04,120 --> 00:00:06,390
+[Both rails take the load.
+The duck catches the rocket.]
+
+4
+00:00:06,400 --> 00:00:08,230
+[Same flight again.
+Watch the height drop.]
+
+5
+00:00:08,240 --> 00:00:09,990
+[At 5 metres, the steady wind
+reverses direction.]
+
+6
+00:00:10,000 --> 00:00:11,990
+[The duck senses the change
+from its own motion.]
+
+7
+00:00:12,000 --> 00:00:14,190
+[Six readings in 120 milliseconds.
+The beak moves the stick.]
+
+8
+00:00:14,200 --> 00:00:16,430
+[Early trim on the left.
+Reflex corrects on the right.]
+
+9
+00:00:16,440 --> 00:00:18,510
+[The second rail has a 0.75 s deadline.
+Only Reflex makes it.]
+
+10
+00:00:18,520 --> 00:00:19,990
+[Clang. 1.44 s versus 0.40 s.
+Reflex holds.]
+
+11
+00:00:20,000 --> 00:00:22,900
+[Reversals. 1,013 gained, 6 lost.
+Normal wind. 13 gained, 24 lost.]
+
+12
+00:00:22,910 --> 00:00:24,000
+[Chirp. The real duck is in the mail.]

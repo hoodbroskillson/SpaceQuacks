@@ -1,0 +1,133 @@
+{
+  "starts": 4096,
+  "approaches": 65536,
+  "trajectoryFrames": 48249686,
+  "reference": "a5afae2a5639111c743ad5019b480e82ceec330d17c5efbcb9233a425e8c43b3",
+  "maxMetricError": 2.420197375840871e-10,
+  "outcomes": {
+    "normal": {
+      "Mixed-Standard": [
+        60,
+        31,
+        18,
+        3987
+      ],
+      "Mixed-Level": [
+        69,
+        22,
+        53,
+        3952
+      ],
+      "Mixed-LateTrim": [
+        78,
+        13,
+        1089,
+        2916
+      ],
+      "Snapshot-Level": [
+        113,
+        3,
+        9,
+        3971
+      ],
+      "Tracking-Level": [
+        114,
+        12,
+        8,
+        3962
+      ],
+      "Tracking-Snapshot": [
+        108,
+        18,
+        8,
+        3962
+      ],
+      "Snapshot-Mixed": [
+        68,
+        48,
+        23,
+        3957
+      ],
+      "Tracking-Mixed": [
+        68,
+        58,
+        23,
+        3947
+      ],
+      "KeepUpdating-Snapshot": [
+        111,
+        346,
+        5,
+        3634
+      ],
+      "Tracking-StopUpdating": [
+        110,
+        16,
+        9,
+        3961
+      ]
+    },
+    "reversal": {
+      "Mixed-Standard": [
+        1958,
+        2,
+        859,
+        1277
+      ],
+      "Mixed-Level": [
+        1959,
+        1,
+        1110,
+        1026
+      ],
+      "Mixed-LateTrim": [
+        1905,
+        55,
+        309,
+        1827
+      ],
+      "Snapshot-Level": [
+        2550,
+        0,
+        519,
+        1027
+      ],
+      "Tracking-Level": [
+        2650,
+        0,
+        419,
+        1027
+      ],
+      "Tracking-Snapshot": [
+        2510,
+        140,
+        40,
+        1406
+      ],
+      "Snapshot-Mixed": [
+        1942,
+        608,
+        18,
+        1528
+      ],
+      "Tracking-Mixed": [
+        1957,
+        693,
+        3,
+        1443
+      ],
+      "KeepUpdating-Snapshot": [
+        2475,
+        215,
+        75,
+        1331
+      ],
+      "Tracking-StopUpdating": [
+        2571,
+        79,
+        61,
+        1385
+      ]
+    }
+  }
+}

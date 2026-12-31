@@ -1,0 +1,47 @@
+.bookWrap{max-width:1260px}.bookWrap .intro{max-width:89ch;margin-bottom:24px}
+.bookTabs,.bookSwitch{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bookTabs{margin:18px 0 12px}.bookTabs select{font:600 16px Bar;background:#1c242e;color:#f8f9f9;min-width:246px;max-width:100%;padding:0 10px;border:1px solid #414d5b;border-radius:7px;height:40px}
+.bookTabs .ghost{height:40px;font-size:15px}.bookSwitch{background:#0a1016;border:1px solid #3b4553;border-radius:8px;padding:3px;gap:3px}
+.bookSwitch button{font:600 15px Bar;border-radius:5px;padding:7px 13px;color:#acb9c9}
+.bookSwitch button[aria-pressed=true]{background:#34404b;color:#fff}
+.bookSwitch #flippedWind[aria-pressed=true]{background:#502d29;color:#ffaf94}
+@media(max-width:670px){.bookTabs{gap:8px}.bookTabs select{width:100%;min-width:0}.bookTabs .ghost,.bookSwitch button{font-size:13px;padding:5px 10px}.bookTabs .ghost{height:34px}.bookSwitch{gap:0;padding:2px}} 
+@media(max-width:380px){.bookTabs .ghost,.bookSwitch button{font-size:12px;padding:6px}.bookTabs{gap:4px}}
+.logLayout{display:grid;grid-template-columns:minmax(0,1.86fr) minmax(348px,1fr);gap:20px}
+.page .logMap,.page .logRead{padding:23px 25px}
+.totals,.logTotal,.bookKey,.bookKey button,.bookPicker,.bookPicker button,.logRead .buttons,.logResult,.bookPicker label{display:flex;align-items:center}
+.totals{gap:40px;margin-bottom:21px}.logTotal{gap:12px;flex-wrap:wrap;align-items:baseline}
+.logTotal span,.logTotal em,.bookKey button{color:#a8b6c5;font:600 14px Bar}
+.logTotal strong{font:700 30px Bar;letter-spacing:-.8px;color:var(--ink)}
+.logTotal em{font:500 13px Mono}
+.mosaic{position:relative;isolation:isolate}
+#skygrid{width:100%;height:auto;display:block;cursor:crosshair}
+#crosshair{pointer-events:none;position:absolute;border:2px solid #fff;box-shadow:0 0 0 2px #05080d,0 0 8px 2px #000a;width:17px;height:17px;transform:translate(-50%,-50%);border-radius:4px}
+.bookKey{margin-top:14px;justify-content:space-between;gap:4px;flex-wrap:wrap}
+.bookKey button{gap:6px;padding:6px 4px;border-radius:5px}
+.bookKey button:first-child{padding-left:0}.bookKey button i{width:9px;height:9px;border-radius:2px;background:var(--dot)}
+.bookKey button b{font-weight:700;color:#e5ecf1}.bookKey button:hover,.bookKey button[aria-pressed=true]{background:#303842;color:white}
+.mapHelp{margin:8px 0 0}.logRead{display:flex;flex-direction:column}
+.bookPicker{justify-content:space-between}.bookPicker button{width:38px;height:38px;justify-content:center;border:1px solid #46505d;border-radius:7px}
+#prevPair svg{transform:rotate(180deg)}.bookPicker svg{width:19px;height:19px}.bookPicker label{gap:4px;color:#768397;font:600 19px Mono}
+#pairNo{font:600 21px Mono;background:none;border:none;color:#f2f6fc;width:5.6ch;padding:0;text-align:center;letter-spacing:.025em}
+.logResult{font:700 30px Bar;letter-spacing:-.6px;margin:22px 0 7px}
+#miniBars table{min-width:0;table-layout:fixed;width:100%;font:500 15px Mono}
+#miniBars th,#miniBars td{color:#e0e6ed;padding:13px 1px;border-bottom:1px solid #303843;text-align:right}
+#miniBars th{font:600 15px Bar;color:#b5becd}#miniBars th:first-child{text-align:left;width:32%}
+#miniBars small{color:#8290a2}#miniBars .red{color:var(--red,#ff8267)}
+#miniBars .tagRow td{font:600 14px Bar;padding-bottom:12px}#miniBars .tagRow>*{border-bottom:0}
+.logRead .buttons{margin-top:auto;gap:9px}.logRead .gold{flex:1;justify-content:center}
+.logRead .ghost{width:45px;padding:0;justify-content:center}#bookNote{margin:10px 0 20px}
+.bookFindings{margin:32px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.bookFindings article{border-top:1px solid #34404d;padding-top:19px}
+.bookFindings h3{margin:11px 0 8px;font-size:22px}.bookFindings p{margin:0;font-size:15px}
+#backBook{height:35px;padding:0 14px;font-size:14px}
+.pilot select:disabled{cursor:default}
+@media(max-width:1140px){.logLayout{grid-template-columns:minmax(0,1.7fr) minmax(312px,1fr);gap:15px}.page .logMap,.page .logRead{padding:19px 18px}.totals{gap:20px}.logTotal{gap:6px}.bookKey button{font-size:13px}.bookFindings{gap:20px}}
+@media(min-width:901px) and (max-width:1060px){header nav{gap:12px}nav button{font-size:14px}}
+@media(max-width:865px){.logLayout{grid-template-columns:100%}.logRead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);column-gap:26px}.bookPicker,.logResult,#bookNote,.logRead .buttons{grid-column:1}#miniBars{grid-column:2;grid-row:1/5}.bookFindings{grid-template-columns:1fr}.logMap .totals{justify-content:space-between}.mapHelp{display:none}}
+@media(max-width:600px){.bookWrap{width:92%;padding-top:22px}.bookWrap h1{font-size:31px}.bookWrap .headrow .ghost{display:flex;font-size:13px;height:34px;padding:0 11px}.bookWrap .intro{font-size:15px;margin:11px 0 18px}.logRead{display:flex}.page .logMap,.page .logRead{padding:16px}.logTotal{display:grid;grid-template-columns:1fr 1fr;gap:5px;align-items:center}.logTotal span{grid-column:span 2}.logTotal strong{font-size:22px}.logTotal em{font-size:11px}.totals{margin-bottom:12px;gap:12px}.logResult{margin:14px 0 5px;font-size:23px}.bookKey{display:grid;grid-template-columns:1fr 1fr;gap:4px}.bookKey button{justify-content:flex-start;font-size:13px;padding-left:0}#miniBars th,#miniBars td{padding:9px 0}.bookKey button:nth-child(2n){justify-content:end}.logRead .buttons{margin:0}#backBook{font-size:12px;padding:0 10px}.bookPicker button{width:42px;height:36px}}
+@media(max-width:460px){header nav{margin:0;gap:7px}header nav button{font-size:13px}}
+@media(max-width:369px){header nav{gap:3px}header nav button{font-size:11.6px}.page .logMap{padding:12px}.bookKey button{font-size:12px;gap:5px}}
+@media(max-height:560px) and (orientation:landscape) and (max-width:900px){header nav{gap:10px}header nav button{font-size:12px}}

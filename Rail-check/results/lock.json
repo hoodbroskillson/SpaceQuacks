@@ -1,0 +1,15 @@
+{
+  "Evidence/Storm/Cradle/Approach/hard.npz": "d4cbba38167ffbabbd5cdd36681e071ea44ddc57263b0eaa98e214367aa6694f",
+  "Evidence/Storm/Cradle/Gust/normal.npz": "0c078b5a19c4d0a9480855cfe5eaea7f52e921007e99ad6adbdd7dec19b0136c",
+  "Evidence/Storm/Cradle/Gust/reversal.npz": "e96066da37b465f4525ee45441fc17f24760f7cfc0b3abdd0e04580dee78c929",
+  "Evidence/Storm/Cradle/Level/hard.npz": "f94fdeed2c9cc564fede44943312465f9b5b77566a57ad1c04125b675c0cb208",
+  "Evidence/Storm/Cradle/Reflex/normal.npz": "25c5a757bf5a116fb6e83910b834498e72e86edf318496c80a1a1ae861066e25",
+  "Evidence/Storm/Cradle/Reflex/reversal.npz": "61e33b5fc3674d7ce7c5606d85dddb8a183dca611ae2f559ada17f162e623cf0",
+  "Evidence/Storm/Cradle/hard.npz": "86a18e8898c9b0e8e3b66b5d90d87807ab0d38c9a22d3fdca7cc8dad71ff84a7",
+  "Rail-check/plan.json": "78007f57ac30f934e29dd03edb36fdf8eab3790fbd7cf44ef8f1d884711b9bbd",
+  "Rail-check/replay.py": "83a10e443fffa76785d8037a933bae516bb1bc8f5a04622c63300f7b0dd9ff09",
+  "research/cradle.hpp": "878f92c9700c5169f1073b6dbd9ea622617406902bdbd62bf7c53f6c47ed9e2c",
+  "research/cradle.xml": "c53f94bfcf976ebf59bfc9e334faf1e9c264eae144631a5cef8b640d00222754",
+  "research/cradle_build.py": "0cf7e5db71ca23873394760289ead0ab7ffe99a8ccb79e640e82b6e59876b866",
+  "research/cradle_engine.py": "d8c63ac389f239aaaf9958659c3b4296e0a8260e280f428db256db5aa797ea98"
+}

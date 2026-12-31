@@ -1,0 +1,23 @@
+{
+  "objective": "Can earlier use of measured steady push remove the two-pin failure? Prospective simulator-only follow-up after seeing the previous rail studies. Prior numbers stay fixed.",
+  "primary": "Level vs LateTrim, hard. Same parent, 14 parameters, data, reward, search noise, selection and search budget. One can correct before the 5 m trigger. The other fits its 14 weights to the final approach alone. Their basis functions and resulting flight times differ.",
+  "scope": "The changing wind begins relative to each pilot's 5 m crossing. Course, relative forcing, upstream packets and absolute steering schedule are shared. Location-dependent wake and trigger time can differ. The early adjustment cannot see a forecast before the trigger.",
+  "schedule": "Two evolutionary searches. Seed 940500, 60 rounds x 16 siblings x 40 shared conditions. 512 validation courses at 11 checkpoints, pick minimum cost. No test-dependent selection.",
+  "trainingProvenance": "The early search ran before the panel was locked, after a development probe of 96 synthetic hard cases on seed 940025. The after-only comparator was added to test a rival explanation. Rerun both searches and check all steps.",
+  "pilots": ["RigLocal", "RigCheck", "Level", "LateTrim", "BeforeOnly", "AfterOnly", "LevelCheck"],
+  "ablations": "BeforeOnly and AfterOnly suppress the other interval of Level without retraining. LevelCheck transfers the existing rail forecast weights and cross-check. RigCheck is its parent. All keep the baseline 1.70 s clock, including the LateTrim control.",
+  "groups": {
+    "hard": [950000,128,64],
+    "ordinary": [951000,32,64],
+    "steady": [950000,16,64],
+    "reversal": [950000,16,64],
+    "fluid": [952000,64,16]
+  },
+  "diagnostics": "steady repeats the first 1024 hard cases without the changing field or preview. reversal repeats them with an additional unreported disturbance of minus twice the steady push in the incoming field at the 5 m threshold. These are sensitivity checks. fluid uses a new independent 32 x 32 periodic two-dimensional Navier-Stokes input. No pooling across tests.",
+  "settings": "All attempts count. Success requires continuous approach clearance (no overlap, uncertain interval or absent handoff) plus a nominal two-rail hold. For the first 512 hard courses rerun all five settings. Count intersections, uncertain intervals and forbidden loaded contact together. A separate loss includes no handoff or an approach abort.",
+  "externalClock": "On all 8192 hard histories repeat the three local-only pilots RigLocal, Level and LateTrim with the environmental wind release fixed to RigLocal's 5 m crossing frame, without giving the controllers access to the time. Diagnostic only. Verify exact equality for the two unchanged triggers. No additional confidence claim.",
+  "alpha": 0.05,
+  "margin": 0.005,
+  "comparisons": [["Level","LateTrim"],["Level","RigLocal"],["Level","RigCheck"],["LateTrim","RigLocal"],["Level","BeforeOnly"],["Level","AfterOnly"],["LevelCheck","Level"]],
+  "family": "All 35 comparisons share a family with 6 exact one-sided marginal binomial tails each. Require the lower net advantage to exceed 0.5 points, plus upper bounds of at most 0.5 points on new interference and new failures to reach handoff. No monitoring, extension or replacement of test seeds."
+}

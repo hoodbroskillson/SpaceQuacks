@@ -1,0 +1,32 @@
+[
+  {
+    "file": "Six-Readings-X.mp4",
+    "bytes": 23212743,
+    "sha256": "26d562f60b3121c9440a8179c5f9027330bc9457a0be65e5ff6cf05bb4fe59cd",
+    "width": 1080,
+    "height": 1350,
+    "frames": 720,
+    "frameRate": 30,
+    "audioHz": 48000,
+    "seconds": 24,
+    "integratedLUFS": -13.9,
+    "truePeak": -1.2,
+    "fastStart": true,
+    "decode": true
+  },
+  {
+    "file": "Six-Readings-Master.mp4",
+    "bytes": 77277052,
+    "sha256": "9cf568e9b6522ec1708e3f7f9551ac699e34a669d1339954e842ba219456bbdd",
+    "width": 1728,
+    "height": 2160,
+    "frames": 1440,
+    "frameRate": 60,
+    "audioHz": 48000,
+    "seconds": 24,
+    "integratedLUFS": -13.9,
+    "truePeak": -1.4,
+    "fastStart": true,
+    "decode": true
+  }
+]

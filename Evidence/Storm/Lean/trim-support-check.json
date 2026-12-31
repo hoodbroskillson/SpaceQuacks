@@ -1,0 +1,10 @@
+{
+  "course": 142,
+  "runs": 10,
+  "integrationSteps": 12960,
+  "peakAndMinimumLoadMaxError": 1.4988010832439613e-15,
+  "comparedRenderPoses": 360,
+  "projections": "e5eab5c5f03c6bb92efce867491b17d71da356b9607714a48f56c74adf307b89",
+  "input": "f94fdeed2c9cc564fede44943312465f9b5b77566a57ad1c04125b675c0cb208",
+  "model": "c53f94bfcf976ebf59bfc9e334faf1e9c264eae144631a5cef8b640d00222754"
+}

@@ -1,0 +1,402 @@
+{
+  "normal": {
+    "n": 65536,
+    "pilots": {
+      "Early": {
+        "used": 0,
+        "held": 63671,
+        "gained": 0,
+        "lost": 0,
+        "interferences": 13,
+        "added": 0,
+        "missing": 72
+      },
+      "Pulse": {
+        "used": 65464,
+        "held": 63589,
+        "gained": 186,
+        "lost": 268,
+        "interferences": 33,
+        "added": 24,
+        "missing": 72
+      },
+      "strength only": {
+        "used": 14810,
+        "held": 63589,
+        "gained": 93,
+        "lost": 175,
+        "interferences": 33,
+        "added": 24,
+        "missing": 72
+      },
+      "side limit only": {
+        "used": 65176,
+        "held": 63626,
+        "gained": 183,
+        "lost": 228,
+        "interferences": 13,
+        "added": 4,
+        "missing": 72
+      },
+      "Reflex": {
+        "used": 14522,
+        "held": 63626,
+        "gained": 90,
+        "lost": 135,
+        "interferences": 13,
+        "added": 4,
+        "missing": 72
+      }
+    }
+  },
+  "reversal": {
+    "n": 65536,
+    "pilots": {
+      "Early": {
+        "used": 0,
+        "held": 16457,
+        "gained": 0,
+        "lost": 0,
+        "interferences": 124,
+        "added": 0,
+        "missing": 72
+      },
+      "Pulse": {
+        "used": 65464,
+        "held": 33128,
+        "gained": 16835,
+        "lost": 164,
+        "interferences": 6534,
+        "added": 6428,
+        "missing": 72
+      },
+      "strength only": {
+        "used": 63234,
+        "held": 33101,
+        "gained": 16805,
+        "lost": 161,
+        "interferences": 6534,
+        "added": 6428,
+        "missing": 72
+      },
+      "side limit only": {
+        "used": 27179,
+        "held": 24211,
+        "gained": 7803,
+        "lost": 49,
+        "interferences": 141,
+        "added": 29,
+        "missing": 72
+      },
+      "Reflex": {
+        "used": 24949,
+        "held": 24184,
+        "gained": 7773,
+        "lost": 46,
+        "interferences": 141,
+        "added": 29,
+        "missing": 72
+      }
+    }
+  },
+  "first-fluid": {
+    "n": 1024,
+    "pilots": {
+      "Early": {
+        "used": 0,
+        "held": 347,
+        "gained": 0,
+        "lost": 0,
+        "interferences": 53,
+        "added": 0,
+        "missing": 3
+      },
+      "Pulse": {
+        "used": 1021,
+        "held": 241,
+        "gained": 72,
+        "lost": 178,
+        "interferences": 422,
+        "added": 377,
+        "missing": 3
+      },
+      "strength only": {
+        "used": 987,
+        "held": 241,
+        "gained": 72,
+        "lost": 178,
+        "interferences": 422,
+        "added": 377,
+        "missing": 3
+      },
+      "side limit only": {
+        "used": 358,
+        "held": 359,
+        "gained": 36,
+        "lost": 24,
+        "interferences": 55,
+        "added": 6,
+        "missing": 3
+      },
+      "Reflex": {
+        "used": 324,
+        "held": 359,
+        "gained": 36,
+        "lost": 24,
+        "interferences": 55,
+        "added": 6,
+        "missing": 3
+      }
+    }
+  },
+  "first-late": {
+    "n": 2048,
+    "pilots": {
+      "Early": {
+        "used": 0,
+        "held": 1208,
+        "gained": 0,
+        "lost": 0,
+        "interferences": 1,
+        "added": 0,
+        "missing": 2
+      },
+      "Pulse": {
+        "used": 2046,
+        "held": 1205,
+        "gained": 25,
+        "lost": 28,
+        "interferences": 2,
+        "added": 1,
+        "missing": 2
+      },
+      "strength only": {
+        "used": 418,
+        "held": 1205,
+        "gained": 15,
+        "lost": 18,
+        "interferences": 2,
+        "added": 1,
+        "missing": 2
+      },
+      "side limit only": {
+        "used": 2035,
+        "held": 1203,
+        "gained": 23,
+        "lost": 28,
+        "interferences": 1,
+        "added": 0,
+        "missing": 2
+      },
+      "Reflex": {
+        "used": 407,
+        "held": 1203,
+        "gained": 13,
+        "lost": 18,
+        "interferences": 1,
+        "added": 0,
+        "missing": 2
+      }
+    }
+  },
+  "first-turned": {
+    "n": 2048,
+    "pilots": {
+      "Early": {
+        "used": 0,
+        "held": 904,
+        "gained": 0,
+        "lost": 0,
+        "interferences": 3,
+        "added": 0,
+        "missing": 1
+      },
+      "Pulse": {
+        "used": 2047,
+        "held": 1514,
+        "gained": 619,
+        "lost": 9,
+        "interferences": 66,
+        "added": 64,
+        "missing": 1
+      },
+      "strength only": {
+        "used": 1911,
+        "held": 1513,
+        "gained": 618,
+        "lost": 9,
+        "interferences": 66,
+        "added": 64,
+        "missing": 1
+      },
+      "side limit only": {
+        "used": 1341,
+        "held": 1240,
+        "gained": 339,
+        "lost": 3,
+        "interferences": 3,
+        "added": 1,
+        "missing": 1
+      },
+      "Reflex": {
+        "used": 1205,
+        "held": 1239,
+        "gained": 338,
+        "lost": 3,
+        "interferences": 3,
+        "added": 1,
+        "missing": 1
+      }
+    }
+  },
+  "first-ordinary": {
+    "n": 2048,
+    "pilots": {
+      "Early": {
+        "used": 0,
+        "held": 2048,
+        "gained": 0,
+        "lost": 0,
+        "interferences": 0,
+        "added": 0,
+        "missing": 0
+      },
+      "Pulse": {
+        "used": 2048,
+        "held": 2047,
+        "gained": 0,
+        "lost": 1,
+        "interferences": 0,
+        "added": 0,
+        "missing": 0
+      },
+      "strength only": {
+        "used": 177,
+        "held": 2047,
+        "gained": 0,
+        "lost": 1,
+        "interferences": 0,
+        "added": 0,
+        "missing": 0
+      },
+      "side limit only": {
+        "used": 2048,
+        "held": 2047,
+        "gained": 0,
+        "lost": 1,
+        "interferences": 0,
+        "added": 0,
+        "missing": 0
+      },
+      "Reflex": {
+        "used": 177,
+        "held": 2047,
+        "gained": 0,
+        "lost": 1,
+        "interferences": 0,
+        "added": 0,
+        "missing": 0
+      }
+    }
+  },
+  "first-normal": {
+    "n": 8192,
+    "pilots": {
+      "Early": {
+        "used": 0,
+        "held": 7973,
+        "gained": 0,
+        "lost": 0,
+        "interferences": 2,
+        "added": 0,
+        "missing": 7
+      },
+      "Pulse": {
+        "used": 8185,
+        "held": 7947,
+        "gained": 20,
+        "lost": 46,
+        "interferences": 4,
+        "added": 2,
+        "missing": 7
+      },
+      "strength only": {
+        "used": 1854,
+        "held": 7958,
+        "gained": 14,
+        "lost": 29,
+        "interferences": 4,
+        "added": 2,
+        "missing": 7
+      },
+      "side limit only": {
+        "used": 8150,
+        "held": 7951,
+        "gained": 19,
+        "lost": 41,
+        "interferences": 4,
+        "added": 2,
+        "missing": 7
+      },
+      "Reflex": {
+        "used": 1819,
+        "held": 7962,
+        "gained": 13,
+        "lost": 24,
+        "interferences": 4,
+        "added": 2,
+        "missing": 7
+      }
+    }
+  },
+  "first-reversal": {
+    "n": 8192,
+    "pilots": {
+      "Early": {
+        "used": 0,
+        "held": 2023,
+        "gained": 0,
+        "lost": 0,
+        "interferences": 17,
+        "added": 0,
+        "missing": 7
+      },
+      "Pulse": {
+        "used": 8185,
+        "held": 4224,
+        "gained": 2220,
+        "lost": 19,
+        "interferences": 788,
+        "added": 772,
+        "missing": 7
+      },
+      "strength only": {
+        "used": 7906,
+        "held": 4218,
+        "gained": 2214,
+        "lost": 19,
+        "interferences": 788,
+        "added": 772,
+        "missing": 7
+      },
+      "side limit only": {
+        "used": 3403,
+        "held": 3036,
+        "gained": 1019,
+        "lost": 6,
+        "interferences": 20,
+        "added": 3,
+        "missing": 7
+      },
+      "Reflex": {
+        "used": 3124,
+        "held": 3030,
+        "gained": 1013,
+        "lost": 6,
+        "interferences": 20,
+        "added": 3,
+        "missing": 7
+      }
+    }
+  }
+}

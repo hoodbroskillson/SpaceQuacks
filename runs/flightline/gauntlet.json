@@ -1,0 +1,36 @@
+{
+  "seed": 510982114,
+  "pilot_sha256": "2c001b58fe942646b2077ae4d0ad40f2a5422668021d6b3fbf69b10522c5331e",
+  "tests": {
+    "three": {
+      "n": 1024,
+      "fixed_caught": 67,
+      "planned": 3,
+      "caught": 1024,
+      "events": 3072,
+      "inferred": 3058,
+      "median_seconds": 0.2,
+      "median_miss_m": 0.016126
+    },
+    "eight": {
+      "n": 1024,
+      "fixed_caught": 16,
+      "planned": 8,
+      "caught": 1024,
+      "events": 8192,
+      "inferred": 7135,
+      "median_seconds": 0.12,
+      "median_miss_m": 0.018361
+    },
+    "forty": {
+      "n": 1024,
+      "fixed_caught": 10,
+      "planned": 40,
+      "caught": 1024,
+      "events": 40960,
+      "inferred": 29927,
+      "median_seconds": 0.06,
+      "median_miss_m": 0.028929
+    }
+  }
+}

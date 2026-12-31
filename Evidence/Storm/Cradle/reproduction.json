@@ -1,0 +1,58 @@
+{
+  "freeze": "63a96ca6d192df96eba0a0af167d02464616069345d0c2abe9f71fdee812dbee",
+  "workers": 12,
+  "training": {
+    "Local": {
+      "seed": 810000,
+      "candidates": 30720,
+      "selection": 4608,
+      "sha256": "6c50cb66f7d617234e1e35f580a3fde6d2317f4dc9416ed8b2b8cf5e7006941c"
+    },
+    "Crosscheck": {
+      "seed": 811000,
+      "candidates": 30720,
+      "selection": 4608,
+      "sha256": "cda28db7ff1febdf6224af6ce87527a760891dd8931e0f17cb87703eff676123"
+    },
+    "Forecast": {
+      "seed": 812000,
+      "candidates": 30720,
+      "selection": 4608,
+      "sha256": "9d464b0254d30ec16da53bdb3117fc3bf402c995f35b63d32984984efd26ab50"
+    }
+  },
+  "replay": {
+    "ordinary": {
+      "approaches": 2048,
+      "flights": 28672,
+      "settings": 143360,
+      "integrated": 143360,
+      "identical": [
+        "game",
+        "contact",
+        "hand",
+        "digest",
+        "arms",
+        "modes",
+        "fields",
+        "polarity"
+      ]
+    },
+    "hard": {
+      "approaches": 2048,
+      "flights": 28672,
+      "settings": 143360,
+      "integrated": 143280,
+      "identical": [
+        "game",
+        "contact",
+        "hand",
+        "digest",
+        "arms",
+        "modes",
+        "fields",
+        "polarity"
+      ]
+    }
+  }
+}

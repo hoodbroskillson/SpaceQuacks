@@ -1,0 +1,10 @@
+{
+  "equilibriumVariants": 5,
+  "mirroredDrops": 10,
+  "independentFrames": 1800,
+  "maxSymmetryError": 1.6669998714746725e-13,
+  "maxPoseError": 2.2881696537524476e-13,
+  "failureExamples": 25,
+  "bridgeReplays": 48,
+  "workerAgreement": true
+}

@@ -1,0 +1,85 @@
+{
+  "starts": 8192,
+  "approaches": 98304,
+  "trajectoryFrames": 72418959,
+  "reference": "fecaebeddae681a7b53b8c109a4481afc423cc9a59d7d5eb969da9a95df932c9",
+  "maxMetricError": 2.6171891043258455e-10,
+  "outcomes": {
+    "normal": {
+      "Reflex-Level": [
+        206,
+        24,
+        13,
+        7949
+      ],
+      "Reflex-Mixed": [
+        149,
+        81,
+        61,
+        7901
+      ],
+      "Reflex-Snapshot": [
+        209,
+        21,
+        13,
+        7949
+      ],
+      "Reflex-Pulse": [
+        223,
+        7,
+        22,
+        7940
+      ],
+      "Reflex-Careful": [
+        208,
+        22,
+        15,
+        7947
+      ],
+      "Careful-Pulse": [
+        211,
+        12,
+        34,
+        7935
+      ]
+    },
+    "reversal": {
+      "Reflex-Level": [
+        5156,
+        6,
+        1013,
+        2017
+      ],
+      "Reflex-Mixed": [
+        3907,
+        1255,
+        48,
+        2982
+      ],
+      "Reflex-Snapshot": [
+        4729,
+        433,
+        421,
+        2609
+      ],
+      "Reflex-Pulse": [
+        3955,
+        1207,
+        13,
+        3017
+      ],
+      "Reflex-Careful": [
+        4825,
+        337,
+        497,
+        2533
+      ],
+      "Careful-Pulse": [
+        3880,
+        1442,
+        88,
+        2782
+      ]
+    }
+  }
+}

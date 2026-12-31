@@ -1,0 +1,746 @@
+{
+  "note": "Post-hoc geometric sensitivity only. No change to frozen holds. Same poses and handoffs, with closing arm boxes before the drop. No force model during closing.",
+  "labels": [
+    "status",
+    "witnessS",
+    "vehicle",
+    "obstacle",
+    "gap",
+    "lowerBound",
+    "intervals",
+    "depth",
+    "handoffS"
+  ],
+  "film": {
+    "1962": {
+      "normal RigForecast": {
+        "approach": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.02583207621850287,
+          "intervals": 728.0,
+          "depth": 0.0,
+          "handoffS": 14.542137147174213
+        },
+        "previousAnimation": {
+          "status": 1.0,
+          "witnessS": 11.919687499999998,
+          "vehicle": 1.0,
+          "obstacle": 7.0,
+          "gap": -0.00013615730683458338,
+          "lowerBound": 0.0,
+          "intervals": 610.0,
+          "depth": 6.0,
+          "handoffS": 14.542137147174213
+        }
+      },
+      "normal RigCheck": {
+        "approach": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.021140271187566527,
+          "intervals": 715.0,
+          "depth": 0.0,
+          "handoffS": 14.299807850076327
+        },
+        "previousAnimation": {
+          "status": 1.0,
+          "witnessS": 12.434999999999999,
+          "vehicle": 1.0,
+          "obstacle": 7.0,
+          "gap": -0.0006720609033026292,
+          "lowerBound": 0.0,
+          "intervals": 630.0,
+          "depth": 3.0,
+          "handoffS": 14.299807850076327
+        }
+      },
+      "reversed RigForecast": {
+        "approach": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.011015538188431368,
+          "intervals": 703.0,
+          "depth": 0.0,
+          "handoffS": 14.040356517881948
+        },
+        "previousAnimation": {
+          "status": 1.0,
+          "witnessS": 12.0175,
+          "vehicle": 1.0,
+          "obstacle": 5.0,
+          "gap": -0.009952731524053071,
+          "lowerBound": 0.0,
+          "intervals": 609.0,
+          "depth": 4.0,
+          "handoffS": 14.040356517881948
+        }
+      },
+      "reversed RigCheck": {
+        "approach": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.02468095252700145,
+          "intervals": 713.0,
+          "depth": 0.0,
+          "handoffS": 14.247648256035523
+        },
+        "previousAnimation": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.026851861073745324,
+          "intervals": 713.0,
+          "depth": 0.0,
+          "handoffS": 14.247648256035523
+        }
+      }
+    },
+    "3967": {
+      "normal Bypass": {
+        "approach": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.02472989373448755,
+          "intervals": 710.0,
+          "depth": 0.0,
+          "handoffS": 14.185708434789804
+        },
+        "previousAnimation": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.026597147435128445,
+          "intervals": 710.0,
+          "depth": 0.0,
+          "handoffS": 14.185708434789804
+        }
+      },
+      "normal RigCheck": {
+        "approach": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.02472989373448755,
+          "intervals": 710.0,
+          "depth": 0.0,
+          "handoffS": 14.185708434789804
+        },
+        "previousAnimation": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.026597147435128445,
+          "intervals": 710.0,
+          "depth": 0.0,
+          "handoffS": 14.185708434789804
+        }
+      },
+      "reversed Bypass": {
+        "approach": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.019096849613917003,
+          "intervals": 708.0,
+          "depth": 0.0,
+          "handoffS": 14.14483200378802
+        },
+        "previousAnimation": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.02164628399671431,
+          "intervals": 708.0,
+          "depth": 0.0,
+          "handoffS": 14.14483200378802
+        }
+      },
+      "reversed RigCheck": {
+        "approach": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.02208535379351446,
+          "intervals": 709.0,
+          "depth": 0.0,
+          "handoffS": 14.165441712738275
+        },
+        "previousAnimation": {
+          "status": 0.0,
+          "witnessS": 0.0,
+          "vehicle": 0.0,
+          "obstacle": 0.0,
+          "gap": 0.0,
+          "lowerBound": 0.02428793759892206,
+          "intervals": 709.0,
+          "depth": 0.0,
+          "handoffS": 14.165441712738275
+        }
+      }
+    }
+  },
+  "panels": {
+    "hard": {
+      "A": {
+        "normal": {
+          "n": 2048,
+          "clear": 1307,
+          "overlap": 740,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 609,
+          "heldAndClear": 597,
+          "excludedHolds": 12,
+          "firstExcluded": 58,
+          "minBoundAmongClearHolds": 0.0003451968013950864
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1307,
+          "overlap": 740,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 609,
+          "heldAndClear": 597,
+          "excludedHolds": 12,
+          "firstExcluded": 58,
+          "minBoundAmongClearHolds": 0.0003451968013950864
+        }
+      },
+      "C": {
+        "normal": {
+          "n": 2048,
+          "clear": 1107,
+          "overlap": 940,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 551,
+          "heldAndClear": 516,
+          "excludedHolds": 35,
+          "firstExcluded": 22,
+          "minBoundAmongClearHolds": 2.3394405325604115e-05
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1101,
+          "overlap": 946,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 473,
+          "heldAndClear": 434,
+          "excludedHolds": 39,
+          "firstExcluded": 22,
+          "minBoundAmongClearHolds": 6.72189932133769e-05
+        }
+      },
+      "F": {
+        "normal": {
+          "n": 2048,
+          "clear": 1175,
+          "overlap": 872,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 566,
+          "heldAndClear": 541,
+          "excludedHolds": 25,
+          "firstExcluded": 22,
+          "minBoundAmongClearHolds": 0.0001258552536806292
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1151,
+          "overlap": 896,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 500,
+          "heldAndClear": 474,
+          "excludedHolds": 26,
+          "firstExcluded": 22,
+          "minBoundAmongClearHolds": 6.72189932133769e-05
+        }
+      },
+      "Watch": {
+        "normal": {
+          "n": 2048,
+          "clear": 1177,
+          "overlap": 870,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 566,
+          "heldAndClear": 539,
+          "excludedHolds": 27,
+          "firstExcluded": 22,
+          "minBoundAmongClearHolds": 0.0007670476660572126
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1307,
+          "overlap": 740,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 609,
+          "heldAndClear": 597,
+          "excludedHolds": 12,
+          "firstExcluded": 58,
+          "minBoundAmongClearHolds": 0.0003451968013950864
+        }
+      },
+      "RigLocal": {
+        "normal": {
+          "n": 2048,
+          "clear": 1868,
+          "overlap": 179,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 1089,
+          "heldAndClear": 1089,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.0005326584679157573
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1868,
+          "overlap": 179,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 1089,
+          "heldAndClear": 1089,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.0005326584679157573
+        }
+      },
+      "RigForecast": {
+        "normal": {
+          "n": 2048,
+          "clear": 1879,
+          "overlap": 168,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 1100,
+          "heldAndClear": 1100,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.0005429912171953346
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1851,
+          "overlap": 196,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 1078,
+          "heldAndClear": 1078,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 3.036857330328566e-05
+        }
+      },
+      "RigCheck": {
+        "normal": {
+          "n": 2048,
+          "clear": 1869,
+          "overlap": 178,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 1094,
+          "heldAndClear": 1094,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.0011589594389164507
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1868,
+          "overlap": 179,
+          "unresolved": 0,
+          "noHandoff": 1,
+          "held": 1089,
+          "heldAndClear": 1089,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.0005326584679157573
+        }
+      }
+    },
+    "ordinary": {
+      "A": {
+        "normal": {
+          "n": 2048,
+          "clear": 1969,
+          "overlap": 79,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 1816,
+          "heldAndClear": 1811,
+          "excludedHolds": 5,
+          "firstExcluded": 54,
+          "minBoundAmongClearHolds": 0.001150720199058132
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1969,
+          "overlap": 79,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 1816,
+          "heldAndClear": 1811,
+          "excludedHolds": 5,
+          "firstExcluded": 54,
+          "minBoundAmongClearHolds": 0.001150720199058132
+        }
+      },
+      "C": {
+        "normal": {
+          "n": 2048,
+          "clear": 1868,
+          "overlap": 180,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 1764,
+          "heldAndClear": 1749,
+          "excludedHolds": 15,
+          "firstExcluded": 50,
+          "minBoundAmongClearHolds": 1.2838412542912358e-05
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1896,
+          "overlap": 152,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 1671,
+          "heldAndClear": 1656,
+          "excludedHolds": 15,
+          "firstExcluded": 54,
+          "minBoundAmongClearHolds": 8.557211729899524e-06
+        }
+      },
+      "F": {
+        "normal": {
+          "n": 2048,
+          "clear": 1898,
+          "overlap": 150,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 1779,
+          "heldAndClear": 1767,
+          "excludedHolds": 12,
+          "firstExcluded": 50,
+          "minBoundAmongClearHolds": 1.2838412542912358e-05
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1903,
+          "overlap": 145,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 1697,
+          "heldAndClear": 1685,
+          "excludedHolds": 12,
+          "firstExcluded": 54,
+          "minBoundAmongClearHolds": 4.8713493238683484e-05
+        }
+      },
+      "Watch": {
+        "normal": {
+          "n": 2048,
+          "clear": 1898,
+          "overlap": 150,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 1778,
+          "heldAndClear": 1765,
+          "excludedHolds": 13,
+          "firstExcluded": 50,
+          "minBoundAmongClearHolds": 0.00016993493701029922
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 1969,
+          "overlap": 79,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 1816,
+          "heldAndClear": 1811,
+          "excludedHolds": 5,
+          "firstExcluded": 54,
+          "minBoundAmongClearHolds": 0.001150720199058132
+        }
+      },
+      "RigLocal": {
+        "normal": {
+          "n": 2048,
+          "clear": 2048,
+          "overlap": 0,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 2032,
+          "heldAndClear": 2032,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.01862194835258119
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 2048,
+          "overlap": 0,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 2032,
+          "heldAndClear": 2032,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.01862194835258119
+        }
+      },
+      "RigForecast": {
+        "normal": {
+          "n": 2048,
+          "clear": 2048,
+          "overlap": 0,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 2035,
+          "heldAndClear": 2035,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.018185379925615527
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 2048,
+          "overlap": 0,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 2025,
+          "heldAndClear": 2025,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.018960377061378923
+        }
+      },
+      "RigCheck": {
+        "normal": {
+          "n": 2048,
+          "clear": 2048,
+          "overlap": 0,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 2033,
+          "heldAndClear": 2033,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.01716068451108668
+        },
+        "reversed": {
+          "n": 2048,
+          "clear": 2048,
+          "overlap": 0,
+          "unresolved": 0,
+          "noHandoff": 0,
+          "held": 2032,
+          "heldAndClear": 2032,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.01862194835258119
+        }
+      }
+    },
+    "control": {
+      "A": {
+        "normal": {
+          "n": 8192,
+          "clear": 5306,
+          "overlap": 2871,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 2379,
+          "heldAndClear": 2323,
+          "excludedHolds": 56,
+          "firstExcluded": 149,
+          "minBoundAmongClearHolds": 6.2567769239396765e-06
+        },
+        "reversed": {
+          "n": 8192,
+          "clear": 5306,
+          "overlap": 2871,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 2379,
+          "heldAndClear": 2323,
+          "excludedHolds": 56,
+          "firstExcluded": 149,
+          "minBoundAmongClearHolds": 6.2567769239396765e-06
+        }
+      },
+      "Earlier": {
+        "normal": {
+          "n": 8192,
+          "clear": 4351,
+          "overlap": 3826,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 3832,
+          "heldAndClear": 3765,
+          "excludedHolds": 67,
+          "firstExcluded": 334,
+          "minBoundAmongClearHolds": 1.145142233257424e-06
+        },
+        "reversed": {
+          "n": 8192,
+          "clear": 4351,
+          "overlap": 3826,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 3832,
+          "heldAndClear": 3765,
+          "excludedHolds": 67,
+          "firstExcluded": 334,
+          "minBoundAmongClearHolds": 1.145142233257424e-06
+        }
+      },
+      "Late": {
+        "normal": {
+          "n": 8192,
+          "clear": 7686,
+          "overlap": 491,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 3081,
+          "heldAndClear": 3020,
+          "excludedHolds": 61,
+          "firstExcluded": 18,
+          "minBoundAmongClearHolds": 1.0836932337922832e-05
+        },
+        "reversed": {
+          "n": 8192,
+          "clear": 7686,
+          "overlap": 491,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 3081,
+          "heldAndClear": 3020,
+          "excludedHolds": 61,
+          "firstExcluded": 18,
+          "minBoundAmongClearHolds": 1.0836932337922832e-05
+        }
+      },
+      "RigLocal": {
+        "normal": {
+          "n": 8192,
+          "clear": 7568,
+          "overlap": 609,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 4335,
+          "heldAndClear": 4335,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.00035802120751137525
+        },
+        "reversed": {
+          "n": 8192,
+          "clear": 7568,
+          "overlap": 609,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 4335,
+          "heldAndClear": 4335,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.00035802120751137525
+        }
+      },
+      "Bypass": {
+        "normal": {
+          "n": 8192,
+          "clear": 7577,
+          "overlap": 600,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 4339,
+          "heldAndClear": 4339,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 1.8751089141052464e-06
+        },
+        "reversed": {
+          "n": 8192,
+          "clear": 7560,
+          "overlap": 617,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 4316,
+          "heldAndClear": 4316,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.00035802120751137525
+        }
+      },
+      "RigCheck": {
+        "normal": {
+          "n": 8192,
+          "clear": 7577,
+          "overlap": 600,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 4340,
+          "heldAndClear": 4340,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 1.8751089141052464e-06
+        },
+        "reversed": {
+          "n": 8192,
+          "clear": 7568,
+          "overlap": 609,
+          "unresolved": 0,
+          "noHandoff": 15,
+          "held": 4335,
+          "heldAndClear": 4335,
+          "excludedHolds": 0,
+          "firstExcluded": null,
+          "minBoundAmongClearHolds": 0.00035802120751137525
+        }
+      }
+    }
+  },
+  "source": {
+    "sweep.cpp": "28e31eaa689b81fb24262a1bcc58cceb38979d0c95fe9c758af485692508367d",
+    "sweep.hpp": "c275840ef42e241b0a6ab31fd4814addd59670ed3970d643e4fb8a53ed81594b",
+    "sweep.py": "c863dce5ff54322c6ca8ad4a92042568343084683564f7f4f61c6184bc8919f1",
+    "sweep_build.py": "f7a807fbbab91528ba1379c3cd3370797a3943347a5cc48c6a08957a6e0a2994"
+  }
+}
